@@ -10,6 +10,7 @@ Offline tools: run on the PC (except `on_car/`). The car code lives in [../qcar/
 | [checks/](checks/) | One-off measurements on logged drives | `camera_drift_check`, `curvature_check`, `curve_shift_check`, `scale_check`, `shift_meas`, `steer_check` |
 | [calibration/](calibration/) | Camera calibration solving | `calib_solve.py` |
 | [on_car/](on_car/) | Standalone scripts copied to the car by hand (`scp`) and run there | `calib_capture`, `csi_snapshot`, `odometry_log`, `check_pose` |
+| [planning/](planning/) | Offline A* route planning (not used by the car code); needs Quanser's map | `astar_planner`, `test_astar_planner`, `evaluate_planning`, `plot_planning`, `road_availability.json` (closed roads, copied from `main`) |
 | [archive/](archive/) | Superseded work (C2 era), kept so the history reports can be reproduced | `c2_offline_test`, `curve_offline_test`, `curve_start_test`, `road_check` |
 
 **Shared setup:** [common.py](common.py). Every PC tool starts with
