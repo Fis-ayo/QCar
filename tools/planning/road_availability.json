@@ -1,0 +1,11 @@
+{
+  "source": "copied from qcar/road_network.json on branch main (file last changed in commit f359d29, 2026-09-25); update this copy if that file changes",
+  "confirmed_by_user": "2026-11-30",
+  "disabled_nodes": [10, 22, 23],
+  "inactive_nodes": [8, 9, 20, 21],
+  "disabled_edges": [[8, 10], [8, 23], [10, 1], [10, 2], [14, 20], [17, 20], [20, 22], [21, 16], [22, 9], [22, 10], [23, 21]],
+  "routes": {
+    "car_A": {"start": 0, "goal": 0},
+    "car_B": {"start": 11, "goal": 11}
+  }
+}
