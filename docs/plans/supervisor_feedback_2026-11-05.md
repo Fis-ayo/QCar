@@ -57,4 +57,4 @@ This needs a full lap first, so it comes after the fusion work.
 4. Per-car settings (car A / car B), car B steering trim measured, car B on the same code.
 5. Write-ups that need no car: waypoint-cleanup pseudocode/plots/complexity, frame diagram, architecture diagram.
 6. **Then multi-vehicle:** road graph + A* start→destination per car, review the user's coordinator code, scenario A, then B (shared intersection), then C/D; conflict-aware coordination and replanning later.
-7. Research direction chosen + literature review before writing the publication.
+7. **Literature review: required, paused by the user (2026-11-30).** The literature review Dr. Fu asked for has not been started and must be done before the publication is written and before any novelty claim is made. **Research direction: not chosen. A is the user's leading candidate; the choice will be made after the literature review (2026-11-30).**
