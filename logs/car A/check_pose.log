@@ -1,54 +1,471 @@
 GPS Server started.
-n= 1/25  GPS=(0.06,-0.10,-90deg)  nearest_path=(0.00,-0.10,-90deg)  side_offset=+0.059 m (spread +0.059..+0.059)  heading_err=-0.0deg
-n= 2/25  GPS=(0.06,-0.09,-90deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.059 m (spread +0.059..+0.059)  heading_err=-0.0deg
-n= 3/25  GPS=(0.06,-0.08,-90deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.059 m (spread +0.059..+0.059)  heading_err=-0.0deg
-n= 4/25  GPS=(0.06,-0.09,-91deg)  nearest_path=(0.00,-0.10,-90deg)  side_offset=+0.059 m (spread +0.059..+0.059)  heading_err=-0.2deg
-n=19/25  GPS=(0.06,-0.10,-91deg)  nearest_path=(0.00,-0.10,-90deg)  side_offset=+0.059 m (spread +0.059..+0.059)  heading_err=-0.1deg
-n=22/25  GPS=(0.06,-0.10,-91deg)  nearest_path=(0.00,-0.10,-90deg)  side_offset=+0.059 m (spread +0.059..+0.059)  heading_err=-0.1deg
-n= 1/25  GPS=(-0.76,-0.00,-66deg)  nearest_path=(0.00,0.00,-90deg)  side_offset=-0.759 m (spread -0.759..-0.759)  heading_err=+23.6deg
-n= 1/25  GPS=(-2.56,1.13,-1deg)  nearest_path=(0.00,1.13,-90deg)  side_offset=-2.565 m (spread -2.565..-2.565)  heading_err=+89.2deg
-n= 2/25  GPS=(-0.83,-0.25,-78deg)  nearest_path=(0.00,-0.23,-87deg)  side_offset=-0.835 m (spread -0.835..-0.835)  heading_err=+9.2deg
-n= 5/25  GPS=(-0.82,-0.30,-75deg)  nearest_path=(0.00,-0.28,-84deg)  side_offset=-0.823 m (spread -0.836..-0.803)  heading_err=+8.9deg
-n= 2/25  GPS=(-0.82,-0.55,-81deg)  nearest_path=(0.02,-0.37,-78deg)  side_offset=-0.855 m (spread -0.874..-0.836)  heading_err=-2.2deg
-n= 1/25  GPS=(-1.56,2.15,161deg)  nearest_path=(0.00,2.15,-90deg)  side_offset=-1.565 m (spread -1.565..-1.565)  heading_err=-109.0deg
-n= 1/25  GPS=(-0.78,1.57,-53deg)  nearest_path=(0.00,1.57,-90deg)  side_offset=-0.785 m (spread -0.785..-0.785)  heading_err=+36.6deg
-n= 1/25  GPS=(-1.04,2.62,42deg)  nearest_path=(0.02,2.35,-104deg)  side_offset=-1.091 m (spread -1.091..-1.091)  heading_err=+145.7deg
-n= 1/25  GPS=(-1.48,2.00,117deg)  nearest_path=(0.00,2.00,-90deg)  side_offset=-1.476 m (spread -1.476..-1.476)  heading_err=-153.2deg
-n= 1/25  GPS=(-1.46,2.07,99deg)  nearest_path=(0.00,2.07,-90deg)  side_offset=-1.465 m (spread -1.465..-1.465)  heading_err=-171.4deg
-n= 1/25  GPS=(-1.44,1.24,109deg)  nearest_path=(0.00,1.24,-90deg)  side_offset=-1.438 m (spread -1.438..-1.438)  heading_err=-161.2deg
-n= 1/25  GPS=(-1.48,1.74,117deg)  nearest_path=(0.00,1.74,-90deg)  side_offset=-1.476 m (spread -1.476..-1.476)  heading_err=-153.2deg
-n= 1/25  GPS=(-1.36,1.64,94deg)  nearest_path=(0.00,1.64,-90deg)  side_offset=-1.361 m (spread -1.361..-1.361)  heading_err=-176.5deg
-n= 1/25  GPS=(0.33,1.38,173deg)  nearest_path=(0.00,1.38,-90deg)  side_offset=+0.332 m (spread +0.332..+0.332)  heading_err=-96.5deg
-n= 1/25  GPS=(-1.47,1.84,113deg)  nearest_path=(0.00,1.84,-90deg)  side_offset=-1.474 m (spread -1.474..-1.474)  heading_err=-156.7deg
-n= 1/25  GPS=(-0.04,4.60,-161deg)  nearest_path=(0.97,4.11,-116deg)  side_offset=-1.114 m (spread -1.114..-1.114)  heading_err=-45.7deg
-n= 2/25  GPS=(0.13,4.64,-178deg)  nearest_path=(0.99,4.15,-119deg)  side_offset=-0.986 m (spread -1.015..-0.958)  heading_err=-59.2deg
-n= 1/25  GPS=(-0.03,4.67,-176deg)  nearest_path=(0.98,4.13,-117deg)  side_offset=-1.146 m (spread -1.146..-1.146)  heading_err=-58.6deg
-n= 2/25  GPS=(-0.17,4.57,-173deg)  nearest_path=(0.95,4.08,-112deg)  side_offset=-1.222 m (spread -1.252..-1.191)  heading_err=-60.7deg
-n= 2/25  GPS=(-0.33,4.57,-164deg)  nearest_path=(0.95,4.07,-111deg)  side_offset=-1.373 m (spread -1.416..-1.330)  heading_err=-54.8deg
-n= 2/25  GPS=(-0.48,4.52,-153deg)  nearest_path=(0.93,4.03,-108deg)  side_offset=-1.498 m (spread -1.513..-1.483)  heading_err=-46.5deg
-n= 5/25  GPS=(-0.53,4.50,-148deg)  nearest_path=(0.93,4.01,-106deg)  side_offset=-1.538 m (spread -1.595..-1.483)  heading_err=-44.5deg
-n= 3/25  GPS=(-0.64,4.47,-137deg)  nearest_path=(0.93,4.00,-106deg)  side_offset=-1.631 m (spread -1.644..-1.615)  heading_err=-34.6deg
-n= 2/25  GPS=(-0.77,4.41,-124deg)  nearest_path=(0.92,3.97,-103deg)  side_offset=-1.742 m (spread -1.768..-1.716)  heading_err=-22.0deg
-n= 5/25  GPS=(-0.79,4.41,-117deg)  nearest_path=(0.92,3.97,-103deg)  side_offset=-1.763 m (spread -1.793..-1.716)  heading_err=-17.5deg
-n= 1/25  GPS=(-0.84,4.43,-108deg)  nearest_path=(0.92,3.98,-104deg)  side_offset=-1.819 m (spread -1.819..-1.819)  heading_err=-4.0deg
-n= 3/25  GPS=(-0.97,2.24,-82deg)  nearest_path=(0.00,2.20,-92deg)  side_offset=-0.974 m (spread -0.997..-0.961)  heading_err=+7.1deg
-n= 1/25  GPS=(-0.92,2.03,-75deg)  nearest_path=(0.00,2.02,-90deg)  side_offset=-0.921 m (spread -0.921..-0.921)  heading_err=+15.3deg
-n= 4/25  GPS=(-0.92,2.05,-78deg)  nearest_path=(0.00,2.05,-90deg)  side_offset=-0.923 m (spread -0.923..-0.921)  heading_err=+13.1deg
-n= 7/25  GPS=(-0.93,2.03,-78deg)  nearest_path=(0.00,2.02,-90deg)  side_offset=-0.928 m (spread -0.956..-0.921)  heading_err=+13.2deg
-n= 1/25  GPS=(-0.93,1.89,-80deg)  nearest_path=(0.00,1.89,-90deg)  side_offset=-0.926 m (spread -0.926..-0.926)  heading_err=+9.6deg
-n= 1/25  GPS=(-0.80,1.52,-91deg)  nearest_path=(0.00,1.52,-90deg)  side_offset=-0.799 m (spread -0.799..-0.799)  heading_err=-1.0deg
-n= 4/25  GPS=(-0.80,1.56,-92deg)  nearest_path=(0.00,1.52,-90deg)  side_offset=-0.800 m (spread -0.801..-0.799)  heading_err=-1.6deg
-n= 1/25  GPS=(-0.80,1.76,-91deg)  nearest_path=(0.00,1.76,-90deg)  side_offset=-0.801 m (spread -0.801..-0.801)  heading_err=-1.3deg
-n= 1/25  GPS=(-0.80,1.79,-92deg)  nearest_path=(0.00,1.79,-90deg)  side_offset=-0.802 m (spread -0.802..-0.802)  heading_err=-1.6deg
-n= 1/25  GPS=(-0.80,1.59,-92deg)  nearest_path=(0.00,1.59,-90deg)  side_offset=-0.803 m (spread -0.803..-0.803)  heading_err=-1.9deg
-n= 1/25  GPS=(-0.80,1.62,-91deg)  nearest_path=(0.00,1.62,-90deg)  side_offset=-0.804 m (spread -0.804..-0.804)  heading_err=-1.3deg
-n= 2/25  GPS=(-0.80,1.54,-91deg)  nearest_path=(0.00,1.52,-90deg)  side_offset=-0.805 m (spread -0.805..-0.805)  heading_err=-1.1deg
-n= 2/25  GPS=(-0.81,1.52,-91deg)  nearest_path=(0.00,1.52,-90deg)  side_offset=-0.806 m (spread -0.806..-0.806)  heading_err=-1.4deg
-n= 1/25  GPS=(-0.81,1.76,-91deg)  nearest_path=(0.00,1.76,-90deg)  side_offset=-0.808 m (spread -0.808..-0.808)  heading_err=-1.3deg
-n= 2/25  GPS=(-0.81,1.59,-92deg)  nearest_path=(0.00,1.56,-90deg)  side_offset=-0.809 m (spread -0.810..-0.808)  heading_err=-1.4deg
-n= 1/25  GPS=(-0.85,2.22,-91deg)  nearest_path=(0.00,2.20,-92deg)  side_offset=-0.847 m (spread -0.847..-0.847)  heading_err=+0.9deg
-n= 3/25  GPS=(-0.82,1.53,-92deg)  nearest_path=(0.00,1.53,-90deg)  side_offset=-0.815 m (spread -0.817..-0.814)  heading_err=-1.6deg
-n= 2/25  GPS=(-0.82,1.63,-92deg)  nearest_path=(0.00,1.63,-90deg)  side_offset=-0.819 m (spread -0.820..-0.819)  heading_err=-1.6deg
-n= 2/25  GPS=(-0.85,2.23,-91deg)  nearest_path=(0.00,2.20,-92deg)  side_offset=-0.856 m (spread -0.857..-0.856)  heading_err=+1.2deg
-n= 1/25  GPS=(-0.83,1.63,-92deg)  nearest_path=(0.00,1.63,-90deg)  side_offset=-0.826 m (spread -0.826..-0.826)  heading_err=-1.6deg
-n= 1/25  GPS=(-0.83,1.80,-92deg)  nearest_path=(0.00,1.80,-90deg)  side_offset=-0.828 m (spread -0.828..-0.828)  heading_err=-1.6deg
+n= 1/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.093 m (spread +0.093..+0.093)  heading_err=+1.0deg
+n= 2/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.093 m (spread +0.093..+0.093)  heading_err=+1.1deg
+n= 3/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.093 m (spread +0.093..+0.093)  heading_err=+1.2deg
+n= 4/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.093 m (spread +0.093..+0.093)  heading_err=+1.2deg
+n=18/25  GPS=(0.07,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.071 m (spread +0.060..+0.093)  heading_err=+1.3deg
+n=21/25  GPS=(0.07,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.074 m (spread +0.060..+0.093)  heading_err=+1.3deg
+n=24/25  GPS=(0.08,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.077 m (spread +0.060..+0.093)  heading_err=+1.3deg
+n=25/25  GPS=(0.08,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.077 m (spread +0.060..+0.093)  heading_err=+1.3deg
+n=25/25  GPS=(0.08,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.079 m (spread +0.060..+0.093)  heading_err=+1.3deg
+n=25/25  GPS=(0.08,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.083 m (spread +0.060..+0.093)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.087 m (spread +0.060..+0.093)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.089 m (spread +0.059..+0.093)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.092 m (spread +0.059..+0.093)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.092 m (spread +0.059..+0.093)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.092 m (spread +0.059..+0.093)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.092 m (spread +0.059..+0.093)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.091 m (spread +0.059..+0.093)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.091 m (spread +0.059..+0.093)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.091 m (spread +0.059..+0.093)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.092 m (spread +0.060..+0.093)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.091 m (spread +0.060..+0.093)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.091 m (spread +0.060..+0.094)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.089 m (spread +0.060..+0.094)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.090 m (spread +0.060..+0.096)  heading_err=+1.3deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.091 m (spread +0.060..+0.097)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.092 m (spread +0.060..+0.098)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.093 m (spread +0.060..+0.099)  heading_err=+1.3deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.092 m (spread +0.060..+0.100)  heading_err=+1.3deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.094 m (spread +0.061..+0.101)  heading_err=+1.3deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.091 m (spread +0.061..+0.101)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.092 m (spread +0.061..+0.102)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.093 m (spread +0.066..+0.103)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.094 m (spread +0.066..+0.103)  heading_err=+1.1deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.07,-90deg)  side_offset=+0.093 m (spread +0.066..+0.103)  heading_err=+1.1deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.08,-90deg)  side_offset=+0.091 m (spread +0.066..+0.103)  heading_err=+1.1deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.08,-90deg)  side_offset=+0.093 m (spread +0.067..+0.103)  heading_err=+1.1deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.08,-90deg)  side_offset=+0.090 m (spread +0.067..+0.103)  heading_err=+1.1deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.08,-90deg)  side_offset=+0.092 m (spread +0.068..+0.103)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.08,-90deg)  side_offset=+0.091 m (spread +0.068..+0.103)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.08,-89deg)  nearest_path=(0.00,-0.08,-90deg)  side_offset=+0.090 m (spread +0.067..+0.103)  heading_err=+1.2deg
+n=25/25  GPS=(0.09,-0.07,-89deg)  nearest_path=(0.00,-0.08,-90deg)  side_offset=+0.086 m (spread +0.066..+0.103)  heading_err=+1.2deg
+n=25/25  GPS=(0.08,-0.08,-90deg)  nearest_path=(0.00,-0.08,-90deg)  side_offset=+0.083 m (spread +0.065..+0.103)  heading_err=+1.1deg
+n= 1/25  GPS=(0.03,-0.18,-88deg)  nearest_path=(0.00,-0.18,-90deg)  side_offset=+0.032 m (spread +0.032..+0.032)  heading_err=+1.9deg
+n= 1/25  GPS=(-0.20,2.03,-170deg)  nearest_path=(0.00,2.02,-90deg)  side_offset=-0.200 m (spread -0.200..-0.200)  heading_err=-80.0deg
+n= 1/25  GPS=(-0.56,1.74,-144deg)  nearest_path=(0.00,1.74,-90deg)  side_offset=-0.564 m (spread -0.564..-0.564)  heading_err=-54.5deg
+n= 1/25  GPS=(-0.72,0.50,-115deg)  nearest_path=(0.00,0.50,-90deg)  side_offset=-0.720 m (spread -0.720..-0.720)  heading_err=-24.5deg
+n= 1/25  GPS=(-0.75,0.19,-105deg)  nearest_path=(0.00,0.19,-90deg)  side_offset=-0.750 m (spread -0.750..-0.750)  heading_err=-14.7deg
+n= 2/25  GPS=(-0.78,0.01,-93deg)  nearest_path=(0.00,-0.01,-90deg)  side_offset=-0.780 m (spread -0.781..-0.779)  heading_err=-4.9deg
+n= 5/25  GPS=(-0.77,-0.03,-90deg)  nearest_path=(0.00,-0.04,-90deg)  side_offset=-0.774 m (spread -0.781..-0.747)  heading_err=-2.4deg
+n= 8/25  GPS=(-0.78,-0.03,-90deg)  nearest_path=(0.00,-0.04,-90deg)  side_offset=-0.777 m (spread -0.784..-0.747)  heading_err=-1.6deg
+n=11/25  GPS=(-0.78,-0.03,-90deg)  nearest_path=(0.00,-0.04,-90deg)  side_offset=-0.780 m (spread -0.787..-0.747)  heading_err=-1.1deg
+n=14/25  GPS=(-0.78,-0.04,-89deg)  nearest_path=(0.00,-0.04,-90deg)  side_offset=-0.782 m (spread -0.790..-0.747)  heading_err=-0.8deg
+n=17/25  GPS=(-0.78,-0.04,-89deg)  nearest_path=(0.00,-0.04,-90deg)  side_offset=-0.783 m (spread -0.793..-0.747)  heading_err=-0.5deg
+n=20/25  GPS=(-0.79,-0.04,-90deg)  nearest_path=(0.00,-0.04,-90deg)  side_offset=-0.785 m (spread -0.795..-0.747)  heading_err=-0.5deg
+n=23/25  GPS=(-0.79,-0.04,-89deg)  nearest_path=(0.00,-0.04,-90deg)  side_offset=-0.787 m (spread -0.797..-0.747)  heading_err=-0.4deg
+n=25/25  GPS=(-0.79,-0.04,-89deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.788 m (spread -0.799..-0.747)  heading_err=+0.0deg
+n=25/25  GPS=(-0.79,-0.04,-89deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.792 m (spread -0.800..-0.781)  heading_err=+0.3deg
+n=25/25  GPS=(-0.79,-0.04,-90deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.794 m (spread -0.801..-0.784)  heading_err=+0.4deg
+n=25/25  GPS=(-0.80,-0.04,-90deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.796 m (spread -0.801..-0.787)  heading_err=+0.4deg
+n=25/25  GPS=(-0.80,-0.03,-90deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.798 m (spread -0.801..-0.790)  heading_err=+0.4deg
+n=25/25  GPS=(-0.80,-0.03,-90deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.799 m (spread -0.801..-0.793)  heading_err=+0.4deg
+n=25/25  GPS=(-0.80,-0.03,-89deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.800 m (spread -0.801..-0.795)  heading_err=+0.5deg
+n=25/25  GPS=(-0.80,-0.03,-90deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.800 m (spread -0.801..-0.797)  heading_err=+0.5deg
+n=25/25  GPS=(-0.80,-0.03,-89deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.800 m (spread -0.801..-0.797)  heading_err=+0.5deg
+n=25/25  GPS=(-0.80,-0.03,-90deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.799 m (spread -0.801..-0.795)  heading_err=+0.5deg
+n=25/25  GPS=(-0.80,-0.03,-89deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.799 m (spread -0.801..-0.792)  heading_err=+0.5deg
+n=25/25  GPS=(-0.80,-0.03,-90deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.797 m (spread -0.801..-0.790)  heading_err=+0.4deg
+n=25/25  GPS=(-0.80,-0.03,-89deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.796 m (spread -0.801..-0.787)  heading_err=+0.4deg
+n=25/25  GPS=(-0.79,-0.03,-89deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.794 m (spread -0.801..-0.784)  heading_err=+0.5deg
+n=25/25  GPS=(-0.79,-0.03,-89deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.792 m (spread -0.800..-0.780)  heading_err=+0.5deg
+n=25/25  GPS=(-0.79,-0.03,-89deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.789 m (spread -0.799..-0.777)  heading_err=+0.5deg
+n=25/25  GPS=(-0.79,-0.03,-89deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.786 m (spread -0.797..-0.774)  heading_err=+0.5deg
+n=25/25  GPS=(-0.78,-0.03,-90deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.783 m (spread -0.795..-0.772)  heading_err=+0.5deg
+n=25/25  GPS=(-0.78,-0.03,-89deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.781 m (spread -0.792..-0.771)  heading_err=+0.5deg
+n=25/25  GPS=(-0.78,-0.03,-89deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.778 m (spread -0.790..-0.769)  heading_err=+0.5deg
+n=25/25  GPS=(-0.78,-0.03,-89deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.776 m (spread -0.787..-0.768)  heading_err=+0.6deg
+n=25/25  GPS=(-0.77,-0.03,-90deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.773 m (spread -0.784..-0.767)  heading_err=+0.6deg
+n=25/25  GPS=(-0.77,-0.03,-90deg)  nearest_path=(0.00,-0.03,-90deg)  side_offset=-0.772 m (spread -0.780..-0.766)  heading_err=+0.5deg
+n=25/25  GPS=(-0.77,-0.03,-90deg)  nearest_path=(0.00,-0.04,-90deg)  side_offset=-0.770 m (spread -0.777..-0.765)  heading_err=+0.5deg
+n=25/25  GPS=(-0.77,-0.03,-89deg)  nearest_path=(0.00,-0.04,-90deg)  side_offset=-0.769 m (spread -0.774..-0.764)  heading_err=+0.5deg
+n=25/25  GPS=(-0.77,-0.03,-89deg)  nearest_path=(0.00,-0.04,-90deg)  side_offset=-0.767 m (spread -0.772..-0.764)  heading_err=+0.5deg
+n=25/25  GPS=(-0.77,-0.04,-90deg)  nearest_path=(0.00,-0.04,-90deg)  side_offset=-0.766 m (spread -0.771..-0.763)  heading_err=+0.5deg
+n=25/25  GPS=(-0.77,-0.04,-90deg)  nearest_path=(0.00,-0.05,-90deg)  side_offset=-0.766 m (spread -0.769..-0.763)  heading_err=+0.5deg
+n=25/25  GPS=(-0.76,-0.04,-90deg)  nearest_path=(0.00,-0.05,-90deg)  side_offset=-0.765 m (spread -0.768..-0.763)  heading_err=+0.5deg
+n=25/25  GPS=(-0.76,-0.04,-89deg)  nearest_path=(0.00,-0.05,-90deg)  side_offset=-0.764 m (spread -0.767..-0.763)  heading_err=+0.4deg
+n=25/25  GPS=(-0.76,-0.04,-89deg)  nearest_path=(0.00,-0.05,-90deg)  side_offset=-0.764 m (spread -0.766..-0.763)  heading_err=+0.4deg
+n=25/25  GPS=(-0.76,-0.05,-89deg)  nearest_path=(0.00,-0.06,-90deg)  side_offset=-0.763 m (spread -0.765..-0.763)  heading_err=+0.4deg
+n=25/25  GPS=(-0.76,-0.05,-90deg)  nearest_path=(0.00,-0.06,-90deg)  side_offset=-0.763 m (spread -0.764..-0.763)  heading_err=+0.4deg
+n=25/25  GPS=(-0.76,-0.05,-89deg)  nearest_path=(0.00,-0.06,-90deg)  side_offset=-0.763 m (spread -0.764..-0.763)  heading_err=+0.5deg
+n=25/25  GPS=(-0.76,-0.05,-89deg)  nearest_path=(0.00,-0.06,-90deg)  side_offset=-0.763 m (spread -0.765..-0.763)  heading_err=+0.5deg
+n=25/25  GPS=(-0.76,-0.06,-91deg)  nearest_path=(0.00,-0.09,-90deg)  side_offset=-0.764 m (spread -0.767..-0.763)  heading_err=+0.4deg
+n= 1/25  GPS=(-0.69,-0.46,-78deg)  nearest_path=(0.01,-0.34,-80deg)  side_offset=-0.716 m (spread -0.716..-0.716)  heading_err=+1.8deg
+n= 2/25  GPS=(-0.65,-0.86,-55deg)  nearest_path=(0.08,-0.57,-65deg)  side_offset=-0.787 m (spread -0.806..-0.768)  heading_err=+8.2deg
+n= 1/25  GPS=(-0.27,-1.15,-23deg)  nearest_path=(0.20,-0.76,-50deg)  side_offset=-0.607 m (spread -0.607..-0.607)  heading_err=+27.7deg
+n= 2/25  GPS=(-0.03,-1.14,-9deg)  nearest_path=(0.28,-0.84,-43deg)  side_offset=-0.427 m (spread -0.451..-0.404)  heading_err=+35.0deg
+n= 1/25  GPS=(0.14,-1.13,-4deg)  nearest_path=(0.34,-0.89,-38deg)  side_offset=-0.313 m (spread -0.313..-0.313)  heading_err=+34.3deg
+n= 4/25  GPS=(0.14,-1.13,0deg)  nearest_path=(0.34,-0.90,-38deg)  side_offset=-0.307 m (spread -0.313..-0.290)  heading_err=+35.5deg
+n= 2/25  GPS=(2.36,0.03,91deg)  nearest_path=(2.25,0.02,90deg)  side_offset=-0.100 m (spread -0.117..-0.084)  heading_err=+1.4deg
+n= 5/25  GPS=(2.34,0.03,92deg)  nearest_path=(2.25,0.06,90deg)  side_offset=-0.090 m (spread -0.117..-0.082)  heading_err=+1.3deg
+n= 8/25  GPS=(2.34,0.03,91deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.087 m (spread -0.117..-0.081)  heading_err=+1.2deg
+n=11/25  GPS=(2.34,0.03,90deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.085 m (spread -0.117..-0.080)  heading_err=+1.2deg
+n=14/25  GPS=(2.34,0.03,89deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.084 m (spread -0.117..-0.080)  heading_err=+0.8deg
+n=17/25  GPS=(2.34,0.03,90deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.083 m (spread -0.117..-0.079)  heading_err=+0.6deg
+n=20/25  GPS=(2.34,0.03,90deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.082 m (spread -0.117..-0.078)  heading_err=+0.4deg
+n=23/25  GPS=(2.34,0.03,89deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.082 m (spread -0.117..-0.077)  heading_err=+0.3deg
+n=25/25  GPS=(2.33,0.03,90deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.080 m (spread -0.084..-0.076)  heading_err=+0.2deg
+n=25/25  GPS=(2.33,0.03,90deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.079 m (spread -0.082..-0.076)  heading_err=-0.0deg
+n=25/25  GPS=(2.33,0.03,90deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.078 m (spread -0.081..-0.075)  heading_err=-0.2deg
+n=25/25  GPS=(2.33,0.04,89deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.077 m (spread -0.081..-0.075)  heading_err=-0.4deg
+n=25/25  GPS=(2.33,0.04,89deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.077 m (spread -0.080..-0.075)  heading_err=-0.4deg
+n=25/25  GPS=(2.33,0.04,90deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.076 m (spread -0.079..-0.075)  heading_err=-0.4deg
+n=25/25  GPS=(2.33,0.04,90deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.076 m (spread -0.078..-0.075)  heading_err=-0.4deg
+n=25/25  GPS=(2.33,0.04,90deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.076 m (spread -0.077..-0.075)  heading_err=-0.4deg
+n=25/25  GPS=(2.33,0.04,90deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.076 m (spread -0.077..-0.075)  heading_err=-0.4deg
+n=25/25  GPS=(2.33,0.04,90deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.076 m (spread -0.078..-0.075)  heading_err=-0.4deg
+n=25/25  GPS=(2.33,0.05,90deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.076 m (spread -0.079..-0.075)  heading_err=-0.4deg
+n=25/25  GPS=(2.33,0.05,90deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.077 m (spread -0.080..-0.075)  heading_err=-0.4deg
+n=25/25  GPS=(2.33,0.05,89deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.077 m (spread -0.081..-0.075)  heading_err=-0.4deg
+n=25/25  GPS=(2.33,0.05,90deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.078 m (spread -0.082..-0.075)  heading_err=-0.4deg
+n=25/25  GPS=(2.33,0.05,89deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.079 m (spread -0.084..-0.076)  heading_err=-0.4deg
+n=25/25  GPS=(2.33,0.05,89deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.080 m (spread -0.085..-0.076)  heading_err=-0.4deg
+n=25/25  GPS=(2.34,0.05,89deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.081 m (spread -0.086..-0.077)  heading_err=-0.4deg
+n=25/25  GPS=(2.34,0.05,90deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.083 m (spread -0.093..-0.078)  heading_err=-0.4deg
+n=25/25  GPS=(2.34,0.05,89deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.085 m (spread -0.100..-0.079)  heading_err=-0.4deg
+n=25/25  GPS=(2.34,0.05,90deg)  nearest_path=(2.25,0.05,90deg)  side_offset=-0.088 m (spread -0.106..-0.080)  heading_err=-0.4deg
+n=25/25  GPS=(2.35,0.05,89deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.092 m (spread -0.113..-0.081)  heading_err=-0.5deg
+n=25/25  GPS=(2.35,0.04,89deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.096 m (spread -0.119..-0.082)  heading_err=-0.5deg
+n=25/25  GPS=(2.36,0.04,90deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.101 m (spread -0.124..-0.084)  heading_err=-0.4deg
+n=25/25  GPS=(2.36,0.04,89deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.106 m (spread -0.129..-0.085)  heading_err=-0.4deg
+n=25/25  GPS=(2.37,0.04,90deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.112 m (spread -0.133..-0.086)  heading_err=-0.4deg
+n=25/25  GPS=(2.37,0.04,90deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.117 m (spread -0.136..-0.093)  heading_err=-0.4deg
+n=25/25  GPS=(2.38,0.04,90deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.122 m (spread -0.136..-0.100)  heading_err=-0.4deg
+n=25/25  GPS=(2.38,0.04,90deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.126 m (spread -0.136..-0.106)  heading_err=-0.4deg
+n=25/25  GPS=(2.38,0.04,90deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.129 m (spread -0.136..-0.113)  heading_err=-0.4deg
+n=25/25  GPS=(2.39,0.03,90deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.132 m (spread -0.136..-0.119)  heading_err=-0.4deg
+n=25/25  GPS=(2.39,0.03,90deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.134 m (spread -0.136..-0.124)  heading_err=-0.4deg
+n=25/25  GPS=(2.39,0.03,90deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.135 m (spread -0.136..-0.129)  heading_err=-0.4deg
+n=25/25  GPS=(2.39,0.03,89deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.136 m (spread -0.136..-0.133)  heading_err=-0.4deg
+n=25/25  GPS=(2.39,0.03,90deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.135 m (spread -0.136..-0.132)  heading_err=-0.4deg
+n=25/25  GPS=(2.39,0.03,90deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.135 m (spread -0.136..-0.128)  heading_err=-0.4deg
+n=25/25  GPS=(2.39,0.03,89deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.134 m (spread -0.136..-0.124)  heading_err=-0.4deg
+n=25/25  GPS=(2.39,0.03,90deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.132 m (spread -0.136..-0.118)  heading_err=-0.4deg
+n=25/25  GPS=(2.38,0.03,89deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.129 m (spread -0.136..-0.113)  heading_err=-0.4deg
+n=25/25  GPS=(2.38,0.03,90deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.126 m (spread -0.136..-0.106)  heading_err=-0.4deg
+n=25/25  GPS=(2.38,0.03,90deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.122 m (spread -0.136..-0.100)  heading_err=-0.4deg
+n=25/25  GPS=(2.37,0.03,90deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.117 m (spread -0.136..-0.093)  heading_err=-0.4deg
+n=25/25  GPS=(2.37,0.03,90deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.111 m (spread -0.132..-0.086)  heading_err=-0.4deg
+n=25/25  GPS=(2.36,0.03,90deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.106 m (spread -0.128..-0.084)  heading_err=-0.4deg
+n=25/25  GPS=(2.36,0.03,89deg)  nearest_path=(2.25,0.03,90deg)  side_offset=-0.101 m (spread -0.124..-0.083)  heading_err=-0.4deg
+n=25/25  GPS=(2.35,0.03,90deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.096 m (spread -0.118..-0.081)  heading_err=-0.4deg
+n=25/25  GPS=(2.35,0.03,89deg)  nearest_path=(2.25,0.04,90deg)  side_offset=-0.093 m (spread -0.113..-0.080)  heading_err=-0.4deg
+n= 1/25  GPS=(2.33,0.17,90deg)  nearest_path=(2.25,0.17,90deg)  side_offset=-0.078 m (spread -0.078..-0.078)  heading_err=+0.0deg
+n= 1/25  GPS=(2.33,0.43,89deg)  nearest_path=(2.25,0.43,90deg)  side_offset=-0.077 m (spread -0.077..-0.077)  heading_err=-0.6deg
+n= 2/25  GPS=(2.33,0.60,90deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.076 m (spread -0.077..-0.076)  heading_err=-0.8deg
+n= 5/25  GPS=(2.33,0.64,90deg)  nearest_path=(2.25,0.67,90deg)  side_offset=-0.075 m (spread -0.077..-0.075)  heading_err=-0.1deg
+n= 8/25  GPS=(2.32,0.66,91deg)  nearest_path=(2.25,0.70,90deg)  side_offset=-0.066 m (spread -0.077..-0.040)  heading_err=+0.3deg
+n=11/25  GPS=(2.31,0.66,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.059 m (spread -0.077..-0.040)  heading_err=-0.0deg
+n=14/25  GPS=(2.31,0.65,90deg)  nearest_path=(2.25,0.67,90deg)  side_offset=-0.058 m (spread -0.077..-0.040)  heading_err=-0.2deg
+n=17/25  GPS=(2.31,0.66,90deg)  nearest_path=(2.25,0.68,90deg)  side_offset=-0.054 m (spread -0.077..-0.040)  heading_err=-0.2deg
+n=20/25  GPS=(2.31,0.66,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.054 m (spread -0.077..-0.040)  heading_err=-0.3deg
+n=23/25  GPS=(2.31,0.66,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.052 m (spread -0.077..-0.040)  heading_err=-0.3deg
+n=25/25  GPS=(2.30,0.66,89deg)  nearest_path=(2.25,0.65,90deg)  side_offset=-0.050 m (spread -0.076..-0.040)  heading_err=-0.4deg
+n=25/25  GPS=(2.30,0.66,89deg)  nearest_path=(2.25,0.65,90deg)  side_offset=-0.046 m (spread -0.075..-0.040)  heading_err=-0.5deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.65,90deg)  side_offset=-0.043 m (spread -0.073..-0.040)  heading_err=-0.7deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.65,90deg)  side_offset=-0.043 m (spread -0.073..-0.040)  heading_err=-0.8deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.65,90deg)  side_offset=-0.044 m (spread -0.073..-0.040)  heading_err=-0.8deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.65,90deg)  side_offset=-0.043 m (spread -0.072..-0.040)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.65,90deg)  side_offset=-0.043 m (spread -0.047..-0.040)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.65,90deg)  side_offset=-0.043 m (spread -0.048..-0.040)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.65,90deg)  side_offset=-0.045 m (spread -0.050..-0.041)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.65,90deg)  side_offset=-0.046 m (spread -0.051..-0.041)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.65,90deg)  side_offset=-0.047 m (spread -0.053..-0.042)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.049 m (spread -0.056..-0.043)  heading_err=-0.9deg
+n=25/25  GPS=(2.31,0.65,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.050 m (spread -0.058..-0.044)  heading_err=-0.9deg
+n=25/25  GPS=(2.31,0.65,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.052 m (spread -0.060..-0.046)  heading_err=-0.9deg
+n=25/25  GPS=(2.31,0.65,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.054 m (spread -0.063..-0.047)  heading_err=-0.9deg
+n=25/25  GPS=(2.31,0.65,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.056 m (spread -0.065..-0.048)  heading_err=-0.8deg
+n=25/25  GPS=(2.31,0.65,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.058 m (spread -0.067..-0.050)  heading_err=-0.8deg
+n=25/25  GPS=(2.31,0.65,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.060 m (spread -0.068..-0.051)  heading_err=-0.8deg
+n=25/25  GPS=(2.32,0.64,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.062 m (spread -0.070..-0.053)  heading_err=-0.9deg
+n=25/25  GPS=(2.32,0.64,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.064 m (spread -0.071..-0.056)  heading_err=-0.9deg
+n=25/25  GPS=(2.32,0.64,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.066 m (spread -0.072..-0.058)  heading_err=-0.9deg
+n=25/25  GPS=(2.32,0.64,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.067 m (spread -0.072..-0.060)  heading_err=-0.9deg
+n=25/25  GPS=(2.32,0.64,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.069 m (spread -0.073..-0.063)  heading_err=-0.9deg
+n=25/25  GPS=(2.32,0.64,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.070 m (spread -0.073..-0.065)  heading_err=-0.9deg
+n=25/25  GPS=(2.33,0.63,89deg)  nearest_path=(2.25,0.62,90deg)  side_offset=-0.071 m (spread -0.073..-0.067)  heading_err=-0.9deg
+n=25/25  GPS=(2.33,0.63,89deg)  nearest_path=(2.25,0.62,90deg)  side_offset=-0.071 m (spread -0.073..-0.068)  heading_err=-0.9deg
+n=25/25  GPS=(2.33,0.63,89deg)  nearest_path=(2.25,0.62,90deg)  side_offset=-0.072 m (spread -0.073..-0.070)  heading_err=-0.9deg
+n=25/25  GPS=(2.33,0.63,89deg)  nearest_path=(2.25,0.62,90deg)  side_offset=-0.072 m (spread -0.073..-0.069)  heading_err=-0.9deg
+n=25/25  GPS=(2.33,0.63,89deg)  nearest_path=(2.25,0.62,90deg)  side_offset=-0.071 m (spread -0.073..-0.068)  heading_err=-0.9deg
+n=25/25  GPS=(2.33,0.63,89deg)  nearest_path=(2.25,0.62,90deg)  side_offset=-0.071 m (spread -0.073..-0.066)  heading_err=-0.9deg
+n=25/25  GPS=(2.32,0.63,89deg)  nearest_path=(2.25,0.62,90deg)  side_offset=-0.070 m (spread -0.073..-0.064)  heading_err=-0.9deg
+n=25/25  GPS=(2.32,0.62,89deg)  nearest_path=(2.25,0.62,90deg)  side_offset=-0.069 m (spread -0.073..-0.062)  heading_err=-0.9deg
+n=25/25  GPS=(2.32,0.62,89deg)  nearest_path=(2.25,0.62,90deg)  side_offset=-0.067 m (spread -0.072..-0.060)  heading_err=-0.9deg
+n=25/25  GPS=(2.32,0.62,89deg)  nearest_path=(2.25,0.62,90deg)  side_offset=-0.066 m (spread -0.072..-0.058)  heading_err=-0.9deg
+n=25/25  GPS=(2.32,0.62,89deg)  nearest_path=(2.25,0.62,90deg)  side_offset=-0.064 m (spread -0.070..-0.056)  heading_err=-0.9deg
+n=25/25  GPS=(2.32,0.62,89deg)  nearest_path=(2.25,0.62,90deg)  side_offset=-0.062 m (spread -0.069..-0.053)  heading_err=-0.9deg
+n=25/25  GPS=(2.31,0.62,89deg)  nearest_path=(2.25,0.62,90deg)  side_offset=-0.060 m (spread -0.068..-0.052)  heading_err=-0.9deg
+n=25/25  GPS=(2.31,0.62,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.058 m (spread -0.066..-0.050)  heading_err=-0.9deg
+n=25/25  GPS=(2.31,0.62,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.056 m (spread -0.064..-0.049)  heading_err=-0.9deg
+n=25/25  GPS=(2.31,0.62,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.054 m (spread -0.062..-0.048)  heading_err=-0.9deg
+n=25/25  GPS=(2.31,0.63,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.052 m (spread -0.060..-0.047)  heading_err=-0.9deg
+n=25/25  GPS=(2.31,0.63,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.051 m (spread -0.058..-0.046)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.63,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.049 m (spread -0.056..-0.045)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.63,89deg)  nearest_path=(2.25,0.63,90deg)  side_offset=-0.048 m (spread -0.053..-0.044)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.63,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.047 m (spread -0.052..-0.043)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.63,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.046 m (spread -0.050..-0.043)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.63,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.045 m (spread -0.049..-0.043)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.64,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.045 m (spread -0.048..-0.043)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.64,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.044 m (spread -0.047..-0.043)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.64,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.044 m (spread -0.046..-0.043)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.64,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.043 m (spread -0.045..-0.043)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.64,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.043 m (spread -0.044..-0.043)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.64,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.043 m (spread -0.044..-0.043)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.64,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.043 m (spread -0.045..-0.043)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.64,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.044 m (spread -0.046..-0.043)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.044 m (spread -0.047..-0.043)  heading_err=-0.8deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.045 m (spread -0.048..-0.043)  heading_err=-0.8deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.046 m (spread -0.049..-0.043)  heading_err=-0.9deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.046 m (spread -0.051..-0.043)  heading_err=-0.8deg
+n=25/25  GPS=(2.30,0.65,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.047 m (spread -0.052..-0.044)  heading_err=-0.8deg
+n=25/25  GPS=(2.30,0.65,90deg)  nearest_path=(2.25,0.68,90deg)  side_offset=-0.050 m (spread -0.086..-0.044)  heading_err=-0.8deg
+n=25/25  GPS=(2.31,0.65,89deg)  nearest_path=(2.25,0.64,90deg)  side_offset=-0.055 m (spread -0.088..-0.045)  heading_err=-0.8deg
+n=25/25  GPS=(2.31,0.66,89deg)  nearest_path=(2.25,0.74,90deg)  side_offset=-0.057 m (spread -0.089..-0.046)  heading_err=-0.7deg
+n= 1/25  GPS=(3.34,1.97,95deg)  nearest_path=(2.25,1.97,90deg)  side_offset=-1.086 m (spread -1.086..-1.086)  heading_err=+5.1deg
+n= 2/25  GPS=(3.23,2.56,87deg)  nearest_path=(2.25,2.57,90deg)  side_offset=-0.975 m (spread -0.992..-0.958)  heading_err=-2.4deg
+n= 1/25  GPS=(3.22,1.90,85deg)  nearest_path=(2.25,1.90,90deg)  side_offset=-0.961 m (spread -0.961..-0.961)  heading_err=-4.8deg
+n= 4/25  GPS=(3.22,1.97,85deg)  nearest_path=(2.25,2.00,90deg)  side_offset=-0.962 m (spread -0.963..-0.961)  heading_err=-4.8deg
+n= 7/25  GPS=(3.22,1.97,85deg)  nearest_path=(2.25,1.93,90deg)  side_offset=-0.962 m (spread -0.964..-0.961)  heading_err=-5.1deg
+n=10/25  GPS=(3.22,1.96,85deg)  nearest_path=(2.25,1.93,90deg)  side_offset=-0.963 m (spread -0.964..-0.961)  heading_err=-5.1deg
+n=13/25  GPS=(3.22,1.95,90deg)  nearest_path=(2.25,1.96,90deg)  side_offset=-0.968 m (spread -0.998..-0.961)  heading_err=-4.9deg
+n=16/25  GPS=(3.23,1.95,88deg)  nearest_path=(2.25,1.93,90deg)  side_offset=-0.973 m (spread -0.998..-0.961)  heading_err=-4.2deg
+n=19/25  GPS=(3.23,1.95,86deg)  nearest_path=(2.25,1.96,90deg)  side_offset=-0.977 m (spread -0.998..-0.961)  heading_err=-4.1deg
+n= 2/25  GPS=(3.27,2.28,86deg)  nearest_path=(2.25,2.29,90deg)  side_offset=-1.015 m (spread -1.031..-0.998)  heading_err=-3.7deg
+n= 3/25  GPS=(3.29,2.44,86deg)  nearest_path=(2.25,2.42,90deg)  side_offset=-1.031 m (spread -1.032..-1.031)  heading_err=-3.9deg
+n= 1/25  GPS=(3.25,1.89,86deg)  nearest_path=(2.25,1.89,90deg)  side_offset=-0.998 m (spread -0.998..-0.998)  heading_err=-4.5deg
+n= 4/25  GPS=(3.25,1.89,86deg)  nearest_path=(2.25,1.95,90deg)  side_offset=-0.998 m (spread -1.000..-0.998)  heading_err=-4.9deg
+n= 1/25  GPS=(3.31,2.05,95deg)  nearest_path=(2.25,2.05,90deg)  side_offset=-1.058 m (spread -1.058..-1.058)  heading_err=+4.8deg
+n= 2/25  GPS=(3.25,2.59,88deg)  nearest_path=(2.25,2.55,90deg)  side_offset=-0.996 m (spread -0.996..-0.996)  heading_err=-2.4deg
+n= 5/25  GPS=(3.25,2.60,87deg)  nearest_path=(2.25,2.58,90deg)  side_offset=-0.995 m (spread -0.996..-0.995)  heading_err=-2.5deg
+n= 1/25  GPS=(3.25,2.59,87deg)  nearest_path=(2.25,2.58,90deg)  side_offset=-0.994 m (spread -0.994..-0.994)  heading_err=-2.5deg
+n= 1/25  GPS=(3.25,2.75,88deg)  nearest_path=(2.25,2.75,90deg)  side_offset=-0.993 m (spread -0.993..-0.993)  heading_err=-1.9deg
+n= 3/25  GPS=(3.25,2.66,88deg)  nearest_path=(2.25,2.72,90deg)  side_offset=-0.992 m (spread -0.993..-0.992)  heading_err=-2.3deg
+n= 6/25  GPS=(3.25,2.64,87deg)  nearest_path=(2.25,2.65,90deg)  side_offset=-0.992 m (spread -0.993..-0.991)  heading_err=-2.4deg
+n= 9/25  GPS=(3.25,2.64,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.991 m (spread -0.993..-0.990)  heading_err=-2.4deg
+n=12/25  GPS=(3.25,2.64,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.991 m (spread -0.993..-0.989)  heading_err=-2.5deg
+n= 2/25  GPS=(3.24,2.84,88deg)  nearest_path=(2.25,2.85,90deg)  side_offset=-0.987 m (spread -0.987..-0.987)  heading_err=-1.8deg
+n= 2/25  GPS=(3.24,2.62,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.985 m (spread -0.986..-0.985)  heading_err=-2.5deg
+n= 5/25  GPS=(3.24,2.62,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.984 m (spread -0.986..-0.983)  heading_err=-2.5deg
+n= 8/25  GPS=(3.24,2.62,87deg)  nearest_path=(2.25,2.63,90deg)  side_offset=-0.983 m (spread -0.986..-0.981)  heading_err=-2.5deg
+n=11/25  GPS=(3.24,2.62,87deg)  nearest_path=(2.25,2.59,90deg)  side_offset=-0.982 m (spread -0.986..-0.978)  heading_err=-2.5deg
+n=14/25  GPS=(3.24,2.62,87deg)  nearest_path=(2.25,2.66,90deg)  side_offset=-0.983 m (spread -1.011..-0.977)  heading_err=-2.6deg
+n= 1/25  GPS=(3.23,2.73,88deg)  nearest_path=(2.25,2.73,90deg)  side_offset=-0.975 m (spread -0.975..-0.975)  heading_err=-2.2deg
+n= 4/25  GPS=(3.23,2.66,87deg)  nearest_path=(2.25,2.63,90deg)  side_offset=-0.974 m (spread -0.975..-0.973)  heading_err=-2.5deg
+n= 1/25  GPS=(3.23,2.64,87deg)  nearest_path=(2.25,2.64,90deg)  side_offset=-0.972 m (spread -0.972..-0.972)  heading_err=-2.5deg
+n= 4/25  GPS=(3.23,2.65,87deg)  nearest_path=(2.25,2.67,90deg)  side_offset=-0.971 m (spread -0.972..-0.971)  heading_err=-2.5deg
+n= 7/25  GPS=(3.23,2.65,87deg)  nearest_path=(2.25,2.64,90deg)  side_offset=-0.971 m (spread -0.972..-0.970)  heading_err=-2.5deg
+n=10/25  GPS=(3.23,2.64,87deg)  nearest_path=(2.25,2.61,90deg)  side_offset=-0.970 m (spread -0.972..-0.969)  heading_err=-2.5deg
+n=13/25  GPS=(3.22,2.64,87deg)  nearest_path=(2.25,2.61,90deg)  side_offset=-0.970 m (spread -0.972..-0.969)  heading_err=-2.5deg
+n=16/25  GPS=(3.22,2.64,87deg)  nearest_path=(2.25,2.65,90deg)  side_offset=-0.970 m (spread -0.972..-0.969)  heading_err=-2.5deg
+n=19/25  GPS=(3.22,2.65,87deg)  nearest_path=(2.25,2.68,90deg)  side_offset=-0.970 m (spread -0.972..-0.969)  heading_err=-2.5deg
+n=22/25  GPS=(3.22,2.65,87deg)  nearest_path=(2.25,2.65,90deg)  side_offset=-0.970 m (spread -0.972..-0.969)  heading_err=-2.5deg
+n=25/25  GPS=(3.22,2.65,87deg)  nearest_path=(2.25,2.65,90deg)  side_offset=-0.970 m (spread -0.972..-0.969)  heading_err=-2.5deg
+n= 1/25  GPS=(3.23,2.89,88deg)  nearest_path=(2.25,2.89,90deg)  side_offset=-0.971 m (spread -0.971..-0.971)  heading_err=-1.6deg
+n= 3/25  GPS=(3.23,2.67,87deg)  nearest_path=(2.25,2.65,90deg)  side_offset=-0.973 m (spread -0.973..-0.972)  heading_err=-2.4deg
+n= 6/25  GPS=(3.23,2.66,87deg)  nearest_path=(2.25,2.65,90deg)  side_offset=-0.974 m (spread -0.975..-0.972)  heading_err=-2.5deg
+n= 9/25  GPS=(3.23,2.66,87deg)  nearest_path=(2.25,2.65,90deg)  side_offset=-0.974 m (spread -0.977..-0.972)  heading_err=-2.5deg
+n=12/25  GPS=(3.23,2.66,87deg)  nearest_path=(2.25,2.69,90deg)  side_offset=-0.975 m (spread -0.979..-0.972)  heading_err=-2.5deg
+n=15/25  GPS=(3.23,2.66,87deg)  nearest_path=(2.25,2.65,90deg)  side_offset=-0.976 m (spread -0.981..-0.972)  heading_err=-2.5deg
+n=18/25  GPS=(3.23,2.66,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.977 m (spread -0.983..-0.972)  heading_err=-2.5deg
+n=21/25  GPS=(3.23,2.66,87deg)  nearest_path=(2.25,2.69,90deg)  side_offset=-0.978 m (spread -0.985..-0.972)  heading_err=-2.5deg
+n= 2/25  GPS=(3.24,2.69,87deg)  nearest_path=(2.25,2.68,90deg)  side_offset=-0.987 m (spread -0.988..-0.987)  heading_err=-2.5deg
+n= 5/25  GPS=(3.24,2.66,87deg)  nearest_path=(2.25,2.65,90deg)  side_offset=-0.988 m (spread -0.990..-0.987)  heading_err=-2.5deg
+n= 8/25  GPS=(3.24,2.66,87deg)  nearest_path=(2.25,2.65,90deg)  side_offset=-0.989 m (spread -0.992..-0.987)  heading_err=-2.5deg
+n=11/25  GPS=(3.25,2.65,87deg)  nearest_path=(2.25,2.64,90deg)  side_offset=-0.990 m (spread -0.994..-0.987)  heading_err=-2.6deg
+n= 1/25  GPS=(3.25,2.68,87deg)  nearest_path=(2.25,2.68,90deg)  side_offset=-0.996 m (spread -0.996..-0.996)  heading_err=-2.5deg
+n= 4/25  GPS=(3.25,2.64,87deg)  nearest_path=(2.25,2.64,90deg)  side_offset=-0.997 m (spread -0.998..-0.996)  heading_err=-2.5deg
+n= 7/25  GPS=(3.25,2.65,87deg)  nearest_path=(2.25,2.67,90deg)  side_offset=-0.998 m (spread -0.999..-0.996)  heading_err=-2.5deg
+n=10/25  GPS=(3.25,2.65,87deg)  nearest_path=(2.25,2.70,90deg)  side_offset=-0.998 m (spread -1.001..-0.996)  heading_err=-2.5deg
+n= 2/25  GPS=(3.26,2.85,88deg)  nearest_path=(2.25,2.87,90deg)  side_offset=-1.001 m (spread -1.001..-1.001)  heading_err=-1.8deg
+n= 3/25  GPS=(3.26,2.65,88deg)  nearest_path=(2.25,2.70,90deg)  side_offset=-1.003 m (spread -1.003..-1.002)  heading_err=-2.4deg
+n= 2/25  GPS=(3.26,2.63,87deg)  nearest_path=(2.25,2.63,90deg)  side_offset=-1.004 m (spread -1.004..-1.003)  heading_err=-2.5deg
+n= 5/25  GPS=(3.26,2.63,87deg)  nearest_path=(2.25,2.63,90deg)  side_offset=-1.004 m (spread -1.004..-1.003)  heading_err=-2.5deg
+n= 8/25  GPS=(3.26,2.62,87deg)  nearest_path=(2.25,2.59,90deg)  side_offset=-1.004 m (spread -1.004..-1.003)  heading_err=-2.5deg
+n=11/25  GPS=(3.26,2.62,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-1.004 m (spread -1.005..-1.003)  heading_err=-2.5deg
+n=14/25  GPS=(3.26,2.62,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-1.004 m (spread -1.005..-1.003)  heading_err=-2.5deg
+n=17/25  GPS=(3.26,2.62,87deg)  nearest_path=(2.25,2.65,90deg)  side_offset=-1.004 m (spread -1.005..-1.003)  heading_err=-2.5deg
+n= 1/25  GPS=(3.26,2.62,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-1.003 m (spread -1.003..-1.003)  heading_err=-2.5deg
+n= 4/25  GPS=(3.26,2.63,87deg)  nearest_path=(2.25,2.65,90deg)  side_offset=-1.002 m (spread -1.003..-1.002)  heading_err=-2.5deg
+n= 2/25  GPS=(3.26,2.63,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-1.001 m (spread -1.001..-1.001)  heading_err=-2.5deg
+n= 5/25  GPS=(3.25,2.63,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-1.000 m (spread -1.001..-0.999)  heading_err=-2.5deg
+n= 8/25  GPS=(3.25,2.63,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.999 m (spread -1.001..-0.997)  heading_err=-2.5deg
+n=11/25  GPS=(3.25,2.62,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.998 m (spread -1.001..-0.996)  heading_err=-2.5deg
+n=14/25  GPS=(3.25,2.62,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.998 m (spread -1.001..-0.994)  heading_err=-2.5deg
+n=17/25  GPS=(3.25,2.62,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.997 m (spread -1.001..-0.992)  heading_err=-2.5deg
+n=20/25  GPS=(3.25,2.62,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.996 m (spread -1.001..-0.990)  heading_err=-2.5deg
+n=23/25  GPS=(3.25,2.62,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.995 m (spread -1.001..-0.987)  heading_err=-2.5deg
+n=25/25  GPS=(3.25,2.62,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.993 m (spread -1.001..-0.985)  heading_err=-2.5deg
+n=25/25  GPS=(3.25,2.62,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.991 m (spread -0.999..-0.983)  heading_err=-2.5deg
+n=25/25  GPS=(3.24,2.62,87deg)  nearest_path=(2.25,2.62,90deg)  side_offset=-0.989 m (spread -0.997..-0.981)  heading_err=-2.5deg
+n=25/25  GPS=(3.24,2.62,88deg)  nearest_path=(2.25,2.69,90deg)  side_offset=-0.987 m (spread -0.996..-0.979)  heading_err=-2.5deg
+n= 2/25  GPS=(3.23,2.66,87deg)  nearest_path=(2.25,2.63,90deg)  side_offset=-0.977 m (spread -0.978..-0.977)  heading_err=-2.4deg
+n= 5/25  GPS=(3.23,2.66,88deg)  nearest_path=(2.25,2.70,90deg)  side_offset=-0.977 m (spread -0.978..-0.975)  heading_err=-2.4deg
+n= 2/25  GPS=(3.23,2.62,87deg)  nearest_path=(2.25,2.60,90deg)  side_offset=-0.974 m (spread -0.975..-0.974)  heading_err=-2.5deg
+n= 5/25  GPS=(3.23,2.62,87deg)  nearest_path=(2.25,2.63,90deg)  side_offset=-0.974 m (spread -0.975..-0.973)  heading_err=-2.5deg
+n= 1/25  GPS=(3.23,2.64,87deg)  nearest_path=(2.25,2.63,90deg)  side_offset=-0.972 m (spread -0.972..-0.972)  heading_err=-2.5deg
+n= 4/25  GPS=(3.23,2.62,87deg)  nearest_path=(2.25,2.60,90deg)  side_offset=-0.971 m (spread -0.972..-0.971)  heading_err=-2.5deg
+n= 7/25  GPS=(3.23,2.63,87deg)  nearest_path=(2.25,2.63,90deg)  side_offset=-0.976 m (spread -1.005..-0.970)  heading_err=-2.7deg
+n= 1/25  GPS=(3.22,2.64,87deg)  nearest_path=(2.25,2.63,90deg)  side_offset=-0.970 m (spread -0.970..-0.970)  heading_err=-2.5deg
+n= 4/25  GPS=(3.22,2.65,87deg)  nearest_path=(2.25,2.63,90deg)  side_offset=-0.970 m (spread -0.970..-0.970)  heading_err=-2.5deg
+n= 1/25  GPS=(3.23,1.93,85deg)  nearest_path=(2.25,1.93,90deg)  side_offset=-0.972 m (spread -0.972..-0.972)  heading_err=-5.1deg
+n= 1/25  GPS=(3.23,3.07,85deg)  nearest_path=(2.25,3.07,90deg)  side_offset=-0.972 m (spread -0.972..-0.972)  heading_err=-4.8deg
+n= 1/25  GPS=(3.26,2.73,85deg)  nearest_path=(2.25,2.73,90deg)  side_offset=-1.007 m (spread -1.007..-1.007)  heading_err=-5.4deg
+n= 1/25  GPS=(3.23,3.14,86deg)  nearest_path=(2.25,3.14,90deg)  side_offset=-0.974 m (spread -0.974..-0.974)  heading_err=-4.1deg
+n= 1/25  GPS=(3.23,3.30,85deg)  nearest_path=(2.25,3.30,90deg)  side_offset=-0.976 m (spread -0.976..-0.976)  heading_err=-4.8deg
+n= 1/25  GPS=(3.23,3.34,85deg)  nearest_path=(2.25,3.34,90deg)  side_offset=-0.977 m (spread -0.977..-0.977)  heading_err=-4.8deg
+n= 2/25  GPS=(3.26,3.17,90deg)  nearest_path=(2.25,3.14,90deg)  side_offset=-1.008 m (spread -1.009..-1.008)  heading_err=+1.0deg
+n= 1/25  GPS=(3.27,3.14,91deg)  nearest_path=(2.25,3.14,90deg)  side_offset=-1.010 m (spread -1.010..-1.010)  heading_err=+1.3deg
+n= 4/25  GPS=(3.27,3.10,88deg)  nearest_path=(2.25,3.07,90deg)  side_offset=-1.012 m (spread -1.014..-1.010)  heading_err=-0.3deg
+n= 7/25  GPS=(3.27,3.09,88deg)  nearest_path=(2.25,3.04,90deg)  side_offset=-1.013 m (spread -1.016..-1.010)  heading_err=-0.5deg
+n=10/25  GPS=(3.27,3.08,88deg)  nearest_path=(2.25,3.07,90deg)  side_offset=-1.015 m (spread -1.018..-1.010)  heading_err=-0.7deg
+n=13/25  GPS=(3.27,3.07,87deg)  nearest_path=(2.25,3.04,90deg)  side_offset=-1.016 m (spread -1.021..-1.010)  heading_err=-1.1deg
+n=16/25  GPS=(3.27,3.06,87deg)  nearest_path=(2.25,3.04,90deg)  side_offset=-1.017 m (spread -1.023..-1.010)  heading_err=-1.4deg
+n=19/25  GPS=(3.27,3.06,87deg)  nearest_path=(2.25,3.04,90deg)  side_offset=-1.018 m (spread -1.026..-1.010)  heading_err=-1.4deg
+n= 1/25  GPS=(3.28,3.27,88deg)  nearest_path=(2.25,3.27,90deg)  side_offset=-1.027 m (spread -1.027..-1.027)  heading_err=-1.9deg
+n= 3/25  GPS=(3.28,3.06,89deg)  nearest_path=(2.25,3.07,90deg)  side_offset=-1.029 m (spread -1.029..-1.029)  heading_err=-2.2deg
+n= 6/25  GPS=(3.28,3.06,89deg)  nearest_path=(2.25,3.11,90deg)  side_offset=-1.030 m (spread -1.031..-1.029)  heading_err=-2.2deg
+n= 9/25  GPS=(3.29,3.06,88deg)  nearest_path=(2.25,3.07,90deg)  side_offset=-1.031 m (spread -1.033..-1.029)  heading_err=-1.9deg
+n=12/25  GPS=(3.29,3.06,87deg)  nearest_path=(2.25,3.06,90deg)  side_offset=-1.032 m (spread -1.035..-1.029)  heading_err=-2.0deg
+n=15/25  GPS=(3.29,3.05,87deg)  nearest_path=(2.25,3.02,90deg)  side_offset=-1.033 m (spread -1.037..-1.029)  heading_err=-2.2deg
+n=18/25  GPS=(3.29,3.05,89deg)  nearest_path=(2.25,3.08,90deg)  side_offset=-1.033 m (spread -1.037..-1.029)  heading_err=-2.2deg
+n=21/25  GPS=(3.29,3.05,87deg)  nearest_path=(2.25,3.01,90deg)  side_offset=-1.034 m (spread -1.038..-1.029)  heading_err=-2.2deg
+n=24/25  GPS=(3.29,3.04,87deg)  nearest_path=(2.25,3.00,90deg)  side_offset=-1.035 m (spread -1.039..-1.029)  heading_err=-2.2deg
+n=25/25  GPS=(3.29,3.04,88deg)  nearest_path=(2.25,3.03,90deg)  side_offset=-1.036 m (spread -1.039..-1.029)  heading_err=-2.2deg
+n=25/25  GPS=(3.29,3.03,89deg)  nearest_path=(2.25,3.06,90deg)  side_offset=-1.037 m (spread -1.040..-1.031)  heading_err=-2.2deg
+n=25/25  GPS=(3.29,3.02,87deg)  nearest_path=(2.25,2.99,90deg)  side_offset=-1.038 m (spread -1.040..-1.033)  heading_err=-2.4deg
+n=25/25  GPS=(3.29,3.01,87deg)  nearest_path=(2.25,2.99,90deg)  side_offset=-1.038 m (spread -1.040..-1.035)  heading_err=-2.5deg
+n=25/25  GPS=(3.29,3.01,87deg)  nearest_path=(2.25,2.99,90deg)  side_offset=-1.038 m (spread -1.040..-1.037)  heading_err=-2.4deg
+n=25/25  GPS=(3.29,3.01,87deg)  nearest_path=(2.25,2.99,90deg)  side_offset=-1.038 m (spread -1.040..-1.036)  heading_err=-2.4deg
+n=25/25  GPS=(3.29,3.00,87deg)  nearest_path=(2.25,2.99,90deg)  side_offset=-1.038 m (spread -1.040..-1.035)  heading_err=-2.4deg
+n=25/25  GPS=(3.29,3.00,88deg)  nearest_path=(2.25,3.06,90deg)  side_offset=-1.038 m (spread -1.040..-1.033)  heading_err=-2.4deg
+n=25/25  GPS=(3.29,3.00,87deg)  nearest_path=(2.25,3.02,90deg)  side_offset=-1.037 m (spread -1.040..-1.032)  heading_err=-2.3deg
+n=25/25  GPS=(3.29,3.00,88deg)  nearest_path=(2.25,3.06,90deg)  side_offset=-1.036 m (spread -1.039..-1.029)  heading_err=-2.3deg
+n=25/25  GPS=(3.29,3.00,87deg)  nearest_path=(2.25,2.99,90deg)  side_offset=-1.034 m (spread -1.039..-1.028)  heading_err=-2.4deg
+n=25/25  GPS=(3.29,3.00,87deg)  nearest_path=(2.25,3.00,90deg)  side_offset=-1.033 m (spread -1.038..-1.025)  heading_err=-2.4deg
+n=25/25  GPS=(3.29,3.00,87deg)  nearest_path=(2.25,3.00,90deg)  side_offset=-1.031 m (spread -1.038..-1.023)  heading_err=-2.4deg
+n=25/25  GPS=(3.28,3.00,87deg)  nearest_path=(2.25,3.00,90deg)  side_offset=-1.029 m (spread -1.036..-1.021)  heading_err=-2.4deg
+n=25/25  GPS=(3.28,3.00,87deg)  nearest_path=(2.25,3.01,90deg)  side_offset=-1.027 m (spread -1.035..-1.020)  heading_err=-2.4deg
+n=25/25  GPS=(3.28,3.01,87deg)  nearest_path=(2.25,3.02,90deg)  side_offset=-1.026 m (spread -1.033..-1.020)  heading_err=-2.5deg
+n=25/25  GPS=(3.28,3.01,87deg)  nearest_path=(2.25,3.02,90deg)  side_offset=-1.024 m (spread -1.032..-1.019)  heading_err=-2.5deg
+n=25/25  GPS=(3.28,3.01,87deg)  nearest_path=(2.25,3.03,90deg)  side_offset=-1.023 m (spread -1.029..-1.019)  heading_err=-2.5deg
+n=25/25  GPS=(3.28,3.02,89deg)  nearest_path=(2.25,3.10,90deg)  side_offset=-1.022 m (spread -1.028..-1.019)  heading_err=-2.5deg
+n=25/25  GPS=(3.28,3.02,87deg)  nearest_path=(2.25,3.04,90deg)  side_offset=-1.021 m (spread -1.025..-1.019)  heading_err=-2.5deg
+n=25/25  GPS=(3.28,3.03,87deg)  nearest_path=(2.25,3.04,90deg)  side_offset=-1.021 m (spread -1.023..-1.019)  heading_err=-2.5deg
+n=25/25  GPS=(3.28,3.04,88deg)  nearest_path=(2.25,3.08,90deg)  side_offset=-1.020 m (spread -1.021..-1.019)  heading_err=-2.5deg
+n=25/25  GPS=(3.27,3.04,88deg)  nearest_path=(2.25,3.09,90deg)  side_offset=-1.020 m (spread -1.021..-1.019)  heading_err=-2.4deg
+n=25/25  GPS=(3.27,3.05,87deg)  nearest_path=(2.25,3.06,90deg)  side_offset=-1.020 m (spread -1.021..-1.019)  heading_err=-2.4deg
+n=25/25  GPS=(3.27,3.05,87deg)  nearest_path=(2.25,3.06,90deg)  side_offset=-1.020 m (spread -1.021..-1.019)  heading_err=-2.4deg
+n=25/25  GPS=(3.27,3.06,87deg)  nearest_path=(2.25,3.06,90deg)  side_offset=-1.020 m (spread -1.021..-1.019)  heading_err=-2.4deg
+n=25/25  GPS=(3.27,3.06,87deg)  nearest_path=(2.25,3.06,90deg)  side_offset=-1.020 m (spread -1.020..-1.019)  heading_err=-2.4deg
+n=25/25  GPS=(3.27,3.06,87deg)  nearest_path=(2.25,3.07,90deg)  side_offset=-1.020 m (spread -1.020..-1.019)  heading_err=-2.4deg
+n=25/25  GPS=(3.27,3.07,87deg)  nearest_path=(2.25,3.07,90deg)  side_offset=-1.020 m (spread -1.020..-1.019)  heading_err=-2.4deg
+n=25/25  GPS=(3.27,3.07,87deg)  nearest_path=(2.25,3.07,90deg)  side_offset=-1.020 m (spread -1.020..-1.019)  heading_err=-2.4deg
+n=25/25  GPS=(3.27,3.07,87deg)  nearest_path=(2.25,3.07,90deg)  side_offset=-1.020 m (spread -1.020..-1.019)  heading_err=-2.4deg
+n=25/25  GPS=(3.27,3.07,87deg)  nearest_path=(2.25,3.07,90deg)  side_offset=-1.020 m (spread -1.020..-1.019)  heading_err=-2.5deg
+n=25/25  GPS=(3.27,3.07,87deg)  nearest_path=(2.25,3.07,90deg)  side_offset=-1.020 m (spread -1.021..-1.019)  heading_err=-2.5deg
+n=25/25  GPS=(3.27,3.07,87deg)  nearest_path=(2.25,3.07,90deg)  side_offset=-1.020 m (spread -1.021..-1.019)  heading_err=-2.5deg
+n=25/25  GPS=(3.27,3.08,87deg)  nearest_path=(2.25,3.10,90deg)  side_offset=-1.020 m (spread -1.021..-1.019)  heading_err=-2.5deg
+n= 1/25  GPS=(3.24,3.56,91deg)  nearest_path=(2.25,3.57,90deg)  side_offset=-0.985 m (spread -0.985..-0.985)  heading_err=+1.3deg
+n= 1/25  GPS=(3.25,1.86,82deg)  nearest_path=(2.25,1.86,90deg)  side_offset=-0.991 m (spread -0.991..-0.991)  heading_err=-8.3deg
+n= 1/25  GPS=(2.96,0.88,43deg)  nearest_path=(2.25,0.87,90deg)  side_offset=-0.710 m (spread -0.710..-0.710)  heading_err=-47.5deg
+n= 1/25  GPS=(3.95,1.59,-50deg)  nearest_path=(2.25,1.59,90deg)  side_offset=-1.697 m (spread -1.697..-1.697)  heading_err=-140.5deg
+n= 1/25  GPS=(3.23,2.11,60deg)  nearest_path=(2.25,2.11,90deg)  side_offset=-0.972 m (spread -0.972..-0.972)  heading_err=-29.9deg
+n= 1/25  GPS=(3.25,2.41,84deg)  nearest_path=(2.25,2.41,90deg)  side_offset=-0.993 m (spread -0.993..-0.993)  heading_err=-6.4deg
+n= 1/25  GPS=(3.09,2.81,126deg)  nearest_path=(2.25,2.81,90deg)  side_offset=-0.835 m (spread -0.835..-0.835)  heading_err=+35.7deg
+n= 1/25  GPS=(2.95,2.90,140deg)  nearest_path=(2.25,2.90,90deg)  side_offset=-0.695 m (spread -0.695..-0.695)  heading_err=+49.7deg
+n= 2/25  GPS=(2.79,2.76,153deg)  nearest_path=(2.25,2.76,90deg)  side_offset=-0.540 m (spread -0.557..-0.523)  heading_err=+61.8deg
+n= 5/25  GPS=(2.78,2.81,165deg)  nearest_path=(2.25,2.85,90deg)  side_offset=-0.528 m (spread -0.557..-0.520)  heading_err=+67.3deg
+n= 8/25  GPS=(2.78,2.80,164deg)  nearest_path=(2.25,2.78,90deg)  side_offset=-0.525 m (spread -0.557..-0.520)  heading_err=+69.9deg
+n=11/25  GPS=(2.78,2.80,165deg)  nearest_path=(2.25,2.81,90deg)  side_offset=-0.524 m (spread -0.557..-0.520)  heading_err=+71.1deg
+n=14/25  GPS=(2.78,2.80,165deg)  nearest_path=(2.25,2.81,90deg)  side_offset=-0.524 m (spread -0.557..-0.520)  heading_err=+71.9deg
+n=17/25  GPS=(2.78,2.80,165deg)  nearest_path=(2.25,2.77,90deg)  side_offset=-0.523 m (spread -0.557..-0.520)  heading_err=+72.5deg
+n=20/25  GPS=(2.77,2.80,166deg)  nearest_path=(2.25,2.80,90deg)  side_offset=-0.520 m (spread -0.557..-0.488)  heading_err=+72.9deg
+n= 3/25  GPS=(2.64,2.88,173deg)  nearest_path=(2.25,2.89,90deg)  side_offset=-0.387 m (spread -0.421..-0.353)  heading_err=+80.7deg
+n= 6/25  GPS=(2.61,2.86,179deg)  nearest_path=(2.25,2.82,90deg)  side_offset=-0.353 m (spread -0.421..-0.318)  heading_err=+84.3deg
+n= 9/25  GPS=(2.60,2.85,180deg)  nearest_path=(2.25,2.79,90deg)  side_offset=-0.341 m (spread -0.421..-0.318)  heading_err=+86.3deg
+n= 1/25  GPS=(1.90,4.04,-91deg)  nearest_path=(2.13,4.21,126deg)  side_offset=+0.281 m (spread +0.281..+0.281)  heading_err=+143.1deg
+n= 3/25  GPS=(0.86,3.80,-90deg)  nearest_path=(0.90,3.81,-89deg)  side_offset=-0.044 m (spread -0.066..-0.033)  heading_err=-1.8deg
+n= 6/25  GPS=(0.84,3.80,-90deg)  nearest_path=(0.90,3.81,-89deg)  side_offset=-0.055 m (spread -0.067..-0.033)  heading_err=-1.1deg
+n= 9/25  GPS=(0.84,3.81,-90deg)  nearest_path=(0.90,3.81,-89deg)  side_offset=-0.059 m (spread -0.068..-0.033)  heading_err=-0.9deg
+n=12/25  GPS=(0.84,3.81,-90deg)  nearest_path=(0.90,3.81,-89deg)  side_offset=-0.059 m (spread -0.068..-0.033)  heading_err=-0.8deg
+n=15/25  GPS=(0.84,3.81,-90deg)  nearest_path=(0.90,3.81,-89deg)  side_offset=-0.059 m (spread -0.069..-0.033)  heading_err=-0.7deg
+n=18/25  GPS=(0.84,3.81,-90deg)  nearest_path=(0.90,3.81,-89deg)  side_offset=-0.061 m (spread -0.070..-0.033)  heading_err=-0.7deg
+n=21/25  GPS=(0.84,3.81,-90deg)  nearest_path=(0.90,3.81,-89deg)  side_offset=-0.060 m (spread -0.071..-0.033)  heading_err=-0.7deg
+n=24/25  GPS=(0.84,3.81,-90deg)  nearest_path=(0.90,3.81,-89deg)  side_offset=-0.062 m (spread -0.073..-0.033)  heading_err=-0.7deg
+n=25/25  GPS=(0.83,3.81,-90deg)  nearest_path=(0.90,3.81,-89deg)  side_offset=-0.066 m (spread -0.074..-0.035)  heading_err=-0.5deg
+n=25/25  GPS=(0.83,3.81,-90deg)  nearest_path=(0.90,3.81,-89deg)  side_offset=-0.065 m (spread -0.074..-0.035)  heading_err=-0.5deg
+n=25/25  GPS=(0.83,3.81,-90deg)  nearest_path=(0.90,3.82,-90deg)  side_offset=-0.065 m (spread -0.074..-0.035)  heading_err=-0.5deg
+n=25/25  GPS=(0.83,3.81,-90deg)  nearest_path=(0.90,3.82,-90deg)  side_offset=-0.065 m (spread -0.074..-0.036)  heading_err=-0.4deg
+n=25/25  GPS=(0.83,3.82,-90deg)  nearest_path=(0.90,3.82,-90deg)  side_offset=-0.066 m (spread -0.074..-0.036)  heading_err=-0.3deg
+n=25/25  GPS=(0.83,3.82,-90deg)  nearest_path=(0.90,3.82,-90deg)  side_offset=-0.068 m (spread -0.074..-0.038)  heading_err=-0.2deg
+n=25/25  GPS=(0.83,3.82,-90deg)  nearest_path=(0.90,3.82,-90deg)  side_offset=-0.068 m (spread -0.074..-0.038)  heading_err=-0.1deg
+n=25/25  GPS=(0.83,3.82,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.069 m (spread -0.075..-0.041)  heading_err=+0.1deg
+n=25/25  GPS=(0.83,3.82,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.069 m (spread -0.075..-0.041)  heading_err=+0.3deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.068 m (spread -0.075..-0.041)  heading_err=+0.5deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.070 m (spread -0.075..-0.041)  heading_err=+0.7deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.069 m (spread -0.075..-0.041)  heading_err=+0.8deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.071 m (spread -0.075..-0.041)  heading_err=+0.9deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.071 m (spread -0.075..-0.041)  heading_err=+1.0deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.071 m (spread -0.075..-0.041)  heading_err=+1.1deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.072 m (spread -0.075..-0.042)  heading_err=+1.2deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.071 m (spread -0.075..-0.042)  heading_err=+1.2deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.068 m (spread -0.075..-0.042)  heading_err=+1.1deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.070 m (spread -0.075..-0.042)  heading_err=+1.1deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.070 m (spread -0.075..-0.042)  heading_err=+1.1deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.069 m (spread -0.075..-0.042)  heading_err=+1.1deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.068 m (spread -0.075..-0.041)  heading_err=+1.1deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.068 m (spread -0.075..-0.041)  heading_err=+1.1deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.068 m (spread -0.075..-0.041)  heading_err=+1.1deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.068 m (spread -0.075..-0.041)  heading_err=+1.1deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.069 m (spread -0.075..-0.040)  heading_err=+1.1deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.070 m (spread -0.075..-0.040)  heading_err=+1.2deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.070 m (spread -0.075..-0.039)  heading_err=+1.2deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.069 m (spread -0.074..-0.039)  heading_err=+1.2deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.070 m (spread -0.074..-0.039)  heading_err=+1.2deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.069 m (spread -0.074..-0.039)  heading_err=+1.2deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.068 m (spread -0.074..-0.039)  heading_err=+1.2deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.83,-91deg)  side_offset=-0.067 m (spread -0.074..-0.039)  heading_err=+1.2deg
+n=25/25  GPS=(0.83,3.83,-90deg)  nearest_path=(0.90,3.82,-90deg)  side_offset=-0.065 m (spread -0.073..-0.032)  heading_err=+1.1deg
+n=25/25  GPS=(0.84,3.83,-90deg)  nearest_path=(0.90,3.82,-90deg)  side_offset=-0.063 m (spread -0.072..-0.031)  heading_err=+1.0deg
+n= 1/25  GPS=(2.18,1.78,161deg)  nearest_path=(2.25,1.78,90deg)  side_offset=+0.076 m (spread +0.076..+0.076)  heading_err=+71.4deg
+n= 1/25  GPS=(0.89,3.46,-109deg)  nearest_path=(0.90,3.46,-104deg)  side_offset=-0.007 m (spread -0.007..-0.007)  heading_err=-5.0deg
+n= 3/25  GPS=(0.83,3.32,-130deg)  nearest_path=(0.82,3.27,-123deg)  side_offset=-0.016 m (spread -0.032..-0.002)  heading_err=-5.9deg
+n= 3/25  GPS=(0.74,3.21,-139deg)  nearest_path=(0.73,3.16,-136deg)  side_offset=-0.026 m (spread -0.037..-0.020)  heading_err=-3.8deg
+n= 6/25  GPS=(0.71,3.19,-138deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.034 m (spread -0.043..-0.020)  heading_err=-2.1deg
+n= 9/25  GPS=(0.70,3.18,-139deg)  nearest_path=(0.71,3.15,-138deg)  side_offset=-0.029 m (spread -0.043..+0.005)  heading_err=-1.9deg
+n=12/25  GPS=(0.70,3.18,-138deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.032 m (spread -0.043..+0.005)  heading_err=-1.4deg
+n=15/25  GPS=(0.70,3.18,-138deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.033 m (spread -0.043..+0.005)  heading_err=-1.3deg
+n=18/25  GPS=(0.69,3.18,-137deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.033 m (spread -0.043..+0.005)  heading_err=-1.2deg
+n=21/25  GPS=(0.69,3.17,-139deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.033 m (spread -0.044..+0.005)  heading_err=-1.1deg
+n=24/25  GPS=(0.69,3.17,-139deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.032 m (spread -0.044..+0.005)  heading_err=-1.0deg
+n=25/25  GPS=(0.69,3.17,-139deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.030 m (spread -0.044..+0.005)  heading_err=-0.8deg
+n=25/25  GPS=(0.69,3.16,-138deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.030 m (spread -0.045..+0.005)  heading_err=-0.6deg
+n=25/25  GPS=(0.68,3.16,-137deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.031 m (spread -0.046..+0.005)  heading_err=-0.4deg
+n=25/25  GPS=(0.68,3.16,-137deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.033 m (spread -0.047..+0.003)  heading_err=-0.2deg
+n=25/25  GPS=(0.68,3.16,-137deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.034 m (spread -0.049..+0.003)  heading_err=+0.0deg
+n=25/25  GPS=(0.68,3.16,-137deg)  nearest_path=(0.70,3.13,-138deg)  side_offset=-0.036 m (spread -0.053..+0.003)  heading_err=+0.3deg
+n=25/25  GPS=(0.68,3.17,-137deg)  nearest_path=(0.70,3.13,-138deg)  side_offset=-0.037 m (spread -0.057..+0.003)  heading_err=+0.5deg
+n=25/25  GPS=(0.67,3.17,-137deg)  nearest_path=(0.70,3.13,-138deg)  side_offset=-0.039 m (spread -0.061..+0.003)  heading_err=+0.8deg
+n=25/25  GPS=(0.67,3.17,-137deg)  nearest_path=(0.70,3.13,-138deg)  side_offset=-0.046 m (spread -0.064..+0.002)  heading_err=+1.1deg
+n=25/25  GPS=(0.66,3.17,-137deg)  nearest_path=(0.70,3.13,-138deg)  side_offset=-0.049 m (spread -0.067..-0.008)  heading_err=+1.3deg
+n=25/25  GPS=(0.66,3.17,-136deg)  nearest_path=(0.69,3.13,-138deg)  side_offset=-0.052 m (spread -0.071..-0.008)  heading_err=+1.4deg
+n=25/25  GPS=(0.66,3.17,-137deg)  nearest_path=(0.69,3.13,-138deg)  side_offset=-0.057 m (spread -0.075..-0.008)  heading_err=+1.5deg
+n=25/25  GPS=(0.65,3.18,-136deg)  nearest_path=(0.69,3.13,-138deg)  side_offset=-0.060 m (spread -0.079..-0.008)  heading_err=+1.5deg
+n=25/25  GPS=(0.65,3.18,-137deg)  nearest_path=(0.69,3.13,-138deg)  side_offset=-0.064 m (spread -0.083..-0.008)  heading_err=+1.5deg
+n=25/25  GPS=(0.64,3.18,-137deg)  nearest_path=(0.69,3.13,-138deg)  side_offset=-0.070 m (spread -0.086..-0.021)  heading_err=+1.5deg
+n=25/25  GPS=(0.64,3.18,-136deg)  nearest_path=(0.69,3.13,-138deg)  side_offset=-0.073 m (spread -0.089..-0.021)  heading_err=+1.5deg
+n=25/25  GPS=(0.64,3.18,-137deg)  nearest_path=(0.69,3.13,-138deg)  side_offset=-0.077 m (spread -0.091..-0.021)  heading_err=+1.5deg
+n=25/25  GPS=(0.64,3.19,-137deg)  nearest_path=(0.67,3.11,-138deg)  side_offset=-0.079 m (spread -0.092..-0.021)  heading_err=+1.5deg
+n=25/25  GPS=(0.63,3.19,-137deg)  nearest_path=(0.70,3.13,-138deg)  side_offset=-0.084 m (spread -0.094..-0.068)  heading_err=+1.5deg
+n=25/25  GPS=(0.63,3.19,-137deg)  nearest_path=(0.70,3.13,-138deg)  side_offset=-0.086 m (spread -0.094..-0.068)  heading_err=+1.5deg
+n=25/25  GPS=(0.63,3.19,-137deg)  nearest_path=(0.70,3.13,-138deg)  side_offset=-0.089 m (spread -0.094..-0.068)  heading_err=+1.5deg
+n=25/25  GPS=(0.63,3.20,-137deg)  nearest_path=(0.68,3.12,-138deg)  side_offset=-0.089 m (spread -0.094..-0.068)  heading_err=+1.5deg
+n=25/25  GPS=(0.63,3.20,-137deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.090 m (spread -0.094..-0.068)  heading_err=+1.5deg
+n=25/25  GPS=(0.63,3.20,-137deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.090 m (spread -0.094..-0.068)  heading_err=+1.5deg
+n=25/25  GPS=(0.64,3.20,-137deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.090 m (spread -0.094..-0.068)  heading_err=+1.5deg
+n=25/25  GPS=(0.64,3.20,-137deg)  nearest_path=(0.70,3.14,-138deg)  side_offset=-0.089 m (spread -0.094..-0.068)  heading_err=+1.5deg
+n=25/25  GPS=(0.64,3.20,-137deg)  nearest_path=(0.71,3.15,-138deg)  side_offset=-0.089 m (spread -0.094..-0.069)  heading_err=+1.5deg
+n=25/25  GPS=(0.64,3.20,-137deg)  nearest_path=(0.71,3.15,-138deg)  side_offset=-0.087 m (spread -0.094..-0.069)  heading_err=+1.5deg
+n=25/25  GPS=(0.65,3.20,-136deg)  nearest_path=(0.71,3.15,-138deg)  side_offset=-0.084 m (spread -0.094..-0.069)  heading_err=+1.5deg

@@ -1,15 +1,18 @@
 # Camera Lane Correction: Report
 
-> **Combined report for the [camera lane correction plan](../plans/camera_lane_correction.md)**, car A (`192.168.0.151`), from 2026-11-10; car B (`192.168.0.152`) with the same code from §65. New work on this plan is added here as a new dated part, so all results stay in one doc. Current settings: [car_A_setup.md](../car_A_setup.md).
+> **Combined report for the [camera lane correction plan](../plans/camera_lane_correction.md)**, car A (`192.168.0.151`), from 2026-11-10; car B (`192.168.0.152`) with the same code from §65. **The fusion filter has its own report since 2026-11-30: [2026-11-20_sensor_fusion.md](2026-11-20_sensor_fusion.md)** (§48, §49, §52, §61–§63, §71–§73 moved there, same numbers). New work on this plan is added here as a new dated part, so all results stay in one doc. Current settings: [car_A_setup.md](../car_A_setup.md).
 
 **Goal:** see the left and right lane boundaries with a camera, so the car can stay centred in its lane without depending on the lidar GPS and its correction table. Since 2026-11-11 the goal is for the camera to **replace** the `gps_corrections` table completely, not blend with it.
 
-**Status (end of 2026-11-20, after §74; car B: §65, §70):**
+**Status (2026-11-30, after §75; car B: §65, §70):**
+- **Drives I and J (§75, 2026-11-30, after recalibrating car A): two more full laps on C3.** Car A with the current settings: 3 full laps from 3 drives (G, I, J); 16 → 18 passed 4 of 4 (G, I, J, car B drive B). **The GPS is still false on 4 → 14 and in the roundabout** (s 5.4 → 9.95, x ≈ 3.25 instead of 2.25); a parked survey shows it happens with the car standing still. **C3 frozen 2026-11-30 (user): [baselines/2026-11-30_c3/](../../baselines/2026-11-30_c3/BASELINE.md); shared code (`lane_camera.py`, steering, `axle_step`) changes only behind a switch that defaults to today's behaviour. NEXT (proposed): room check on the right of 4 → 14; fusion offline ([fusion report](2026-11-20_sensor_fusion.md)).**
+
+*Status up to the end of 2026-11-20 (fusion bullets moved to the fusion report):*
+
 - **Current code on the cars (since §74):** camera steering with `cs_estimator = 'c3'` (the C3 estimator; the filter `'fusion'` is in the code but off after drives F and H, §63, §73), `cs_dr_model = 'axle'`, `cs_shift_use = True` (camera along-route correction, one usable frame since §68), `use_curve_speed = True`, `steering_trim` −0.04, `v_ref` 0.4: drive E's configuration (§59, the only clean lap with it so far; drive D failed at the 16 → 18 S-bend, car B too, §65). The fusion filter is in the code but off (`'fusion'` switches it on; drive F on it stopped in the roundabout, §63).
 - **Camera steering** (step C3, `use_camera_steer = True`, §35–§40): the car steers on the front camera's offset and heading to the lane; the GPS gives only the position along the route (nudges when it agrees), no correction table.
 - **2026-11-19, general code instead of place-specific fixes:** no planned stop (§42), no start zone before node 0 (the car can start anywhere on the route, pointing along it), no `cs_edge_ignore`, no GPS correction table (§43). Curvature feedforward tried and removed (§44–§46).
 - **Drive of 2026-11-19 (§46):** ~10.5 m at 0.4 m/s to node 16, the furthest so far. The car left its lane in the roundabout: the front camera was blind there for 2.3 m, and (§47) with the old trim it could only reach ~21° of left steering where the roundabout needs 22.3°, so most likely it went wide (outward). Along-route position ~15–17 cm ahead by node 16 after the GPS loss on 4 → 14. ~5 cm dead-reckoning drift through 0 → 2 (first fit at node 2: −8 cm).
-- **Fusion filter, first offline tests (§48–§49, 2026-11-20; later §52, §54, §61–§64):** written and replayed on the §46 and §40 drives; not on the car. Encoder + gyro bridge 0 → 2 to ~1 cm when the along-route position at the curve entry and the parked camera heading are right; the GPS inside the curve (+7 … +8 cm along-route error near node 2 in both drives) currently makes it worse.
 - **Since then (§47):** `steering_trim` −0.14 → **−0.04**, `K_soft` 0.05 in Stanley, curvature speed limit written (off for drive A, **on since drive B**, §51). Each has a one-line revert (§47 table).
 - **Drive A (§50, 2026-11-20):** trim −0.04 confirmed (straights: command ≈ 0, offset −0.1 / +0.5 cm; never at the steering limit). Same stop as §46 (s = 10.02, roundabout blind 2.3 m), **roundabout again outward (user), with the same achieved steering (~21° vs 22.2° needed) while the dead-reckoned estimate said centred**: the cause is the estimate in blind left curves, not the steering limit (revises §47). Node 2 first fit −6.0 cm. Gyro scale ruled out (≤ 1 %).
 - **Drive C (§53, 2026-11-20, after a recalibration): first full lap; roundabout still wide. CAUSE FOUND:** the dead reckoning (`d += sin(h − hExp)·ds`, `hExp` from the rear-axle tangent) carries the **rear** axle's offset, while the camera and Stanley treat `d` as the **front** axle's. On arcs the car therefore steers the rear axle onto the lane (20.7° in the roundabout, 16.1° on 0 → 2: exactly the achieved values in every drive) and the front runs 5.0 / 3.8 cm outward (clearance 3.1 cm). Also explains "went forward, then turned" and the node 2 errors (car model 3–8 cm inward of the camera in all five drives). Revises §47, §50, §51.
@@ -20,20 +23,14 @@
 - **Drive D (§58, 2026-11-20): roundabout fixed** (one correction +19 cm at s 7.56, 81 camera fits in the roundabout, steering 20–23°). **Crossed the divider on the 16 → 18 S-bend** (left arc ends 9.83, right arc 9.85–10.46): camera blind 2.1 m, estimate ~+1 cm, camera then +19 cm; the exit shift (+0.14 m at 9.71) wasn't confirmed (next frames garbage). The along-route error grows ~6–7 % of the distance without GPS (entry +19 cm after 3 m, exit +14–16 cm after 2.2 m): encoder scale or map scale. **NEXT (to agree): tape test of the encoder distance; single clean shift frame accepted; then the S-bend.**
 - **Drive E (§59, 2026-11-20): first clean full lap with the §57 code** (no stop, offsets −1.6 … +3.2 cm wherever the camera measured, S-bend passed on the camera). Same code as D: E's entry correction was +25 cm (D +19), so it reached the S-bend ~8 cm behind instead of ~15: **thin margin**. Tape test not possible now; replaced by §60.
 - **§60 (2026-11-20): no uniform scale error.** From the drives: GPS vs encoder on start → 4 gives k 0.994 ± 0.013 (encoder fine); last good GPS → painted roundabout entry 1.045 ± 0.016, i.e. a ~15–20 cm offset that is about the same in every drive (map vs paint at the roundabout, or GPS along-route bias where it fails), not a scale. Encoder as the mean axle explains ~4 cm in the roundabout. **No `enc_scale` change.**
-- **§61 (2026-11-20, offline): fusion filter with the axle model (encoder = front axle), camera along-route measurements and GPS bias states halves the re-acquisition error on 8 drives (8.3 → 4.0 cm) and rejects no real camera fit** (the old-model filter rejected up to 26); reproduces the ruler (−12.9 / −3.6 vs −11 / −3) and the outward roundabouts. D's S-bend still under-estimated (+7 vs +19). Put on the car (§62).
-- **On the car, not yet driven (§62, 2026-11-20): `cs_estimator = 'fusion'`** (REVERT `'c3'`): the filter steers, with every GPS reading, the camera fits and the camera along-route measurements; safety stops unchanged; copy `lane_camera.py` to the car. Driven (§63).
-- **Drive F (§63, 2026-11-20), first on the fusion filter: stopped mid-roundabout (offset −12 cm).** In the roundabout the camera heading went to −28° while the filter's stayed −19°; the overconfident filter (sd_d 0.4 cm) drifted inward to +3.8 cm (camera +0.8), rejected the next fit, the controller cut the steering and the car really went outward (camera −8 … −10). Camera heading sd 6° removes the rejection and helps all 9 drives slightly, but not the drift; the 8° gap is either s still ~9 cm behind or the paint tighter than the map. Done (§64).
 - **§64 (2026-11-20):** camera heading sd 6° in the filter; **`cs_estimator = 'c3'` on the car for laps** (drive E's configuration); the camera reads arcs ~16 % tighter than the map everywhere (control 2 → 4 too), so the roundabout paint is probably not tighter than the map; a curvature-dependent camera bias (pitch?) explains that and the ~2° heading bias; F's gap most likely the along-route position. **NEXT: laps on 'c3'; camera calibration check (`road_check.py`); then the filter again with a larger sd for single along-route measurements.**
 - **§66 (2026-11-20): layer comparison with a real car; priorities agreed (measurements → estimator → controller). Done: `drive_report.py` (run it on every new drive folder) and `replay_check.py` (10 drives, run before every estimator change; baseline PASS 8/10, car B's S-bend fails, it would have caught drive F). NEXT: camera calibration check, then the filter (target 10/10).**
 - **§67 (2026-11-20): car A's camera hasn't moved** (width 25.4–25.8 cm, pitch within 0.2–0.3° on all days; car B ~1° steeper). **The painted arcs match the map** (the hand-rolled pass reads 2 → 4 at ≈ 1.12 with today's code); **arcs read ~16 % tight only while the car drives itself**, equally at 0.2 and 0.4 m/s. Main suspect: the steering angle (wheels straight when hand-rolled, 14–16° when driving). **NEXT: parked steering test (wheels straight / ±15°, straight lane), then the filter.**
 - **§68 (2026-11-20, not yet driven): one usable camera frame now applies the along-route correction** (`cs_shift_confirm = False`, revert `True`): the missed corrections behind drive D's and car B's S-bend failures. **NEXT: laps (car A, car B), `drive_report.py` on each.**
 - **Drive G (§69, 2026-11-20): full lap with single-frame corrections** (18.2 m, no stop, S-bend passed on the camera; corrections +24.8 before the roundabout, +6.0, +8.3, and one likely wrong −10.3 in the 18 → 12 arc, caught by the GPS). **NEXT: more laps on car A and car B for the success rate.**
 - **Car B drive B (§70, 2026-11-20): almost a full lap** (roundabout and S-bend passed), stopped on the straight before node 0 by the offset stop: **the 12 → 0 straight has no yellow divider (only a thin white line) and no road edge, so the front camera sees nothing there in any drive**; ~1.6 m dead reckoning, car B drifted 12 cm right. **NEXT (to agree): white-line detection offline, and/or GPS sideways where the camera is blind (fusion), left camera later.**
-- **§71 (2026-11-20): holistic plan agreed (the filter as the single estimator, gated by `replay_check.py`).** Step 1: the front camera can't see the 12 → 0 white line reliably (contrast 2–16 grey levels; needs the left camera). **The filter as it stands passes 11/12 drives**, including car B's S-bend (drive A) and blind straight (drive B, estimate −12 where the camera saw −12) and drive F; D's S-bend still under-estimated. Done (§72).
-- **§72 (2026-11-20, not yet driven): the fusion filter is back on the cars** (`cs_estimator = 'fusion'`, revert `'c3'`), with speed lowered and the stop decided by its offset uncertainty (0.2 m/s on blind stretches, stop above 7 cm, blind backstop 3.5 m). D's S-bend: the filter's +11 vs camera +20 (GPS +13) is close enough to act on. **NEXT: laps on both cars.**
-- **Drive H (§73, 2026-11-20): the filter on the car stopped mid-roundabout again** (like F): it followed the camera while the camera saw the lane, but its heading stayed 6–10° more inward than the camera's, it dead-reckoned inward after the camera lost the lane, the controller cut the steering, the car (with a brief loss of achieved steering) went outward → −12 cm stop. No filter setting fixes it in replay. Filter on the car 0/2; C3 single-frame: car A full lap, car B almost. Done (§74).
 - **End of 2026-11-20 (§74): back to `cs_estimator = 'c3'`** (drive G's setup). **Pick up: laps on C3 (both cars); the filter's roundabout offline (§73); open questions on F/H for the user; parked steering test, left camera, per-car settings.**
-- **§61 (2026-11-20): car B, same code, no car-specific tuning needed.** Car A's trim and camera calibration fit car B (straight command +0.2°, lane width 25.3 cm, node 2 −2.4 cm); through the roundabout in lane, then **crossed into the other lane at the 16 → 18 S-bend**: only one good shift frame (+24 cm) at the roundabout entry, so the two-frame rule applied no correction (drive D's failure, larger error). Car B k_gps 1.026 vs car A 0.994: possible ~3 % encoder difference, one drive, no change yet.
+- **§65 (2026-11-20): car B, same code, no car-specific tuning needed.** Car A's trim and camera calibration fit car B (straight command +0.2°, lane width 25.3 cm, node 2 −2.4 cm); through the roundabout in lane, then **crossed into the other lane at the 16 → 18 S-bend**: only one good shift frame (+24 cm) at the roundabout entry, so the two-frame rule applied no correction (drive D's failure, larger error). Car B k_gps 1.026 vs car A 0.994: possible ~3 % encoder difference, one drive, no change yet.
 - **Drive B (§51, 2026-11-20):** speed limit on (0.34 on 0 → 2, 0.30 in the roundabout). **No better:** node 2 first fit −8.7 cm, roundabout outward again (user) with the same steering, stopped at s = 9.50 just before node 16 (camera lost 0.5 m earlier at the roundabout entry). Outward with the along-route estimate behind (B) and ahead (A), so the along-route error isn't the main cause. Same repeatable GPS failure on 4 → 14 at y ≈ 0.4 in both drives. `use_curve_speed` still `True` on the PC (user to decide).
 
 **Where to pick up: two test drives, one change at a time (agreed with the user on 2026-11-19), then the Kalman fusion, then the left camera.** What comes after the full lap (controlled GPS vs camera comparison, repeated trials, measurements for the supervisor, then multi-vehicle) is in [plans/supervisor_feedback_2026-11-05.md](../plans/supervisor_feedback_2026-11-05.md).
@@ -43,20 +40,7 @@
    - achieved steering atan(L · gyro / speed) vs needed in the roundabout (22.3°) and on 16 → 18 (24.4° right), and no long stretches at ±30°;
    - node 2: is the first fit after 0 → 2 still ~−8 cm?
 2. **Done 2026-11-20 (§51), logs `logs/car A/20261120_driveB/`: no gain in the curves.** Drive B: switch on the speed limit (`use_curve_speed = True`; straights 0.40, 0 → 2 0.34, roundabout 0.30, 16 → 18 0.28 m/s) and compare the same curves with drive A (`steer_check.py` on both folders), logs into `logs/car A/<date>_driveB/`. Since §50 the roundabout problem is known to be the estimate, not the steering range, so drive B is not expected to fix it; it tells whether the lower speed changes the curve offsets (0 → 2 at node 2, the roundabout). The simulation predicts smaller offsets only if the camera/servo delays are large (§47); this drive tells whether it is worth keeping.
-3. **Confidence-weighted sensor fusion: GPS + camera + encoder/gyro + map (agreed with the user on 2026-11-19, before the left camera).** The user's direction: **the GPS stays an integral part of the project** (real self-driving cars use GNSS too, and a camera alone has its limits); no single sensor should be relied on alone. Now a camera fit either replaces the offset completely (`cs['d'] = mf_d`) or is ignored, and dead reckoning carries on until a fixed `cs_dr_max` (2.3 m). Instead, a small Kalman filter on offset and heading:
-   - prediction by encoder + gyro, with an uncertainty that grows with distance, faster on tight curves (an along-route error Δs gives a heading error κ·Δs, §46);
-   - each camera fit pulls the estimate in proportion to its confidence (fit rms, `both`/`YE` vs edge-only, curvature change in view), replacing the jump gate, confirmation and re-lock rules with one test on the innovation;
-   - the safety stop triggered by the uncertainty (e.g. > ~3 cm offset sd), not by a fixed distance: earlier on tight curves, later on straights;
-   - **GPS as a full input, along and across the route**, with an honest uncertainty instead of a per-place table: it holds the position along the route (§46: ±3 cm while good, ~3 % drift without it), gives the start position, cross-checks the camera, and carries the car where the camera is blind. Readings that disagree with the estimate beyond their uncertainty are rejected (the false fixes on 4 → 14 would fail this test), and the uncertainty can be learned per drive from how the GPS agrees with the camera on straights;
-   - in the same filter, the position along the route (s) as a state, corrected by the GPS and later by camera curve starts/ends.
-   Test offline first on the §40 and §46 logs with `c3_replay.py`. It also prepares for two cameras with different confidence.
-   - **Started offline on 2026-11-20 (§48), before drives A and B, not on the car:** [qcar/lane_fusion.py](../../qcar/lane_fusion.py) + [tools/replay/fusion_replay.py](../../tools/replay/fusion_replay.py), replayed on the §46 drive. Findings: the raw GPS error is a place-dependent bias (+6 cm node 0, −8 cm on 2 → 4) and needs bias states in the filter; with them all 68 false GPS fixes are rejected and the camera fits are kept; the 0 → 2 and roundabout errors come from the along-route position at the curve entry (≈ 1.6 cm offset per cm); an uncertainty stop would have stopped at s ≈ 8.1 in the roundabout. §40 drive replayed (§49): same along-route mechanism, the dead reckoning itself is accurate, and the GPS along-route error on the 0 → 2 arc repeats (+7 … +8 cm). Next: GPS model on arcs, then along-route position at curve entries, then tuning (§49 "Next steps").
-   - **Drives A and B done and replayed (§50–§52). Before item 4: the dead-reckoning axle fix of §53 (it changes `lane_fusion.predict` too, so the GPS-on-arcs work should start from the fixed model), then item 4 (GPS model on arcs) on all five drives (§40, §46, A, B, C).** §52: raw GPS sideways bias repeats by place within ~2 cm (§46, A, B); GPS on the 0 → 2 arc makes node 2 worse in all four drives (`full` 4–7 cm out); parked camera heading −1.15° / −2.06° in A / B (C3 discards it); in the roundabout the filter's uncertainty reaches 26–30 cm (nothing measures the car there). Logs `logs/car A/20261120_driveA/` (raw frames `20261120_190909`) and `20261120_driveB/` (`20261120_193052`). Items 1–3 below are done (§50–§52):
-     1. evaluate each drive as planned in steps 1 and 2 above (trim, steering, node 2), from its own folder;
-     2. replay each drive: `python tools/replay/c3_replay.py <folder>/raw_frames/<drive> <folder>/odometry_drive.csv <folder>/vehicle_control.log <folder>/lane_camera.csv`, then `python tools/replay/fusion_replay.py <folder>/odometry_drive.csv <folder>/vehicle_control.log <folder>/lane_camera.csv <c3_replay csv>` and `python tools/replay/fusion_drive_checks.py <folder> <c3_replay csv>`;
-     3. compare with §49's tables (GPS minus camera along/across, node 2 re-acquisition, sensitivity, parked heading). Drive A/B are the first logs with the new trim (−0.04) and at 0.4 m/s on 0 → 2, and the first with raw GPS (no table) on the lower map besides §46;
-     4. then continue §49 "Next steps" (GPS model on arcs first) on all four drives.
-   - **Related GPS work:** the false fix on 4 → 14 (x ≈ 3.2 instead of 2.28 in every drive since 2026-11-11, §6, §46) was deferred (§13). With the GPS as an integral sensor it should be looked at: `check_pose.py` survey of 4 → 14, the room near x ≈ 3.2, y ≈ 2, and whether a landmark or recalibration removes it.
+3. **Sensor fusion** has its own report since 2026-11-30: [2026-11-20_sensor_fusion.md](2026-11-20_sensor_fusion.md) (design, offline replays, drives F and H, where to pick up).
 4. **Then the left camera for the curves (plan step 3b)**, below: both blind stretches (0 → 2, the roundabout) are left curves, and the §46 left frames show the roundabout lane clearly. Still open after that: the along-route position drift without GPS (§46), and the rear axle running 3.8 cm inside on 0 → 2 (§44).
 
 **Left camera (plan step 3b), chosen by the user on 2026-11-18.** Goal: measure the lane beside the car in curves like 0 → 2 and the roundabout, where the front camera is blind, so they're driven on a measurement instead of dead reckoning.
@@ -1120,119 +1104,11 @@ The simulation assumes the steering reaches what is commanded (perfect trim), so
 
 ## 48. Fusion filter, first offline test on the §46 drive (2026-11-20, PC only, not on the car)
 
-**Done before drives A and B (user's choice, 2026-11-19):** the filter is replayed on logs only; `vehicle_control.py` is unchanged, so drives A and B still test one change each.
-
-**Code:** [qcar/lane_fusion.py](../../qcar/lane_fusion.py) (filter, pure numpy, importable by `vehicle_control.py` later), [tools/replay/fusion_replay.py](../../tools/replay/fusion_replay.py) (replay, held-out test, plot). Run: `python tools/replay/fusion_replay.py "logs/car A/Fresh_Log/odometry_drive.csv" "logs/car A/Fresh_Log/vehicle_control.log" "logs/car A/Fresh_Log/lane_camera.csv"` → `Fresh_Log/fusion_replay.csv/.png`. All numbers in `lane_fusion.DEFAULTS` are first guesses, not tuned.
-
-**Filter:** extended Kalman filter, state `[s, d, psi, b_al, b_lat]`: front-axle position along the route, offset, body heading in map coordinates, GPS error along / across the route. The heading to the lane is `psi − th(s)`, so an along-route error turns into a heading error κ·Δs on arcs (§46) inside the filter's own uncertainty. Prediction: encoder × 0.98 + gyro. Updates: camera offset (and heading where the C3 rules allow it), with sd from the fit source and rms; GPS x, y, heading. One chi-square test on each reading's innovation replaces the jump gate, confirmation and re-lock rules. `cs_max_head_fit` (§40) stays: it rejects implausible fits, not readings that disagree with the estimate. Baseline: `c3_replay.py` on the same drive gives 196 fits / 75 GPS corrections (the car: 197 / 76), so it reproduces the car's C3 estimator.
-
-**1. The raw GPS error is a place-dependent bias, not noise.** Raw GPS position minus the camera-based estimate, at the GPS point: **+4 … +6 cm** at the start and node 0, **−7 … −9 cm** on 2 → 4, steady over ≥ 1 m (the error the old table held: its 2 → 4 row was −6.4 cm, §43). Along the route, too: up to −7 cm at s 3.6–4.1. With each reading treated as independent (±4 cm, mode `white`), 5 readings/s gave false certainty: the filter followed the GPS to −12 cm and **rejected 150 of 199 good camera fits**. Hence the bias states: Gauss-Markov in distance, sd 6 cm, correlation length 1 m, reading noise 1.5 cm (mode `full`).
-
-**Process noise (fixed during this step):** the first version added the along-route and gyro-scale noise as `(q·ds)²` per 20 ms step, which sums to almost nothing, so the along-route sd stayed flat (5 cm) without GPS. Now `q_s² · |ds|` (0.05 m/√m) and `q_psi_scale² · |dψ|`. The numbers below are after the fix.
-
-**2. Full replay (`full` = GPS with bias states):**
-
-| | full | white | along | none |
-|---|---|---|---|---|
-| Camera fits used / rejected | 199 / 0 | 181 / 18 | 203 / 1 | 199 / 0 |
-| GPS used / rejected | 66 / 68 | 65 / 69 | 93 / 41 | – |
-| Offset sd > 3 cm (s mod L) | 1.26–2.05 (max 4.4), 8.10–9.20 (max 19.6), 9.52–9.94 | – | 1.71–2.06, 8.52–10.28 | 0.96–2.09 (max 12.4), 8.10–9.19 (max 21.6), 9.52–9.95 |
-| Along-route sd at the roundabout entry | 9.0 cm | | 2.4 cm | 10.1 cm |
-
-- **All 68 GPS readings from the 4 → 14 false solution to the stop (x ≈ 3.2 and the rest) were rejected by the innovation test,** and the one good reading at the stop (0.89, 3.82) was accepted.
-- `along` (along-route part only, no sideways check) accepts some of the false readings once the along-route sd is honest (93 used, max |d| 60 cm): C3 needs its `cs_gps_lat_gate` for this reason. `full` checks the whole reading and doesn't.
-- **The offset uncertainty goes above 3 cm in exactly the two places the car had trouble: the 0 → 2 curve and the roundabout.** In the roundabout it reaches ~20 cm: without GPS since 4 → 14 the along-route sd is ~9 cm at the entry, and κ·Δs (1.48 /m × 9 cm ≈ 8°) makes the offset unknown within a metre. **An uncertainty stop would have stopped the car at s ≈ 8.1, about 0.5 m into the roundabout**, instead of the fixed `cs_dr_max` stop at 10.0. Where the car physically left the lane in the roundabout is unknown, so it can't be said whether this was early enough. With a 3 cm stop, every drive as now would also stop in 0 → 2.
-
-**3. Held-out test:** camera fits hidden over 1 m windows (every 0.25 m), prediction just before the next fit vs that fit:
-
-| GPS mode | 2.3–4.4 (node 2 → 4, GPS good), 5 windows | 4.4–7.4 (4 → 14, no GPS), 8 windows |
-|---|---|---|
-| full | rms 3.4 cm, max 4.9; error/sd 1.3 | rms 1.0, max 2.1; error/sd 0.74 |
-| along | rms 4.0, max 6.9; 1.6 | rms 0.7, max 1.3; 0.78 |
-| none | rms 2.9, max 4.5; 0.74 | rms 0.6, max 1.1; 0.47 |
-| white | rms 7.1, max 8.1; 4.8 | rms 0.9; 0.69 |
-
-- On the 4 → 14 straight, 1 m blind is harmless (≤ 2 cm) and the filter's sd is about right or conservative.
-- On node 2 → 4 the errors are 3–4 cm. The GPS (`full`) doesn't help yet there: its bias changes from −2 to −9 cm within ~0.3 m (s 2.4–2.7), faster than the 1 m correlation length, and the sd is slightly too small (1.3).
-
-**4. The 0 → 2 bridge: the error comes from the along-route position at the curve entry.** At node 2 (first fit after the gap) the camera reads −8.0 cm. Predictions: C3 −3.2 (its log line), fusion `full` −15.4 ± 4.3, `along` −16.3 ± 4.0, `none` −17.3 ± 12.4. Cause: at the curve entry (s ≈ 0.32, curvature 1.1 /m, expected heading −16° within one wheelbase) the fusion's s was **5–7 cm ahead** of the car's, so it subtracted 3–5° too much lane tangent, drifting 8–9 cm per metre. Sensitivity (`none`, start s shifted; before the process-noise fix, which doesn't change the prediction in this mode):
-
-| s at curve entry vs the car's | −3.3 cm | −0.2 | +1.8 | +4.6 | +6.6 | +7.8 |
-|---|---|---|---|---|---|---|
-| Node 2 prediction (camera −8.0) | −4.2 | **−7.9** | −11.1 | −14.2 | −17.4 | −20.5 |
-
-- **About 1.6 cm of offset error at node 2 per cm of along-route error at the curve entry.** The same mechanism as the roundabout (§46), here on 0 → 2.
-- With the car's s, the fusion predicts −7.9 against −8.0. Part of its difference from C3 (−3.2) is the camera heading while parked (−0.9°, all 13 parked YE fits): the fusion keeps it, C3 discards it because the 0 → 2 curve is within `cs_head_window` of the start. 1° over the ~1.7 m bridge ≈ 3 cm. **One drive, one point: not yet evidence that the fusion is better.**
-- The car's s at the curve entry was closer to right than the fusion's: C3's along-route GPS nudges (gain 0.2, no bias) pulled it back ~6 cm from the start position; in the fusion `full` mode the GPS along-route information partly goes into `b_al`.
-
-**What this means:**
-- The structure works: GPS bias states are needed and make the GPS usable with the camera; false GPS fixes are rejected by one test; the uncertainty grows where the car has trouble.
-- **The position along the route at curve entries is the main open problem for every blind stretch** (0 → 2, roundabout). It needs an honest along-route model and, ideally, a measurement there: the GPS along-route (bias prior), and/or the camera seeing the curve start (§23–24: not usable next to intersections) or the left camera.
-- Not on the car yet. Tuning must use more than this drive.
-
-**Next steps (proposed, one at a time):**
-1. Replay the §40 drive (`raw_frames/20261118_234715` with its `odometry_drive.csv`, `lane_camera.csv`, `vehicle_control.log` in `logs/car A/`): same tables, node 2 re-acquisition, to see whether the 1.6 cm/cm sensitivity and the s offset repeat.
-2. Along-route position: compare `b_al` prior / GPS along-route handling (e.g. `gps_sd_bias` along vs across) by the node 2 re-acquisition error on both drives.
-3. Process noise from the held-out tests on both drives (error/sd ≈ 1), then the stop rule. Base it on clearance (|d| + 2 sd against the ~3 cm per side), not a fixed sd.
-4. Drives A and B logs, when they come, replayed the same way before the filter goes on the car.
+*Moved to the [sensor fusion report](2026-11-20_sensor_fusion.md) on 2026-11-30, same § number.*
 
 ## 49. Fusion filter replayed on the §40 drive; both drives compared (2026-11-20, PC only)
 
-**Drive:** §40 (`raw_frames/20261118_234715`, logs in `logs/car A/`), 0.2 m/s, planned stop at s = 6.6. Its GPS lines were logged **with the old correction table applied** (§43), so its GPS errors on the lower map are table-corrected. Run: `python tools/replay/fusion_replay.py "logs/car A/odometry_drive.csv" "logs/car A/vehicle_control.log" "logs/car A/lane_camera.csv" "logs/car A/raw_frames/c3_replay_20261118_234715.csv"` → `logs/car A/fusion_replay_20261118_234715.csv/.png` (the 4th argument, new, is the C3 replay drawn for comparison). C3 replay rerun with the current code: 363 fits, 139 GPS corrections, as in §43. Filter settings as in §48, unchanged.
-
-**1. Replay summary (§40):**
-
-| | full | white | along | none |
-|---|---|---|---|---|
-| Camera fits used / rejected | 364 / 0 | 364 / 0 | 364 / 0 | 364 / 0 |
-| GPS used / rejected | 128 / 49 | 128 / 49 | 158 / 19 | – |
-| Offset sd > 3 cm (s mod L) | 1.34–2.05 (max 4.2) | – | 1.90–2.09 | 0.94–2.02 (max 12.4) |
-
-- All 49 GPS readings of the 4 → 14 false solution were rejected in `full`, as in §46.
-- `white` doesn't fail here (no camera fits rejected): with the table on, the GPS sideways error on 2 → 4 was small (below). It fails where the GPS bias is large (§46).
-
-**2. GPS minus the camera-based estimate (at the GPS point, cm, only where the camera-based offset sd < 1.5 cm):**
-
-| s (mod L) | §40 across (table on) | §46 across (raw) | §40 along | §46 along |
-|---|---|---|---|---|
-| 13.5 (start straight) | +7.8 | +6.4 | +1.1 | −3.1 |
-| 0.0 (node 0) | +9.0 | +3.7 | +1.1 | −3.8 |
-| 0.5 (0 → 2 entry) | +8.9 | +4.9 | +2.8 | +0.1 |
-| 2.0 (node 2) | +4.5 | −4.1 | **+8.5** | **+7.3** |
-| 2.5–3.0 (2 → 4) | +0.2 | −4 … −7.5 | +4.4, +1.8 | +1.0, −3.2 |
-| 3.5–4.0 | −2.5, −0.4 | −7.8, −5.5 | +1.3, +3.0 | −4.0, +0.1 |
-| 4.5–5.0 (4 → 14) | −2.1, 0.0 | −6.7, −7.4 | +6.2, +9.3 | +5.2, +4.0 |
-
-- The table's 2 → 4 rows (§43: −6.4 / +6.4 cm) roughly cancel the raw −6 … −8 cm of §46; at the start and node 0 the (pre-recalibration) table didn't help: +6 … +9 cm in both drives.
-- **Along the route, both drives read +7 … +8 cm too far at node 2** (the end of the 0 → 2 curve) and +4 … +9 cm on 4 → 14. These errors repeat between drives.
-
-**3. Node 2 re-acquisition (first camera fit after the 0 → 2 gap):**
-
-| | §40 (camera −6.3) | §46 (camera −8.0) |
-|---|---|---|
-| C3 estimator | −6.4 | −3.2 |
-| fusion `none` (camera + encoder + gyro) | **−6.9** ± 12.4 | −17.3 ± 12.4 |
-| fusion `none`, s at the curve entry = the car's | −6.9 (it already was: +0.2 cm) | **−7.9** |
-| fusion `full` | −12.2 ± 4.1 | −15.4 ± 4.3 |
-| fusion `full`, GPS not used on arcs (test only) | −8.3 ± 4.8 | −10.7 ± 4.9 |
-| fusion `along` | −17.4 ± 3.5 | −16.3 ± 4.0 |
-| s at the curve entry vs the car's, `none` / `full` | +0.2 / +0.3 cm | +5.8 / +3.7 cm |
-| camera heading while parked | −0.10° | −0.89° |
-
-Sensitivity (`none`, start s shifted): §40 from +6.1 cm (s 8.9 cm behind) to −10.0 (2.2 ahead), **1.45 cm per cm**; §46 1.6 cm per cm (§48).
-
-**What the two drives show:**
-- **Encoder + gyro carry the car through the whole 0 → 2 curve (~1.7 m) to within ~1 cm** when the position along the route at the curve entry and the starting heading are right: −6.9 vs −6.3 (§40), −7.9 vs −8.0 (§46). The dead reckoning itself isn't the weak part.
-- **Why C3 was right in §40 and wrong in §46:** the parked camera heading. C3 discards it at the start (the curve is within `cs_head_window`) and starts with 0°. In §40 the camera said −0.10° (no harm); in §46 −0.89°, ~3–4 cm over the bridge. The fusion keeps it.
-- **The along-route position at the curve entry decides the rest:** ~1.5 cm offset error at node 2 per cm. In §46 the fusion's s was 4–6 cm ahead (the C3 GPS nudges had the car's s closer).
-- **The GPS inside the curve makes it worse, in both drives:** its along-route reading is +7 … +8 cm too far near node 2, so each update pushes s ahead on the arc, which through κ·Δs turns the heading and the offset. Without GPS on arcs the `full` prediction improves by 4–5 cm in both drives. This is a test, not a rule to adopt: the GPS stays an input. The GPS model needs to know that its along-route error on arcs is larger and repeats.
-- **The filter's uncertainty isn't right yet:** `none` says ±12 cm at node 2 where the error is < 1 cm (too pessimistic: gyro / along-route noise too large for 0.2–0.4 m/s); `full` ±4 cm where the error is 4–7 cm (too confident).
-
-**Next steps (proposed, one at a time; paused until drives A and B are done, then run on all four drives, see the top block step 3):**
-1. **GPS model on arcs:** along-route GPS uncertainty that grows with curvature, or a GPS bias with a shorter correlation length on arcs; judged by the node 2 re-acquisition on both drives (target: within ~2 cm, like `none` with the right s). Keep the GPS on straights as now.
-2. **Start of the 0 → 2 curve / along-route position at curve entries:** how well `full` holds s on the start straight (it was +3.7 cm in §46), with the GPS bias at the start (+6 … +9 cm across, ±3 cm along).
-3. **Process noise** from both drives (node 2 and held-out error/sd ≈ 1), then the stop rule (clearance-based).
-4. Then drives A and B (logs replayed the same way) and only then the filter on the car.
+*Moved to the [sensor fusion report](2026-11-20_sensor_fusion.md) on 2026-11-30, same § number.*
 
 ## 50. Drive A (2026-11-20): trim −0.04 works on the straights; the roundabout still went outward
 
@@ -1291,59 +1167,7 @@ Logs: `logs/car A/20261120_driveB/` (`vehicle_control.log`, `odometry_drive.csv`
 
 ## 52. Fusion replays of drives A and B; all four drives compared (2026-11-20, PC only)
 
-Top block step 3, items 2–3. Commands as listed there (raw frames `20261120_190909` / `20261120_193052`). Outputs in each drive's folder: `c3_replay_<drive>.csv/.png`, `fusion_replay_<drive>.csv/.png`. Filter settings unchanged since §48. No code changed.
-
-**C3 replay** (current code, logged camera stream): A 191 fits, 5 waiting, 0 gate rejections, 70 GPS corrections, max 6.0 cm; B 201 fits, 2 waiting, 76 GPS corrections, max 9.1 cm, "would stop" at s = 23.22 (car 23.24). Both reproduce the drives.
-
-**1. Replay summary:**
-
-| | A full | A none | B full | B none |
-|---|---|---|---|---|
-| Camera fits used / rejected | 194 / 0 | 194 / 0 | 203 / 0 | 203 / 0 |
-| GPS used / rejected | 59 / 74 | – | 68 / 78 | – |
-| GPS rejected on 4 → 14 … stop (s 4.4–10) | 71 (all) | – | 76 (all) | – |
-| Offset sd > 3 cm, 0 → 2 (s mod L) | 1.27–1.70 (max 3.9) | 0.94–1.65 (9.3) | 1.29–2.08 (4.2) | 0.94–2.05 (12.4) |
-| Offset sd > 3 cm, roundabout | 8.06–9.70 (**max 29.6**) | 8.07–9.71 (30.6) | 8.05–9.46 (**25.6**) | 8.04–9.48 (26.7) |
-| Held-out 4 → 14 (s 4.4–7.4): rms / predicted sd / ratio | 0.9 / 1.3 / 0.67 | 0.8 / 1.3 / 0.62 | 1.4 / 1.3 / 1.06 | 1.2 / 1.3 / 0.91 |
-| Held-out 2 → 4 (s 2.3–4.4) | 3.5 / 2.8 / 1.36 | 5.2 / 4.6 / 0.95 | 3.4 / 2.8 / 1.30 | 3.3 / 4.6 / 0.57 |
-
-`white` fails again (rejects 120 / 135 camera fits, like §46) and `along` diverges (max |d| 84 / 56 cm): raw GPS needs the bias states, as in §48.
-
-**2. GPS minus the camera-based estimate (cm), the three drives with raw GPS (§40 had the table on):**
-
-| s (mod L) | across §46 / A / B | along §40 / §46 / A / B |
-|---|---|---|
-| 13.5 (start straight) | +6.4 / +3.1 / +2.8 | +1.1 / −3.1 / −0.3 / −1.5 |
-| 0.0 (node 0) | +3.7 / +5.1 / +4.0 | +1.1 / −3.8 / +0.3 / −1.5 |
-| 0.5 (0 → 2 entry) | +4.9 / +4.0 / +4.1 | +2.8 / +0.1 / +4.6 / +2.6 |
-| 2.0 (node 2) | −4.1 / −2.0 / −4.2 | **+8.5 / +7.3 / +7.0 / +3.7** |
-| 2.5–3.0 (2 → 4) | −4 … −7.5 / −7.0, −7.8 / −5.3, −8.0 | +4.4, +1.8 / +1.0, −3.2 / +1.1, −6.6 / −2.2, −7.4 |
-| 3.5–4.0 | −7.8, −5.5 / −7.2, −6.2 / −7.0, −5.7 | +1.3, +3.0 / −4.0, +0.1 / −4.7, −1.1 / −9.1, −3.0 |
-
-- **The raw GPS sideways error is the same place-dependent pattern in all three raw drives**, within ~2 cm: +3 … +6 cm on the start straight and node 0, −2 … −4 at node 2, −5 … −8 on 2 → 4. That is what the filter's GPS bias states are for, and it's stable enough to be learned.
-- **Along the route, the GPS reads too far at node 2 in all four drives** (+3.7 … +8.5 cm), and too short on 2 → 4 around s 3.0–3.5 in the 2026-11-20 drives (−5 … −9 cm).
-
-**3. Node 2 re-acquisition (first camera fit after the 0 → 2 gap):**
-
-| | §40 | §46 | A | B |
-|---|---|---|---|---|
-| camera | −6.3 | −8.0 | −6.2 | −8.7 |
-| C3 replay (row before the fit) | −6.4 | −3.2 | +0.1 | +0.5 |
-| fusion `full` | −12.2 ± 4.1 | −15.4 ± 4.3 | −10.2 ± 2.0 | −14.9 ± 4.2 |
-| fusion `along` | −17.4 | −16.3 | −10.0 | −12.0 |
-| fusion `none` | −6.9 ± 12.4 | −17.3 ± 12.4 | −9.3 ± 2.3 * | −6.3 ± 12.4 |
-| s at the curve entry vs the car's, `none` / `full` (cm) | +0.2 / +0.3 | +5.8 / +3.7 | +1.7 / +1.3 | +2.2 / +1.3 |
-| sensitivity (`none`, cm offset per cm of s) | 1.45 | 1.6 | – * | 1.36 |
-| parked camera heading | −0.10° | −0.89° | **−1.15°** | **−2.06°** |
-
-\* Drive A has a camera fit **inside the arc at s = 1.73** (E, −6.2 cm, heading −22.7°, rms 0.15) that the fusion uses (C3 on the car left it waiting for confirmation). It anchors the prediction, so drive A's sensitivity is flat (−9.3 for every start shift) and its `none` isn't a pure dead-reckoning bridge. The camera already saw −6.2 cm there, so drive A's outward drift had happened by s 1.73. The other drives' in-arc fits (s 1.22–1.42, all three) are the outer-edge fits with heading −35 … −50° that are rejected (§40).
-
-- **The GPS inside the curve makes node 2 worse in all four drives:** `full` is 4–7 cm further out than the camera every time (and than `none` where it is a pure bridge). This confirms §49's "Next step 1" (GPS model on arcs) as the first filter change.
-- **Drive B, pure bridge:** `none` −6.3 vs camera −8.7 with s at the entry +2.2 cm; at 1.36 cm/cm the camera value corresponds to s ~4 cm further ahead. The dead reckoning carries 0 → 2 to within a few cm when s at the entry is right, as in §49.
-- **Parked camera heading is larger in A and B** (−1.15°, −2.06°; the car pointing 1–2° right while parked). C3 discards it at the start (curve within `cs_head_window`, §49), and the fusion keeps it. Over the 1.7 m bridge, 2° is ~6 cm, the size of the node 2 errors. It may matter more than it did in §40/§46 (−0.1°, −0.9°). Not tested separately here.
-- **Roundabout:** the filter's offset uncertainty grows to **26–30 cm** in every mode (GPS correctly rejected, camera blind), i.e. it *knows* it doesn't know where the car is there. An uncertainty stop at 3 cm would stop at s ≈ 8.05 (roundabout entry). The fusion's end s (A 10.05, B 9.46) is no better than the car's (10.02, 9.50): with no measurement in the roundabout no filter can fix it. That's the left camera's job (step 3b), or a GPS that works on 4 → 14 and in the roundabout.
-
-**Next (top block step 3, item 4): §49 "Next steps" on all four drives, GPS model on arcs first** (target: `full` at node 2 within ~2 cm of the camera in all four). Open question for later: whether to use the parked camera heading in C3 (only matters for the car's estimator, the fusion already uses it).
+*Moved to the [sensor fusion report](2026-11-20_sensor_fusion.md) on 2026-11-30, same § number.*
 
 ## 53. Drive C (2026-11-20, after a recalibration): full lap; the roundabout cause found: dead reckoning carries the rear axle, the controller steers the front
 
@@ -1582,78 +1406,15 @@ The user can't do the tape test now and asked for a holistic approach. **The Kal
 
 ## 61. Fusion filter with the axle model and camera along-route measurements, offline (2026-11-20, PC only)
 
-**Code (offline only; the car is unchanged):**
-- [qcar/lane_fusion.py](../../qcar/lane_fusion.py) `camera_s(s_true, sd)`: the camera's along-route position as a measurement of s (same chi-square test as the other updates). The axle model (`dr_model='axle'`, §54) and the GPS bias states (§48) were already there.
-- [tools/checks/shift_meas.py](../../tools/checks/shift_meas.py) (new): runs the car's `lane_camera.shift_fit` on every saved frame taken while moving where the curvature changes in view, with the profile at the car's logged s → `shift_meas.csv` (`s_true` = logged s + shift, `ok` = the car's `sh_ok` rule). Usable frames per drive: §40 0, §46 4, A 3, B 2, C 6, ruler 3, D 3, E 5; all at the roundabout entry (+0.14 … +0.30 m) except D's roundabout exit (+0.14, s 9.70) and E's 16 → 18 exit (+0.08, s 10.63–10.71).
-- [tools/replay/fusion_replay.py](../../tools/replay/fusion_replay.py): `--dr old|axle`, `--enc front|rear|mean`, `--shift <shift_meas.csv>` (sd 0.04 m for a fit rms < 0.06, else 0.07); prints the camera re-acquisitions (after > 0.5 m without a used fit: prediction just before vs the fit) and the along-route measurements used.
-
-**Results, GPS mode `full` (GPS x/y/heading with place-dependent bias states), 8 drives. Mean |error| at camera re-acquisitions, cm (max in brackets):**
-
-| Drive | old model | axle, `mean` | axle `mean` + shift | **axle `front` + shift** |
-|---|---|---|---|---|
-| §40 | 6.0 | 2.7 | 2.7 | **1.5** |
-| §46 | 3.9 (7.8) | 6.3 (12.9) | 9.9 (21.1) | 7.8 (15.4) |
-| A | 12.2 (20.7) | 2.5 | 3.1 | **3.5** |
-| B | 6.6 | 5.2 | 3.6 | **3.2** |
-| C | 8.6, **9 good fits rejected** | 2.9 | 4.9 | **3.4** |
-| D | 12.3, **rejected the real +18 … +20 cm** | 7.4 (12.1) | 5.7 (10.3) | **5.4 (9.8)** |
-| E | 15.2, **26 good fits rejected** | 4.3 | 4.2 | **3.3** |
-| ruler | 1.9 | 2.7 | 3.9 | **3.6** |
-| **mean** | **8.3** | 4.3 | 4.8 | **4.0** |
-
-- **Axle model + camera along-route measurements + GPS bias states, encoder as the front axle: re-acquisition error halved (8.3 → 4.0 cm average) and no camera fit rejected in any drive.** With the old model the filter locks onto a wrong estimate and rejects real fits (E: 26, C: 9, D: the real +18 … +20 cm across the divider). All 26 along-route measurements were accepted.
-- **`front` beats `mean`** in the filter (4.0 vs 4.8 cm), unlike the single-replay hint of §60; `front` stays (as on the car).
-- **Ruler check** (end of the log, front / rear): old model +7.7 / +10.6 cm; axle `front` + shift **−12.9 / −3.6 cm** vs the ruler −11 / −3.
-- **Roundabout, physically consistent:** with axle + shift the estimate in the middle of the roundabout is −11 … −17 cm (outward) in A, B, C (old code; the car went outward, user) and −1 … −5 cm in D and E (new code; the car stayed in its lane). The old model shows the opposite sign in A, B, C.
-- **D's S-bend still under-estimated:** axle `front` + shift +7.1 cm at s 10.3–10.68 against the camera's +19 at 10.68; the filter then accepts the real fit at 10.82 (+20, prediction +10), where the car's C3 estimator ignored it and stopped. The exit measurement (+0.14 m at 9.70) was used.
-- **§46 is the worst** (re-acquisition at s 9.15: −10 predicted vs +11): the car was out of the lane there (§46), and that fit may be the island's lines; not resolved.
-- Not yet checked: the filter's uncertainty calibration (error / predicted sd) with the new model, and the held-out test (slow with the axle model).
-
-**Proposed next step (step 3, to agree with the user):** the filter on the car in place of the C3 estimator: `lane_fusion.LaneFusion` with `dr_model='axle'`, `enc_axle='front'`, camera fits and `camera_s` updates from `lane_camera.py`'s `sh_*`, GPS `full`; its s, d, h drive Stanley; keep the safety stops (`cs_dr_max`, `cs_max_offset`) at first; one switch to go back to the C3 estimator. CPU: prediction with numerical Jacobian ≈ 4 × 68 µs per step on the PC (200 Hz loop).
+*Moved to the [sensor fusion report](2026-11-20_sensor_fusion.md) on 2026-11-30, same § number.*
 
 ## 62. Fusion filter on the car (2026-11-20, code only, not yet driven)
 
-Agreed with the user after §61. **[qcar/vehicle_control.py](../../qcar/vehicle_control.py): `cs_estimator = 'fusion'`** (REVERT `'c3'`, which keeps the C3 estimator with the §57 additions, unchanged and indented under `else`). Each control step (200 Hz):
-- `LaneFusion` (from `lane_fusion.py`, uploaded by `start.py`) is created at the start with s0 and the first GPS heading, `dr_model = cs_dr_model` ('axle'), `enc_axle = cs_enc_axle` ('front'). Prediction by `enc_scale` × encoder distance and the bias-corrected gyro (bias from the parked second).
-- **Every GPS reading** (`gpsRaw`, before the car's jump check) goes to `fus.gps(…, 'full')` (x, y, heading with the bias states); readings repeated within 0.1 s are used once (as `fusion_replay.load`). Counts: `gps_s`, `gps_rej`.
-- **Camera along-route measurement** when `lane_camera.py` sends `sh_ok`: s_true = `mf_s` + `sh_m` + (s now − s at the frame time, from a 1 s history), sd 0.04 m if `sh_rms` < 0.06 else 0.07 m (`cs_fus_shift_sd`). `lane_camera.py` now also sends `sh_rms` (13th UDP field).
-- **Camera fits:** the same plausibility rules as the C3 estimator (`cs_max_head_fit` rejects the whole fit; heading only where `cs_head_kchange`/`cs_head_rms`/`cs_max_head` allow), then `fus.camera(…)`; the filter's chi-square test replaces the jump gate, confirmation and re-lock rules.
-- Stanley steers from the filter's s, offset and heading (h = ψ − th(s)) as before; the curvature profile is sent with the filter's s. Safety stops unchanged (`cs_dr_max` from the last accepted fit, `cs_max_offset`, camera timeout).
-- `pose=` lines add `gps_rej=`, `sd_d=`, `sd_s=`; console line `CAMSTEER: camera along-route measurement …`.
-
-**Checked offline:** both files compile; replaying D and E through the filter with the live `sh_*` fields from `lane_camera.csv` (instead of `shift_meas.csv`) gives the same result (D 5.3 vs 5.4 cm re-acquisition error, E 3.3 vs 3.3; same 3 / 5 along-route measurements). [docs/car_A_setup.md](../car_A_setup.md) updated. Not checked on the car: CPU time per step (PC: ≈ 0.3 ms for the prediction with its numerical Jacobian).
-
-**Next drive:** copy `lane_camera.py` to the car, same start. Expect: no `rej` of real fits, along-route measurements before the roundabout (+0.15 … +0.25 m) and at its exit / 16 → 18, the S-bend passed, `sd_d` small where the camera sees the lane and growing in the blind stretches. After: `steer_check.py`, `shift_meas.py` + `fusion_replay.py --dr axle --enc front --shift …`, then repeated laps.
+*Moved to the [sensor fusion report](2026-11-20_sensor_fusion.md) on 2026-11-30, same § number.*
 
 ## 63. Drive F (2026-11-20): first drive on the fusion filter, stopped in the middle of the roundabout
 
-Logs: `logs/car A/20261120_driveF/` (raw frames `20261120_223328`; `shift_meas.csv` computed). Code as §62 (`cs_estimator = 'fusion'`). Start s = 13.50.
-
-**Result:** start → 0 → 2 → 4 → 14 → roundabout without problems (no camera fit rejected, offset uncertainty `sd_d` 0.3–0.7 cm, along-route `sd_s` growing 1.9 → 8.4 cm on 4 → 14 after the GPS failure, 23–55 GPS readings rejected by the filter there). One camera along-route measurement before the roundabout: **+15.4 cm** at s 7.20 (`sd_s` 8.4 → 3.7 cm). **Stopped by `offset -12.0 cm` at s = 22.64 (8.90), heading −36°, in the middle of the roundabout.**
-
-**What happened (full-rate logs, t from s 21.8 = 8.06):**
-1. **0–1.1 s, camera sees the lane:** camera offset 0 … +1.7 cm, camera heading **−21 → −28°**; the filter's heading stayed **−18 … −20°** and its offset crept **inward to +3.8 cm** (prediction ahead of every fit). The filter claimed sd_d 0.4 cm, sd_s 1.9 cm.
-2. **1.2 s:** the next fit (−0.3 cm, −28°) was **rejected** (4 cm and 8° from the estimate, chi-square). On the inward estimate the controller had already cut the command 22 → 11.5°; the achieved steering fell to ~11° and the car straightened.
-3. **1.2–2.0 s, camera blind:** the filter (dead reckoning) correctly saw the car going outward; the command went to the 30° limit.
-4. **2.1–2.3 s:** the camera saw **−7.7 … −9.7 cm** (the real excursion); the estimate reached −12 cm → stop.
-
-**The 8° heading gap:** over 0–1.07 s the gyro turned 26.7° and the map turned 25.4° for the 0.30 m driven (filter heading change +1.3°), but the camera's heading to the lane went 7° outward, i.e. the painted lane turned ~34° over that stretch. Either the along-route position was still ~9 cm behind (8° / 1.48 /m; the measurement said +15 cm where drives D/E measured +19/+25 and the precomputed one here +20), or the painted roundabout's first half curves more tightly than the map. Across drives the camera heading on arcs also reads ~2° more outward than the filter (left arcs −1.4 … −2.4°, E's right arc +4.2°; straight −0.7°): a small curvature-dependent camera bias on top.
-
-**Offline experiments (replay of F reproduces the car exactly: same rejection, same drift):**
-
-| Change (axle front + shift, GPS full) | rejections, 9 drives | re-acq error, mean | F, prediction − camera in the critical second |
-|---|---|---|---|
-| as on the car (camera heading sd 3°, q_s 0.05, q_d 0.005) | 1 (F) | 3.8 cm | – (fit rejected) |
-| **camera heading sd 6° (YE 4°)** | **0** | **3.6 cm** (better on every drive) | 2.4 cm (still drifts to +4.2 vs +0.8) |
-| q_s 0.10 | 0 | 4.8 cm (B 3.2 → 6.8) | – |
-| q_d 0.02–0.04, camera offset sd ×2 | 0 | 3.8–4.0 cm | 2.0–2.3 cm |
-
-Trusting the camera heading less removes the rejection and helps every drive slightly; no noise setting removes the inward drift in F, because the model (gyro + map at s) and the camera disagree by 8° in heading there.
-
-**Options (to agree with the user):**
-1. Camera heading sd 6° (data-supported, small).
-2. For laps now, `cs_estimator = 'c3'` (drive E's full lap) while the roundabout heading gap is investigated.
-3. Investigate the gap: refit the camera's lane curvature in the roundabout (D, E, F frames) to see whether the paint is tighter than the map's R 0.676 m in its first half, and check the along-route measurement (+15 live vs +20 precomputed).
+*Moved to the [sensor fusion report](2026-11-20_sensor_fusion.md) on 2026-11-30, same § number.*
 
 ## 64. All three options of §63 (2026-11-20)
 
@@ -1814,52 +1575,15 @@ Logs: `logs/car B/20261120_driveB/` (raw frames `20261120_232706`). Code as §68
 
 ## 71. A holistic estimator instead of patches; step 1 (perception) and the filter on all 12 drives (2026-11-20, PC only)
 
-**Why (user):** each fix exposed the next weak spot (node 2 → roundabout → S-bend → 12 → 0 straight). Diagnosis: (1) sideways position from the front camera only, dead reckoning wherever it is blind, GPS used only along the route; (2) fixed thresholds encoding guesses (jump gate, two-frame confirmation, 2.3 m blind limit, camera noise), several failures were a rule firing on a wrong guess (§57/§58/§65 confirmation, §37/§58 jump gate, §63 heading sd); (3) no adaptivity (no uncertainty, no learned biases); (4) narrow perception (yellow line and dark → bright edge only). **Agreed plan:** make the fusion filter the single estimator: (1) generic lane detection, (2) filter with honest uncertainty, numbers estimated from data, camera curve bias, GPS everywhere, speed lowered when uncertain, (3) pass `replay_check.py` on all drives of both cars, (4) laps on both cars. Drive G's setup (`'c3'`) stays on the cars meanwhile.
-
-**Step 1 result: the front camera can't see the white line of the 12 → 0 straight reliably.** A ridge detector (narrow bright line with dark road on both sides) finds it on car A from s ≈ 12.55 (rms 0.1–0.2 cm), at **+11 … +14.7 cm from the lane centre, i.e. the lane's left boundary** where the yellow line is elsewhere (+12.85). But its contrast is tiny: 7–16 grey levels above the road in the near rows on car A, **2–4 on car B** (line near the image edge, dimmer image): fragile on car A, invisible on car B. Generic perception of that line needs the left camera (step 3b), which sees it clearly. Not pursued further in the front camera.
-
-**The GPS sees the drift there:** sideways GPS (front axle) on the 12 → 0 straight: car A G −3.6 … +1.4 cm (camera at the end −0.8), car A E +3.8 … +4.8 (+2.3), **car B drive B −3.7 → −7.0 (camera at the end −12)**. The C3 estimator uses the GPS only along the route; the filter uses it sideways with its bias states.
-
-**`replay_check.py` extended** to 12 drives (car A drive G, car B drive B added; truth check for car B's straight) and refined: rejected fits beyond the lane edge (|offset| > 12.85 cm, e.g. +23 cm in the roundabout = island lines) are counted separately as correctly rejected; the camera along-route measurements now include the live `sh_*` fields the car received (frames are only 5/s and missed e.g. drive G's +24.8 cm). `lane_fusion.LANE_HALF` added.
-
-**Baseline, filter as it stands (axle, encoder front, camera heading sd 6°, GPS full): PASS 11 / 12**, no real camera fit rejected, re-acquisition error 3.2 cm mean:
-- **car B drive A (S-bend failure on the car, §65): PASS, 1.9 cm**: with the live along-route measurement (+24 cm) the car's two-frame rule had dropped;
-- **car B drive B (blind 12 → 0 straight, §70): PASS, estimate −8 → −12 cm** before the camera saw −12 (the car's C3 estimate said ~−0.4);
-- **drive F: PASS** (no rejection in the roundabout); drive G PASS;
-- CHECK: §46 (7.8 cm, the suspect fit while the car was out of its lane); and **drive D's S-bend is still under-estimated (+7.9 vs the camera's +19)**, although its re-acquisition average passes.
-
-**So the filter as it stands would have handled every recent failure except D's S-bend fully.** Proposal (to agree): skip a separate perception step for now (the 12 → 0 line needs the left camera), do the remaining filter work of step 2 that the check shows is needed (D's S-bend; speed lowered when the offset uncertainty grows), and then put the filter back on the cars (`cs_estimator = 'fusion'`), gated by `replay_check.py`.
-
+*Moved to the [sensor fusion report](2026-11-20_sensor_fusion.md) on 2026-11-30, same § number.*
 
 ## 72. Filter finished for now and back on the cars: speed and stop from its uncertainty (2026-11-20, code only, not yet driven)
 
-**Drive D's S-bend (§71's open point) needs no structural change:** the filter's estimate rises −5.7 → **+11.2 cm** by s 10.73 and the GPS independently says +13; the camera then saw +20, so the filter was ~9 cm short with a claimed sd of 3.3 cm (2.7σ). Direction and size are close enough to act on: on the car the controller would have seen the drift and steered right much earlier (the C3 estimator said +1 cm).
-
-**Offset uncertainty on the recorded drives** (filter replays): ~0.5 cm where the camera sees the lane; 3.5–3.8 cm on the blind part of 0 → 2; 3.6–5.0 cm in the roundabout's second half and the S-bend (8.2 cm in drive C, where the old code really went wide); ~2.2 cm on 12 → 0 (GPS).
-
-**[qcar/vehicle_control.py](../../qcar/vehicle_control.py), fusion mode only:**
-- **Speed from uncertainty:** `vTarget` = min(curvature limit, `v_ref` − f·(`v_ref` − `cs_fus_v_min`)), f rising linearly from 0 at sd_d = 1.5 cm to 1 at 4 cm (`cs_fus_v_sd`), `cs_fus_v_min` 0.2 m/s: about 0.2 m/s on the blind stretches.
-- **Stop from uncertainty:** `offset uncertainty` stop when sd_d > `cs_fus_sd_stop` = 7 cm (above every recorded drive where the car stayed in its lane).
-- **Blind-distance backstop** `cs_fus_dr_max` = 3.5 m instead of 2.3 m (the S-bend is blind ~2.1 m). The offset stop (12 cm) and camera timeout are unchanged.
-- **`cs_estimator = 'fusion'`** (REVERT `'c3'`, drive G's setup). [car_A_setup.md](../car_A_setup.md) and [car_B_setup.md](../car_B_setup.md) updated.
-
-Not testable offline: the speed and stop rules act in closed loop. `replay_check.py` (11/12) covers the estimate. **Next: laps on both cars**, `drive_report.py` on each, compared with drive G's setup.
-
+*Moved to the [sensor fusion report](2026-11-20_sensor_fusion.md) on 2026-11-30, same § number.*
 
 ## 73. Drive H (2026-11-20): the filter on the car stops in the roundabout again
 
-Logs: `logs/car A/20261120_driveH/` (raw frames `20261120_234802`). Code as §72 (`cs_estimator = 'fusion'`, speed and stop from the uncertainty). Added to `replay_check.py` (`A_H`; new `--set shift_sd=…`; truth line for F/H: prediction − camera at s 8.0–8.3).
-
-**Result: 9.0 m, stopped mid-roundabout by `offset -12.0 cm` at s 8.80, heading −36.9°**, like drive F (§63). Before it: 0 → 2 → 4 → 14 clean (re-acquisitions 1.1 cm), one camera along-route measurement **+16.1 cm** (F: +15.4; the C3 drives measured +19.9 … +25.4 at the same place and applied them in full).
-
-**Sequence (full-rate logs):** while the camera saw the lane (to s 8.26) the filter followed its offset (prediction − camera +0.5 … +1.3 cm), but its heading stayed at −14 … −17° where the camera read −20 → −27°. After the camera lost the lane (8.26) the filter dead-reckoned inward (+3.8 → +4.5 cm); the controller cut the command 21 → 6–8°; then **while the command rose 12 → 30° (t 3.8–4.4 s) the achieved steering fell to 5.5–7° and recovered only ~0.5 s later** (at the roundabout entry the same rise took ~0.15 s): either lost grip or contact with something. The car turned too little, the filter (correctly, from the gyro) saw it heading outward, −12 cm → stop. The uncertainty rules didn't act (sd_d 0.5–2.2 cm, `v_target` 0.30).
-
-**Offline:** car-faithful replays (live along-route measurements only) reproduce the inward drift after the camera loss for every camera-heading sd (3/4/6°) and along-route sd (0.04/0.10/0.20 m): no setting fixes it. Drive F's "camera −9.7 cm at s 8.43" (§63) was three `hbad` fits with headings −3.6 … −9° where −22° is expected, and 14 cm within 0.17 m is not possible, so those fits were probably wrong, not the truth.
-
-**Record:** filter on the car 0 / 2 (F, H, both in the roundabout); C3 with single-frame corrections: car A full lap (G), car B to the last straight (§70). **The clearest difference is the along-route correction before the roundabout:** C3 applies the full camera value (+20 … +25 cm); the filter measured +15/+16 and applied ~14 of it, so in the roundabout its s and, through κ·Δs, its heading were off by several cm and degrees.
-
-**Proposal (to agree):** back to `cs_estimator = 'c3'` for laps now (G's setup); then investigate the filter's roundabout behaviour offline (the along-route measurement's size and weight before the roundabout, the heading in the roundabout), and ask what the car did physically before the stop in F and H.
-
+*Moved to the [sensor fusion report](2026-11-20_sensor_fusion.md) on 2026-11-30, same § number.*
 
 ## 74. End of 2026-11-20: back to the C3 estimator; where to pick up
 
@@ -1872,10 +1596,61 @@ User: revert to `'c3'`, stop for today. **[qcar/vehicle_control.py](../../qcar/v
 2. The filter's roundabout behaviour offline (§73): why its camera along-route measurement before the roundabout comes out smaller (+15/+16 vs +20 … +25 with C3) and is applied only in part; its heading in the roundabout 6–10° more inward than the camera's; then `replay_check.py` with car-faithful inputs (live measurements only) for drives that logged them.
 3. Still open: the parked steering test (arcs read ~16 % tight only while driving, §67), the left camera (step 3b, would see the 12 → 0 white line), per-car settings (car B's camera pitch and steering ratio).
 
+## 75. Drives I and J after recalibrating car A; GPS survey on 4 → 14 (2026-11-30)
+
+Car A was recalibrated because the room had changed. Code unchanged since §74 (`cs_estimator = 'c3'`). Logs: `logs/car A/20261130_driveI/` (raw frames `20261130_203759`), `20261130_driveJ/` (`20261130_204306`); checked with `drive_report.py`. A run before the recalibration was discarded by the user (logs not kept) and isn't counted.
+
+**Result: two full laps**, no safety stop, no camera fit ignored, never at the steering limit.
+
+| | I | J |
+|---|---|---|
+| Distance | 14.50 m | 14.74 m |
+| Along-route corrections (single frame) | +18.0, +10.0, +8.1, +8.5 cm | +14.3, +10.1, +12.1 cm |
+| 16 → 18 right arc, mean offset | −2.3 cm | −2.7 cm |
+| Re-acquisitions, mean / max | 2.0 / 4.0 cm | 2.0 / 4.1 cm |
+| Distance on dead reckoning (`DR`) | 4.9 m | 5.3 m |
+
+- **I's +8.5 cm near node 0 was probably wrong** (GPS along-route about +1 cm before, −5 … +5 after), like G's −10.3 (§69). No visible harm.
+
+**GPS, every reading (accepted or not) against the C3 estimate, good = within 0.3 m:**
+
+| | I | J | E, G (before) |
+|---|---|---|---|
+| node 0 → 4 | 52/52 | 55/55 | |
+| 4 → 14 | 23/51 | 23/48 | 15/50, 14/50 |
+| roundabout | 0/38 | 0/38 | 3/39, 1/38 |
+| 16 → 18 → 12 → 0 | 60/62 | 60/62 | |
+| false stretch (s) | 5.37–9.97 | 5.42–9.95 | about 4.6–9.7 |
+
+- Same false fix as §6 and §46: x ≈ 3.25 instead of 2.25. After the recalibration it starts about 0.75 m further up 4 → 14.
+- **Drive I's logged rejections (124) overstate the fault:** 56 were good readings; the EKF pose had drifted 0.5–1.2 m after the roundabout. Camera steering has its own GPS gate and wasn't affected.
+- The reference isn't independent along the route (the GPS nudges it), and no position was tape-measured.
+
+**Parked survey (`check_pose.py`, `logs/car A/check_pose.log`, rolled from node 0 by the user):**
+
+| Spot | n = 25 | GPS | Expected | |
+|---|---|---|---|---|
+| node 0 | yes | (0.09, −0.07, −90°) | (0.00, 0.13, −90°) | OK |
+| node 2 | yes | (−0.79, −0.03, −90°) | (1.13, −1.09, 0°) | wrong (driven GPS there was good in I and J; lidar possibly blocked while rolling) |
+| node 4 | yes | (2.33–2.39, 0.03, 90°) | (2.25, 0.08, 90°) | OK |
+| 0.4 m past node 4 | yes | (2.30, 0.65, 89°) | (2.25, 0.48, 90°) | OK (+0.2 m marker offset) |
+| 1.45 m past node 4 | unstable | (3.22–3.26, 1.9–2.9, 87°) | (2.25, 1.53, 90°) | **wrong, x +1.0 m** |
+| node 14 | yes | (3.28, 3.05, 87°) | (2.25, 2.97, 90°) | **wrong, x +1.0 m** |
+| node 16 | yes | (0.83, 3.82, −90°) | (0.91, 3.71, −81°) | OK |
+| node 18 | yes | (0.65, 3.20, −136°) | (0.62, 3.07, −138°) | OK |
+
+- **`n = 25/25` means steady, not correct** (nodes 2 and 14 were steady and wrong).
+- **The false fix happens parked**, so speed and timing aren't needed for it. It didn't recover in 40 s at 1.45 m. First failure somewhere between y 0.65 and 1.5.
+
+**Hypothesis (not proven):** the calibration scan of the day ([reference_scan/](../../reference_scan/)) shows two parallel surfaces right of 4 → 14, x ≈ 2.65 (y −0.6 … 0.8, scattered to 1.7) and x ≈ 3.55 (y 0.9 … 5.8), 0.9 m apart; the matcher may take one for the other. The user: white cardboard around the mat, at about 0.3 m from the lane (gap at node 4) and 1.3 m from it, and a net in front of the furniture. The scan and that description don't fully agree; a photo would settle it. The missing left part of the map (nodes 10, 22, 23) is not a likely cause.
+
+**Next:** room check and photo (no code), then one continuous surface beside 4 → 14 and a distinctive object near node 14, recalibrate, short survey. Do it before the comparison trials.
+
 ## Files
 
 | File | What |
 |---|---|
+| `logs/car A/20261130_driveI/`, `20261130_driveJ/` | Full laps on C3 after the recalibration (§75) |
 | [tools/on_car/csi_snapshot.py](../../tools/on_car/csi_snapshot.py) | One frame + yellow mask from each CSI camera (§1) |
 | [qcar/lane_camera.py](../../qcar/lane_camera.py) | Lane offset from the front camera (§3); UDP sender (§10); `--save-raw` (§16) |
 | [tools/archive/curve_offline_test.py](../../tools/archive/curve_offline_test.py) | PC-only offline test of boundary + known curvature on raw frames (§19) |
@@ -1903,7 +1678,6 @@ User: revert to `'c3'`, stop for today. **[qcar/vehicle_control.py](../../qcar/v
 | [tools/archive/road_check.py](../../tools/archive/road_check.py) | PC-only check of the calibration against strips, lane width and curves (§29) |
 | `logs/car A/calib_frames/` | Checkerboard frames and `calib_result_*` (§27) |
 | [qcar/vehicle_control.py](../../qcar/vehicle_control.py) | `t_epoch=` in the `pose=` line (§3); camera lane correction, `use_gps_table`, `v_ref = 0.2` (§10) |
-| [qcar/lane_fusion.py](../../qcar/lane_fusion.py), [tools/replay/fusion_replay.py](../../tools/replay/fusion_replay.py) | Fusion filter (GPS bias states) and its offline replay / held-out test (§48, §49); per-drive checks (GPS vs camera, node 2 re-acquisition, sensitivity, parked heading): [tools/replay/fusion_drive_checks.py](../../tools/replay/fusion_drive_checks.py); results `logs/car A/Fresh_Log/fusion_replay.csv/.png` (§46 drive), `logs/car A/fusion_replay_20261118_234715.csv/.png` (§40 drive) |
 | [docs/plans/camera_lane_correction.md](../plans/camera_lane_correction.md) | The plan: methods, steps, short step results |
 | [docs/car_A_setup.md](../car_A_setup.md) | Current settings, run steps (start `lane_camera.py` first), log format |
 | `logs/car A/snapshots/` | Step 0 images (§1) |

@@ -256,7 +256,9 @@ cs_shift_hist = 1.0         # s of (time, s) history kept to evaluate s at the f
 # Speed and stop follow its uncertainty (cs_fus_*). REVERT: cs_estimator = 'c3' (drive G's setup).
 # §74 (2026-11-20, end of day): back to 'c3' after drive H stopped in the roundabout on the
 # filter (§73); the filter's roundabout behaviour is to be investigated offline first.
-cs_estimator = 'c3'
+# 2026-11-30: 'fusion' for a dry test of the filter (user); logs not kept. The C3 code is frozen in
+# baselines/2026-11-30_c3/. REVERT: cs_estimator = 'c3'.
+cs_estimator = 'fusion'
 cs_fus_shift_sd = (0.04, 0.07)   # m: sd of a camera along-route measurement, fit rms < 0.06 / otherwise
 # Fusion filter only (§72): speed and stop from the filter's offset uncertainty sd_d. On the
 # recorded drives sd_d is ~0.5 cm where the camera sees the lane, 3.5-3.8 cm on the blind part of

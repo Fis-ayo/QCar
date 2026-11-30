@@ -1,0 +1,331 @@
+Selected nodes: [0, 2, 4, 14, 16, 18, 12, 0]
+QCar configured successfully.
+
+GPS Server started.
+CAMSTEER: start at s = +13.56 m along the route (front axle, route length 13.74 m), +6.0 cm from it by GPS
+CAMSTEER: estimator = fusion filter (dead reckoning axle, encoder = front axle)
+ODOMETRY: logging to odometry_drive.csv (CPS_TO_MPS = 6.865916376933291e-06)
+GPS: (0.06,0.43,-88deg)  t_epoch=1796076649.25
+GPS: (0.06,0.43,-89deg)  t_epoch=1796076649.78
+ODOMETRY: gyro bias +0.00566 rad/s from 908 samples
+pose=(0.06,0.43,-89deg)  path_pt=(0.00,0.32)  cross_track=-0.002 m  cs: s=13.56 m  offset=+0.2cm  heading=+1.1deg  src=E  fits=4  rej=0  wait=0  hbad=0  gps_s=2  shift=0  gps_rej=0  sd_d=0.6cm  sd_s=3.9cm  v_target=0.40  t_epoch=1796076649.78
+GPS: (0.06,0.43,-89deg)  t_epoch=1796076650.29
+pose=(0.06,0.43,-89deg)  path_pt=(0.00,0.28)  cross_track=-0.004 m  cs: s=13.61 m  offset=+0.4cm  heading=+0.7deg  src=E  fits=6  rej=0  wait=0  hbad=0  gps_s=3  shift=0  gps_rej=0  sd_d=0.6cm  sd_s=4.0cm  v_target=0.34  t_epoch=1796076650.29
+GPS: (0.06,0.33,-90deg)  t_epoch=1796076650.49
+GPS: (0.06,0.33,-90deg)  t_epoch=1796076650.49
+GPS: (0.06,0.33,-90deg)  t_epoch=1796076650.49
+GPS: (0.06,0.33,-90deg)  t_epoch=1796076650.49
+GPS: (0.06,0.33,-90deg)  t_epoch=1796076650.50
+GPS: (0.06,0.33,-90deg)  t_epoch=1796076650.50
+GPS: (0.06,0.33,-90deg)  t_epoch=1796076650.50
+GPS: (0.06,0.33,-90deg)  t_epoch=1796076650.50
+GPS: (0.06,0.33,-90deg)  t_epoch=1796076650.50
+GPS: (0.06,0.33,-90deg)  t_epoch=1796076650.51
+GPS: (0.06,0.33,-90deg)  t_epoch=1796076650.51
+GPS: (0.06,0.33,-90deg)  t_epoch=1796076650.51
+GPS: (0.06,0.30,-90deg)  t_epoch=1796076650.55
+GPS: (0.06,0.23,-91deg)  t_epoch=1796076650.75
+pose=(0.06,0.22,-91deg)  path_pt=(0.00,0.10)  cross_track=-0.002 m  cs: s=13.78 m  offset=+0.2cm  heading=-0.4deg  src=E  fits=9  rej=0  wait=0  hbad=0  gps_s=6  shift=0  gps_rej=0  sd_d=0.8cm  sd_s=4.0cm  v_target=0.34  t_epoch=1796076650.78
+GPS: (0.06,0.16,-91deg)  t_epoch=1796076650.95
+GPS: (0.06,0.06,-91deg)  t_epoch=1796076651.15
+pose=(0.06,0.02,-91deg)  path_pt=(0.00,-0.08)  cross_track=0.005 m  cs: s=13.96 m  offset=-0.5cm  heading=-1.0deg  src=E  fits=13  rej=0  wait=0  hbad=0  gps_s=8  shift=0  gps_rej=0  sd_d=0.7cm  sd_s=4.0cm  v_target=0.34  t_epoch=1796076651.28
+GPS: (0.06,-0.00,-91deg)  t_epoch=1796076651.35
+GPS: (0.06,-0.04,-90deg)  t_epoch=1796076651.55
+GPS: (0.06,-0.14,-91deg)  t_epoch=1796076651.75
+pose=(0.06,-0.15,-91deg)  path_pt=(0.00,-0.25)  cross_track=0.009 m  cs: s=14.13 m  offset=-0.9cm  heading=-4.2deg  src=YE  fits=19  rej=0  wait=0  hbad=0  gps_s=11  shift=0  gps_rej=0  sd_d=0.6cm  sd_s=4.1cm  v_target=0.34  t_epoch=1796076651.78
+GPS: (0.06,-0.20,-89deg)  t_epoch=1796076651.95
+GPS: (0.09,-0.27,-87deg)  t_epoch=1796076652.15
+pose=(0.10,-0.31,-86deg)  path_pt=(0.03,-0.41)  cross_track=0.007 m  cs: s=14.29 m  offset=-0.7cm  heading=-9.8deg  src=E  fits=25  rej=0  wait=0  hbad=0  gps_s=13  shift=0  gps_rej=0  sd_d=0.7cm  sd_s=3.8cm  v_target=0.34  t_epoch=1796076652.29
+GPS: (0.10,-0.34,-85deg)  t_epoch=1796076652.35
+GPS: (0.10,-0.40,-83deg)  t_epoch=1796076652.55
+GPS: (0.13,-0.47,-79deg)  t_epoch=1796076652.75
+pose=(0.13,-0.48,-79deg)  path_pt=(0.08,-0.57)  cross_track=0.006 m  cs: s=14.46 m  offset=-0.6cm  heading=-13.1deg  src=DR  fits=25  rej=0  wait=0  hbad=0  gps_s=16  shift=0  gps_rej=0  sd_d=1.2cm  sd_s=3.8cm  v_target=0.34  t_epoch=1796076652.78
+GPS: (0.17,-0.54,-76deg)  t_epoch=1796076652.95
+GPS: (0.17,-0.57,-73deg)  t_epoch=1796076653.15
+pose=(0.19,-0.62,-71deg)  path_pt=(0.17,-0.71)  cross_track=0.004 m  cs: s=14.62 m  offset=-0.4cm  heading=-14.3deg  src=DR  fits=25  rej=0  wait=0  hbad=0  gps_s=18  shift=0  gps_rej=0  sd_d=1.8cm  sd_s=3.9cm  v_target=0.34  t_epoch=1796076653.28
+GPS: (0.21,-0.64,-69deg)  t_epoch=1796076653.35
+GPS: (0.24,-0.67,-65deg)  t_epoch=1796076653.55
+GPS: (0.28,-0.73,-62deg)  t_epoch=1796076653.76
+pose=(0.28,-0.75,-61deg)  path_pt=(0.28,-0.84)  cross_track=0.003 m  cs: s=14.79 m  offset=-0.3cm  heading=-15.3deg  src=DR  fits=25  rej=0  wait=0  hbad=0  gps_s=21  shift=0  gps_rej=0  sd_d=2.2cm  sd_s=3.8cm  v_target=0.34  t_epoch=1796076653.78
+GPS: (0.35,-0.80,-57deg)  t_epoch=1796076653.95
+GPS: (0.42,-0.83,-52deg)  t_epoch=1796076654.15
+pose=(0.44,-0.87,-49deg)  path_pt=(0.41,-0.95)  cross_track=0.001 m  cs: s=14.96 m  offset=-0.1cm  heading=-16.6deg  src=DR  fits=25  rej=0  wait=0  hbad=0  gps_s=23  shift=0  gps_rej=0  sd_d=2.7cm  sd_s=3.8cm  v_target=0.30  t_epoch=1796076654.28
+GPS: (0.45,-0.90,-48deg)  t_epoch=1796076654.35
+GPS: (0.49,-0.93,-45deg)  t_epoch=1796076654.55
+GPS: (0.56,-0.96,-40deg)  t_epoch=1796076654.75
+pose=(0.56,-0.97,-39deg)  path_pt=(0.56,-1.02)  cross_track=0.006 m  cs: s=15.12 m  offset=-0.6cm  heading=-17.1deg  src=DR  fits=25  rej=0  wait=0  hbad=0  gps_s=26  shift=0  gps_rej=0  sd_d=3.0cm  sd_s=3.6cm  v_target=0.28  t_epoch=1796076654.78
+GPS: (0.59,-0.96,-37deg)  t_epoch=1796076654.95
+GPS: (0.66,-0.99,-33deg)  t_epoch=1796076655.15
+pose=(0.69,-1.01,-31deg)  path_pt=(0.69,-1.06)  cross_track=-0.011 m  cs: s=15.26 m  offset=+1.1cm  heading=-16.9deg  src=E  fits=29  rej=0  wait=0  hbad=0  gps_s=28  shift=0  gps_rej=0  sd_d=0.8cm  sd_s=3.0cm  v_target=0.34  t_epoch=1796076655.29
+GPS: (0.69,-1.02,-29deg)  t_epoch=1796076655.35
+GPS: (0.76,-1.02,-27deg)  t_epoch=1796076655.55
+GPS: (0.83,-1.05,-23deg)  t_epoch=1796076655.75
+pose=(0.84,-1.06,-22deg)  path_pt=(0.86,-1.08)  cross_track=0.001 m  cs: s=15.44 m  offset=-0.1cm  heading=-18.6deg  src=E  fits=35  rej=0  wait=0  hbad=0  gps_s=31  shift=0  gps_rej=0  sd_d=0.6cm  sd_s=3.0cm  v_target=0.34  t_epoch=1796076655.78
+GPS: (0.90,-1.05,-18deg)  t_epoch=1796076655.95
+GPS: (0.97,-1.05,-13deg)  t_epoch=1796076656.15
+pose=(1.01,-1.06,-10deg)  path_pt=(1.03,-1.08)  cross_track=-0.003 m  cs: s=15.61 m  offset=+0.3cm  heading=-10.3deg  src=DR  fits=37  rej=0  wait=0  hbad=0  gps_s=33  shift=0  gps_rej=0  sd_d=0.7cm  sd_s=3.3cm  v_target=0.34  t_epoch=1796076656.29
+GPS: (1.03,-1.05,-9deg)  t_epoch=1796076656.35
+GPS: (1.10,-1.04,-6deg)  t_epoch=1796076656.55
+GPS: (1.17,-1.04,-5deg)  t_epoch=1796076656.75
+pose=(1.18,-1.04,-4deg)  path_pt=(1.21,-1.08)  cross_track=-0.006 m  cs: s=15.78 m  offset=+0.6cm  heading=-4.8deg  src=DR  fits=37  rej=0  wait=0  hbad=0  gps_s=36  shift=0  gps_rej=0  sd_d=0.9cm  sd_s=3.5cm  v_target=0.34  t_epoch=1796076656.78
+GPS: (1.27,-1.04,-2deg)  t_epoch=1796076656.95
+GPS: (1.30,-1.04,-2deg)  t_epoch=1796076657.16
+pose=(1.35,-1.04,-2deg)  path_pt=(1.38,-1.08)  cross_track=-0.017 m  cs: s=15.96 m  offset=+1.7cm  heading=-2.9deg  src=E  fits=38  rej=0  wait=0  hbad=0  gps_s=38  shift=0  gps_rej=0  sd_d=0.9cm  sd_s=3.9cm  v_target=0.34  t_epoch=1796076657.29
+GPS: (1.37,-1.04,-3deg)  t_epoch=1796076657.35
+GPS: (1.44,-1.04,-3deg)  t_epoch=1796076657.55
+GPS: (1.54,-1.04,-1deg)  t_epoch=1796076657.75
+pose=(1.55,-1.04,-1deg)  path_pt=(1.55,-1.06)  cross_track=-0.011 m  cs: s=16.13 m  offset=+1.1cm  heading=-12.0deg  src=E  fits=44  rej=0  wait=0  hbad=0  gps_s=41  shift=0  gps_rej=0  sd_d=0.7cm  sd_s=3.6cm  v_target=0.34  t_epoch=1796076657.78
+GPS: (1.60,-1.01,0deg)  t_epoch=1796076657.95
+GPS: (1.67,-1.04,3deg)  t_epoch=1796076658.15
+pose=(1.71,-1.04,5deg)  path_pt=(1.72,-1.01)  cross_track=0.000 m  cs: s=16.31 m  offset=-0.0cm  heading=-16.4deg  src=E  fits=51  rej=0  wait=0  hbad=0  gps_s=43  shift=0  gps_rej=0  sd_d=0.6cm  sd_s=3.0cm  v_target=0.34  t_epoch=1796076658.28
+GPS: (1.74,-1.00,7deg)  t_epoch=1796076658.35
+GPS: (1.77,-1.00,9deg)  t_epoch=1796076658.55
+GPS: (1.84,-0.96,15deg)  t_epoch=1796076658.75
+pose=(1.85,-0.96,15deg)  path_pt=(1.86,-0.93)  cross_track=0.003 m  cs: s=16.47 m  offset=-0.3cm  heading=-17.4deg  src=E  fits=58  rej=0  wait=0  hbad=0  gps_s=46  shift=0  gps_rej=0  sd_d=0.5cm  sd_s=2.5cm  v_target=0.34  t_epoch=1796076658.78
+GPS: (1.90,-0.93,19deg)  t_epoch=1796076658.95
+GPS: (1.94,-0.89,23deg)  t_epoch=1796076659.15
+pose=(1.98,-0.87,26deg)  path_pt=(1.99,-0.82)  cross_track=-0.002 m  cs: s=16.64 m  offset=+0.2cm  heading=-16.6deg  src=E  fits=64  rej=0  wait=0  hbad=0  gps_s=48  shift=0  gps_rej=0  sd_d=0.6cm  sd_s=2.6cm  v_target=0.34  t_epoch=1796076659.29
+GPS: (2.00,-0.86,28deg)  t_epoch=1796076659.35
+GPS: (2.03,-0.82,32deg)  t_epoch=1796076659.56
+GPS: (2.10,-0.75,37deg)  t_epoch=1796076659.76
+pose=(2.11,-0.74,38deg)  path_pt=(2.10,-0.70)  cross_track=-0.007 m  cs: s=16.80 m  offset=+0.7cm  heading=-16.6deg  src=E  fits=71  rej=0  wait=0  hbad=0  gps_s=51  shift=0  gps_rej=0  sd_d=0.5cm  sd_s=2.5cm  v_target=0.34  t_epoch=1796076659.78
+GPS: (2.13,-0.72,41deg)  t_epoch=1796076659.95
+GPS: (2.16,-0.65,45deg)  t_epoch=1796076660.15
+pose=(2.20,-0.61,48deg)  path_pt=(2.18,-0.56)  cross_track=-0.009 m  cs: s=16.96 m  offset=+0.9cm  heading=-16.5deg  src=DR  fits=76  rej=0  wait=0  hbad=0  gps_s=53  shift=0  gps_rej=0  sd_d=0.6cm  sd_s=2.8cm  v_target=0.34  t_epoch=1796076660.29
+GPS: (2.23,-0.58,50deg)  t_epoch=1796076660.35
+GPS: (2.26,-0.51,54deg)  t_epoch=1796076660.55
+GPS: (2.26,-0.47,58deg)  t_epoch=1796076660.75
+pose=(2.27,-0.46,59deg)  path_pt=(2.23,-0.40)  cross_track=-0.003 m  cs: s=17.13 m  offset=+0.3cm  heading=-17.5deg  src=E  fits=79  rej=0  wait=0  hbad=0  gps_s=56  shift=0  gps_rej=0  sd_d=0.7cm  sd_s=2.7cm  v_target=0.34  t_epoch=1796076660.78
+GPS: (2.29,-0.41,62deg)  t_epoch=1796076660.95
+GPS: (2.32,-0.30,67deg)  t_epoch=1796076661.15
+pose=(2.34,-0.26,70deg)  path_pt=(2.25,-0.22)  cross_track=0.002 m  cs: s=17.31 m  offset=-0.2cm  heading=-18.1deg  src=E  fits=85  rej=0  wait=0  hbad=0  gps_s=58  shift=0  gps_rej=0  sd_d=0.6cm  sd_s=2.7cm  v_target=0.34  t_epoch=1796076661.29
+GPS: (2.32,-0.30,71deg)  t_epoch=1796076661.35
+GPS: (2.32,-0.20,75deg)  t_epoch=1796076661.55
+GPS: (2.32,-0.20,77deg)  t_epoch=1796076661.75
+pose=(2.32,-0.19,78deg)  path_pt=(2.25,-0.09)  cross_track=-0.007 m  cs: s=17.44 m  offset=+0.7cm  heading=-9.9deg  src=E  fits=92  rej=0  wait=0  hbad=0  gps_s=61  shift=0  gps_rej=0  sd_d=0.5cm  sd_s=2.9cm  v_target=0.34  t_epoch=1796076661.78
+GPS: (2.31,-0.10,82deg)  t_epoch=1796076661.95
+GPS: (2.31,-0.03,84deg)  t_epoch=1796076662.15
+pose=(2.32,0.02,85deg)  path_pt=(2.25,0.09)  cross_track=-0.010 m  cs: s=17.62 m  offset=+1.0cm  heading=-4.8deg  src=E  fits=99  rej=0  wait=0  hbad=0  gps_s=63  shift=0  gps_rej=0  sd_d=0.5cm  sd_s=3.3cm  v_target=0.40  t_epoch=1796076662.29
+GPS: (2.35,0.03,86deg)  t_epoch=1796076662.35
+GPS: (2.35,0.10,86deg)  t_epoch=1796076662.55
+GPS: (2.35,0.20,87deg)  t_epoch=1796076662.75
+pose=(2.35,0.22,88deg)  path_pt=(2.25,0.29)  cross_track=-0.009 m  cs: s=17.82 m  offset=+0.9cm  heading=-2.7deg  src=E  fits=105  rej=0  wait=0  hbad=0  gps_s=66  shift=0  gps_rej=0  sd_d=0.5cm  sd_s=3.6cm  v_target=0.40  t_epoch=1796076662.78
+GPS: (2.35,0.27,88deg)  t_epoch=1796076662.95
+GPS: (2.35,0.37,88deg)  t_epoch=1796076663.15
+pose=(2.35,0.43,89deg)  path_pt=(2.25,0.49)  cross_track=-0.008 m  cs: s=18.03 m  offset=+0.8cm  heading=-1.6deg  src=E  fits=112  rej=0  wait=0  hbad=0  gps_s=68  shift=0  gps_rej=0  sd_d=0.5cm  sd_s=3.9cm  v_target=0.40  t_epoch=1796076663.29
+GPS: (2.35,0.44,88deg)  t_epoch=1796076663.36
+GPS: (2.35,0.50,88deg)  t_epoch=1796076663.55
+GPS: (2.35,0.60,88deg)  t_epoch=1796076663.75
+pose=(2.35,0.61,88deg)  path_pt=(2.25,0.69)  cross_track=-0.007 m  cs: s=18.22 m  offset=+0.7cm  heading=-1.2deg  src=E  fits=118  rej=0  wait=0  hbad=0  gps_s=71  shift=0  gps_rej=0  sd_d=0.5cm  sd_s=4.0cm  v_target=0.40  t_epoch=1796076663.78
+GPS: (2.35,0.67,89deg)  t_epoch=1796076663.95
+GPS: (2.31,0.77,89deg)  t_epoch=1796076664.15
+pose=(2.32,0.82,90deg)  path_pt=(2.25,0.89)  cross_track=-0.007 m  cs: s=18.43 m  offset=+0.7cm  heading=-0.9deg  src=E  fits=125  rej=0  wait=0  hbad=0  gps_s=73  shift=0  gps_rej=0  sd_d=0.5cm  sd_s=4.3cm  v_target=0.40  t_epoch=1796076664.29
+GPS: (2.32,0.80,88deg)  t_epoch=1796076664.36
+GPS: (2.32,0.90,88deg)  t_epoch=1796076664.56
+GPS: (2.32,1.00,88deg)  t_epoch=1796076664.76
+pose=(2.32,1.02,88deg)  path_pt=(2.25,1.09)  cross_track=-0.005 m  cs: s=18.62 m  offset=+0.5cm  heading=-1.0deg  src=E  fits=132  rej=0  wait=0  hbad=0  gps_s=76  shift=0  gps_rej=0  sd_d=0.5cm  sd_s=4.3cm  v_target=0.40  t_epoch=1796076664.78
+GPS: (2.32,1.07,88deg)  t_epoch=1796076664.96
+GPS: (2.32,1.17,89deg)  t_epoch=1796076665.16
+pose=(2.32,1.23,89deg)  path_pt=(2.25,1.29)  cross_track=-0.001 m  cs: s=18.83 m  offset=+0.1cm  heading=-1.2deg  src=E  fits=138  rej=0  wait=0  hbad=0  gps_s=78  shift=0  gps_rej=0  sd_d=0.5cm  sd_s=4.6cm  v_target=0.40  t_epoch=1796076665.29
+GPS: (2.32,1.27,89deg)  t_epoch=1796076665.36
+GPS rejected: (3.25,2.37,85deg)  jump=1.38 m  heading_jump=4deg  t_epoch=1796076665.57
+GPS rejected: (3.25,2.97,88deg)  jump=1.80 m  heading_jump=1deg  t_epoch=1796076665.77
+pose=(2.32,1.44,89deg)  path_pt=(2.25,1.50)  cross_track=0.001 m  cs: s=19.03 m  offset=-0.1cm  heading=-0.9deg  src=YE  fits=144  rej=0  wait=0  hbad=0  gps_s=79  shift=0  gps_rej=2  sd_d=0.4cm  sd_s=4.9cm  v_target=0.40  t_epoch=1796076665.78
+GPS rejected: (3.25,2.47,86deg)  jump=1.34 m  heading_jump=4deg  t_epoch=1796076665.97
+GPS rejected: (3.25,2.70,87deg)  jump=1.45 m  heading_jump=3deg  t_epoch=1796076666.17
+pose=(2.32,1.64,90deg)  path_pt=(2.25,1.70)  cross_track=0.000 m  cs: s=19.23 m  offset=-0.0cm  heading=-0.4deg  src=YE  fits=151  rej=0  wait=0  hbad=0  gps_s=79  shift=0  gps_rej=4  sd_d=0.4cm  sd_s=5.4cm  v_target=0.40  t_epoch=1796076666.30
+GPS rejected: (3.25,2.63,87deg)  jump=1.34 m  heading_jump=3deg  t_epoch=1796076666.37
+GPS rejected: (3.25,2.67,87deg)  jump=1.31 m  heading_jump=4deg  t_epoch=1796076666.57
+GPS rejected: (3.29,2.77,87deg)  jump=1.35 m  heading_jump=4deg  t_epoch=1796076666.77
+pose=(2.32,1.84,91deg)  path_pt=(2.25,1.89)  cross_track=-0.001 m  cs: s=19.42 m  offset=+0.1cm  heading=-0.0deg  src=YE  fits=157  rej=0  wait=0  hbad=0  gps_s=79  shift=0  gps_rej=7  sd_d=0.4cm  sd_s=5.8cm  v_target=0.40  t_epoch=1796076666.78
+GPS rejected: (3.25,2.10,86deg)  jump=0.96 m  heading_jump=6deg  t_epoch=1796076666.96
+GPS rejected: (3.25,2.17,87deg)  jump=0.96 m  heading_jump=5deg  t_epoch=1796076667.17
+pose=(2.31,2.05,92deg)  path_pt=(2.25,2.09)  cross_track=-0.001 m  cs: s=19.62 m  offset=+0.1cm  heading=+0.0deg  src=E  fits=164  rej=0  wait=0  hbad=0  gps_s=79  shift=0  gps_rej=9  sd_d=0.4cm  sd_s=6.2cm  v_target=0.40  t_epoch=1796076667.31
+GPS rejected: (3.25,1.93,85deg)  jump=0.95 m  heading_jump=7deg  t_epoch=1796076667.37
+GPS rejected: (3.29,2.33,86deg)  jump=1.00 m  heading_jump=6deg  t_epoch=1796076667.56
+GPS rejected: (3.32,2.36,92deg)  jump=1.02 m  heading_jump=0deg  t_epoch=1796076667.76
+pose=(2.30,2.24,92deg)  path_pt=(2.25,2.28)  cross_track=-0.003 m  cs: s=19.81 m  offset=+0.3cm  heading=+0.1deg  src=E  fits=170  rej=0  wait=0  hbad=0  gps_s=79  shift=0  gps_rej=12  sd_d=0.4cm  sd_s=6.6cm  v_target=0.40  t_epoch=1796076667.78
+GPS rejected: (3.29,2.50,86deg)  jump=1.00 m  heading_jump=7deg  t_epoch=1796076667.96
+GPS rejected: (3.29,2.56,85deg)  jump=1.01 m  heading_jump=8deg  t_epoch=1796076668.16
+pose=(2.29,2.45,93deg)  path_pt=(2.25,2.48)  cross_track=-0.003 m  cs: s=20.01 m  offset=+0.3cm  heading=-0.0deg  src=YE  fits=177  rej=0  wait=0  hbad=0  gps_s=79  shift=0  gps_rej=14  sd_d=0.4cm  sd_s=7.0cm  v_target=0.40  t_epoch=1796076668.30
+GPS rejected: (3.32,2.53,91deg)  jump=1.03 m  heading_jump=2deg  t_epoch=1796076668.36
+GPS rejected: (3.29,2.43,85deg)  jump=1.01 m  heading_jump=8deg  t_epoch=1796076668.56
+GPS rejected: (3.28,2.63,88deg)  jump=1.00 m  heading_jump=5deg  t_epoch=1796076668.76
+pose=(2.28,2.64,93deg)  path_pt=(2.25,2.68)  cross_track=-0.002 m  cs: s=20.21 m  offset=+0.2cm  heading=-0.3deg  src=YE  fits=183  rej=0  wait=0  hbad=0  gps_s=79  shift=0  gps_rej=17  sd_d=0.4cm  sd_s=7.3cm  v_target=0.40  t_epoch=1796076668.78
+GPS rejected: (3.29,2.70,88deg)  jump=1.01 m  heading_jump=5deg  t_epoch=1796076668.96
+GPS rejected: (3.29,2.80,88deg)  jump=1.01 m  heading_jump=5deg  t_epoch=1796076669.16
+pose=(2.27,2.85,93deg)  path_pt=(2.25,2.88)  cross_track=-0.000 m  cs: s=20.41 m  offset=+0.0cm  heading=-0.5deg  src=E  fits=190  rej=0  wait=0  hbad=0  gps_s=79  shift=0  gps_rej=19  sd_d=0.4cm  sd_s=7.6cm  v_target=0.40  t_epoch=1796076669.29
+GPS rejected: (3.28,2.90,88deg)  jump=1.01 m  heading_jump=5deg  t_epoch=1796076669.36
+GPS rejected: (3.28,2.96,88deg)  jump=1.02 m  heading_jump=5deg  t_epoch=1796076669.56
+GPS rejected: (3.28,3.03,87deg)  jump=1.02 m  heading_jump=6deg  t_epoch=1796076669.76
+pose=(2.26,3.04,94deg)  path_pt=(2.25,3.07)  cross_track=0.002 m  cs: s=20.60 m  offset=-0.2cm  heading=-0.6deg  src=DR  fits=193  rej=0  wait=0  hbad=0  gps_s=79  shift=0  gps_rej=22  sd_d=0.5cm  sd_s=7.9cm  v_target=0.40  t_epoch=1796076669.78
+GPS rejected: (3.28,3.16,89deg)  jump=1.03 m  heading_jump=5deg  t_epoch=1796076669.96
+GPS rejected: (3.28,3.23,89deg)  jump=1.03 m  heading_jump=5deg  t_epoch=1796076670.16
+pose=(2.25,3.25,94deg)  path_pt=(2.25,3.27)  cross_track=0.003 m  cs: s=20.80 m  offset=-0.3cm  heading=-0.5deg  src=DR  fits=193  rej=0  wait=0  hbad=0  gps_s=79  shift=0  gps_rej=24  sd_d=0.7cm  sd_s=8.3cm  v_target=0.40  t_epoch=1796076670.29
+GPS rejected: (3.28,3.29,89deg)  jump=1.04 m  heading_jump=5deg  t_epoch=1796076670.36
+GPS rejected: (3.28,3.39,89deg)  jump=1.05 m  heading_jump=6deg  t_epoch=1796076670.56
+GPS rejected: (3.28,3.46,90deg)  jump=1.05 m  heading_jump=5deg  t_epoch=1796076670.76
+pose=(2.23,3.43,95deg)  path_pt=(2.25,3.44)  cross_track=0.003 m  cs: s=20.97 m  offset=-0.3cm  heading=-0.2deg  src=DR  fits=193  rej=0  wait=0  hbad=0  gps_s=79  shift=0  gps_rej=27  sd_d=0.8cm  sd_s=8.5cm  v_target=0.30  t_epoch=1796076670.78
+CAMSTEER: camera along-route measurement +14.8 cm -> s 20.98 -> 21.07 m  t_epoch=1796076670.81
+GPS rejected: (3.28,3.53,90deg)  jump=1.06 m  heading_jump=5deg  t_epoch=1796076670.96
+GPS rejected: (3.25,3.56,90deg)  jump=1.03 m  heading_jump=6deg  t_epoch=1796076671.17
+pose=(2.22,3.57,96deg)  path_pt=(2.25,3.67)  cross_track=-0.008 m  cs: s=21.20 m  offset=+0.8cm  heading=+0.4deg  src=DR  fits=197  rej=0  wait=0  hbad=0  gps_s=79  shift=1  gps_rej=29  sd_d=0.6cm  sd_s=5.7cm  v_target=0.30  t_epoch=1796076671.30
+GPS rejected: (3.25,3.66,90deg)  jump=1.04 m  heading_jump=6deg  t_epoch=1796076671.37
+GPS rejected: (3.25,3.69,90deg)  jump=1.04 m  heading_jump=6deg  t_epoch=1796076671.57
+GPS rejected: (3.25,3.73,88deg)  jump=1.04 m  heading_jump=7deg  t_epoch=1796076671.77
+pose=(2.20,3.72,95deg)  path_pt=(2.25,3.81)  cross_track=-0.005 m  cs: s=21.34 m  offset=+0.5cm  heading=-0.6deg  src=E  fits=199  rej=0  wait=0  hbad=0  gps_s=79  shift=1  gps_rej=32  sd_d=0.6cm  sd_s=6.0cm  v_target=0.29  t_epoch=1796076671.78
+GPS rejected: (3.25,3.83,89deg)  jump=1.05 m  heading_jump=6deg  t_epoch=1796076671.97
+GPS rejected: (3.25,3.89,89deg)  jump=1.06 m  heading_jump=7deg  t_epoch=1796076672.16
+pose=(2.19,3.85,98deg)  path_pt=(2.23,3.99)  cross_track=0.010 m  cs: s=21.52 m  offset=-1.0cm  heading=-13.5deg  src=E  fits=205  rej=0  wait=0  hbad=0  gps_s=79  shift=1  gps_rej=34  sd_d=0.8cm  sd_s=5.2cm  v_target=0.30  t_epoch=1796076672.30
+GPS rejected: (3.25,3.93,90deg)  jump=1.06 m  heading_jump=9deg  t_epoch=1796076672.37
+GPS rejected: (3.24,3.99,94deg)  jump=1.07 m  heading_jump=9deg  t_epoch=1796076672.57
+GPS rejected: (3.21,4.06,100deg)  jump=1.05 m  heading_jump=8deg  t_epoch=1796076672.78
+pose=(2.16,4.00,108deg)  path_pt=(2.17,4.14)  cross_track=0.009 m  cs: s=21.69 m  offset=-0.9cm  heading=-17.1deg  src=E  fits=211  rej=0  wait=0  hbad=0  gps_s=79  shift=1  gps_rej=37  sd_d=0.7cm  sd_s=3.2cm  v_target=0.30  t_epoch=1796076672.78
+GPS rejected: (3.17,4.13,105deg)  jump=1.03 m  heading_jump=7deg  t_epoch=1796076672.98
+GPS rejected: (3.17,4.13,108deg)  jump=1.05 m  heading_jump=8deg  t_epoch=1796076673.18
+pose=(2.09,4.15,121deg)  path_pt=(2.09,4.26)  cross_track=-0.001 m  cs: s=21.84 m  offset=+0.1cm  heading=-17.7deg  src=E  fits=217  rej=0  wait=0  hbad=0  gps_s=79  shift=1  gps_rej=39  sd_d=0.6cm  sd_s=2.5cm  v_target=0.30  t_epoch=1796076673.33
+GPS rejected: (3.13,4.19,112deg)  jump=1.04 m  heading_jump=9deg  t_epoch=1796076673.39
+GPS rejected: (3.26,2.22,71deg)  jump=2.31 m  heading_jump=55deg  t_epoch=1796076673.59
+GPS rejected: (3.25,2.29,75deg)  jump=2.31 m  heading_jump=56deg  t_epoch=1796076673.78
+pose=(2.01,4.26,131deg)  path_pt=(1.99,4.36)  cross_track=-0.005 m  cs: s=21.97 m  offset=+0.5cm  heading=-19.7deg  src=E  fits=223  rej=0  wait=0  hbad=0  gps_s=79  shift=1  gps_rej=42  sd_d=0.6cm  sd_s=2.4cm  v_target=0.30  t_epoch=1796076673.79
+GPS rejected: (3.25,2.36,78deg)  jump=2.31 m  heading_jump=57deg  t_epoch=1796076673.99
+GPS rejected: (3.25,2.39,82deg)  jump=2.34 m  heading_jump=58deg  t_epoch=1796076674.19
+pose=(1.90,4.36,144deg)  path_pt=(1.85,4.43)  cross_track=-0.016 m  cs: s=22.13 m  offset=+1.6cm  heading=-20.3deg  src=E  fits=229  rej=0  wait=0  hbad=0  gps_s=79  shift=1  gps_rej=44  sd_d=0.6cm  sd_s=2.3cm  v_target=0.30  t_epoch=1796076674.32
+GPS rejected: (3.21,2.79,88deg)  jump=2.05 m  heading_jump=56deg  t_epoch=1796076674.40
+GPS rejected: (3.21,2.83,92deg)  jump=2.08 m  heading_jump=57deg  t_epoch=1796076674.59
+GPS rejected: (3.23,2.12,57deg)  jump=2.72 m  heading_jump=97deg  t_epoch=1796076674.79
+pose=(1.78,4.44,155deg)  path_pt=(1.70,4.48)  cross_track=0.001 m  cs: s=22.29 m  offset=-0.1cm  heading=-24.5deg  src=E  fits=234  rej=0  wait=0  hbad=0  gps_s=79  shift=1  gps_rej=47  sd_d=0.6cm  sd_s=2.4cm  v_target=0.30  t_epoch=1796076674.79
+GPS rejected: (3.23,2.15,60deg)  jump=2.74 m  heading_jump=99deg  t_epoch=1796076674.98
+GPS rejected: (3.26,2.22,68deg)  jump=2.75 m  heading_jump=97deg  t_epoch=1796076675.18
+pose=(1.64,4.48,168deg)  path_pt=(1.53,4.49)  cross_track=0.020 m  cs: s=22.46 m  offset=-2.0cm  heading=-25.6deg  src=DR  fits=236  rej=0  wait=0  hbad=0  gps_s=79  shift=1  gps_rej=49  sd_d=0.9cm  sd_s=3.0cm  v_target=0.30  t_epoch=1796076675.31
+GPS rejected: (3.25,2.29,72deg)  jump=2.73 m  heading_jump=98deg  t_epoch=1796076675.37
+GPS rejected: (3.25,2.36,78deg)  jump=2.72 m  heading_jump=98deg  t_epoch=1796076675.57
+GPS rejected: (3.21,2.39,86deg)  jump=2.70 m  heading_jump=95deg  t_epoch=1796076675.77
+pose=(1.49,4.49,-177deg)  path_pt=(1.39,4.47)  cross_track=0.012 m  cs: s=22.60 m  offset=-1.2cm  heading=-22.9deg  src=hbad  fits=236  rej=0  wait=0  hbad=1  gps_s=79  shift=1  gps_rej=52  sd_d=1.4cm  sd_s=3.4cm  v_target=0.30  t_epoch=1796076675.78
+GPS rejected: (3.21,2.46,91deg)  jump=2.69 m  heading_jump=96deg  t_epoch=1796076675.97
+GPS rejected: (3.20,2.50,93deg)  jump=2.69 m  heading_jump=100deg  t_epoch=1796076676.17
+pose=(1.34,4.47,-163deg)  path_pt=(1.26,4.41)  cross_track=0.006 m  cs: s=22.74 m  offset=-0.6cm  heading=-21.4deg  src=DR  fits=236  rej=0  wait=0  hbad=5  gps_s=79  shift=1  gps_rej=54  sd_d=2.0cm  sd_s=3.7cm  v_target=0.30  t_epoch=1796076676.30
+GPS rejected: (3.17,2.56,97deg)  jump=2.64 m  heading_jump=102deg  t_epoch=1796076676.37
+GPS rejected: (3.13,2.63,108deg)  jump=2.59 m  heading_jump=95deg  t_epoch=1796076676.57
+GPS rejected: (3.12,2.60,110deg)  jump=2.63 m  heading_jump=99deg  t_epoch=1796076676.77
+pose=(1.21,4.41,-150deg)  path_pt=(1.15,4.34)  cross_track=-0.001 m  cs: s=22.88 m  offset=+0.0cm  heading=-20.5deg  src=DR  fits=236  rej=0  wait=0  hbad=5  gps_s=79  shift=1  gps_rej=57  sd_d=2.6cm  sd_s=3.9cm  v_target=0.30  t_epoch=1796076676.78
+GPS rejected: (3.09,2.66,115deg)  jump=2.58 m  heading_jump=98deg  t_epoch=1796076676.97
+GPS rejected: (3.05,2.56,119deg)  jump=2.63 m  heading_jump=100deg  t_epoch=1796076677.17
+pose=(1.09,4.32,-137deg)  path_pt=(1.05,4.23)  cross_track=-0.005 m  cs: s=23.02 m  offset=+0.5cm  heading=-20.6deg  src=DR  fits=236  rej=0  wait=0  hbad=5  gps_s=79  shift=1  gps_rej=59  sd_d=3.2cm  sd_s=4.0cm  v_target=0.26  t_epoch=1796076677.30
+GPS rejected: (3.01,2.63,123deg)  jump=2.56 m  heading_jump=100deg  t_epoch=1796076677.37
+GPS rejected: (2.94,2.63,127deg)  jump=2.51 m  heading_jump=102deg  t_epoch=1796076677.57
+GPS rejected: (2.91,2.66,130deg)  jump=2.46 m  heading_jump=102deg  t_epoch=1796076677.77
+pose=(1.01,4.23,-127deg)  path_pt=(0.98,4.13)  cross_track=-0.006 m  cs: s=23.14 m  offset=+0.6cm  heading=-20.8deg  src=DR  fits=236  rej=0  wait=0  hbad=5  gps_s=79  shift=1  gps_rej=62  sd_d=3.7cm  sd_s=4.1cm  v_target=0.22  t_epoch=1796076677.78
+GPS rejected: (2.87,2.66,134deg)  jump=2.43 m  heading_jump=102deg  t_epoch=1796076677.97
+GPS rejected: (2.83,2.69,138deg)  jump=2.38 m  heading_jump=102deg  t_epoch=1796076678.16
+pose=(0.95,4.14,-118deg)  path_pt=(0.94,4.04)  cross_track=-0.006 m  cs: s=23.25 m  offset=+0.6cm  heading=-21.5deg  src=DR  fits=236  rej=0  wait=0  hbad=5  gps_s=79  shift=1  gps_rej=64  sd_d=4.1cm  sd_s=4.1cm  v_target=0.20  t_epoch=1796076678.31
+GPS rejected: (2.80,2.72,142deg)  jump=2.33 m  heading_jump=101deg  t_epoch=1796076678.37
+GPS rejected: (2.76,2.72,144deg)  jump=2.29 m  heading_jump=102deg  t_epoch=1796076678.57
+GPS rejected: (2.73,2.76,148deg)  jump=2.23 m  heading_jump=102deg  t_epoch=1796076678.77
+pose=(0.91,4.05,-110deg)  path_pt=(0.91,3.95)  cross_track=-0.006 m  cs: s=23.34 m  offset=+0.6cm  heading=-21.6deg  src=DR  fits=236  rej=0  wait=0  hbad=6  gps_s=79  shift=1  gps_rej=67  sd_d=4.4cm  sd_s=4.2cm  v_target=0.20  t_epoch=1796076678.78
+GPS rejected: (2.69,2.75,150deg)  jump=2.19 m  heading_jump=102deg  t_epoch=1796076678.97
+GPS rejected: (2.65,2.79,154deg)  jump=2.13 m  heading_jump=102deg  t_epoch=1796076679.17
+pose=(0.88,3.94,-101deg)  path_pt=(0.90,3.85)  cross_track=-0.006 m  cs: s=23.44 m  offset=+0.6cm  heading=-21.9deg  src=DR  fits=236  rej=0  wait=0  hbad=6  gps_s=79  shift=1  gps_rej=69  sd_d=4.7cm  sd_s=4.2cm  v_target=0.20  t_epoch=1796076679.30
+GPS rejected: (2.62,2.82,157deg)  jump=2.07 m  heading_jump=102deg  t_epoch=1796076679.37
+GPS rejected: (2.58,2.82,160deg)  jump=2.03 m  heading_jump=103deg  t_epoch=1796076679.57
+GPS rejected: (2.55,2.82,164deg)  jump=1.98 m  heading_jump=102deg  t_epoch=1796076679.77
+pose=(0.87,3.85,-93deg)  path_pt=(0.90,3.75)  cross_track=-0.005 m  cs: s=23.54 m  offset=+0.5cm  heading=-22.2deg  src=DR  fits=236  rej=0  wait=0  hbad=6  gps_s=79  shift=1  gps_rej=72  sd_d=5.0cm  sd_s=4.3cm  v_target=0.20  t_epoch=1796076679.78
+GPS rejected: (2.48,2.78,166deg)  jump=1.92 m  heading_jump=104deg  t_epoch=1796076679.97
+GPS: (0.83,3.70,-100deg)  t_epoch=1796076680.15
+pose=(0.83,3.67,-98deg)  path_pt=(0.92,3.62)  cross_track=0.037 m  cs: s=23.68 m  offset=-3.7cm  heading=-9.0deg  src=DR  fits=236  rej=0  wait=0  hbad=6  gps_s=80  shift=1  gps_rej=73  sd_d=3.9cm  sd_s=3.7cm  v_target=0.21  t_epoch=1796076680.29
+GPS: (0.83,3.67,-96deg)  t_epoch=1796076680.35
+GPS: (0.83,3.63,-93deg)  t_epoch=1796076680.55
+GPS: (0.84,3.60,-91deg)  t_epoch=1796076680.75
+pose=(0.84,3.59,-91deg)  path_pt=(0.91,3.51)  cross_track=0.015 m  cs: s=23.78 m  offset=-1.5cm  heading=+6.2deg  src=DR  fits=236  rej=0  wait=0  hbad=6  gps_s=83  shift=1  gps_rej=73  sd_d=3.7cm  sd_s=3.7cm  v_target=0.22  t_epoch=1796076680.78
+GPS: (0.84,3.57,-91deg)  t_epoch=1796076680.96
+GPS: (0.83,3.50,-92deg)  t_epoch=1796076681.16
+pose=(0.83,3.46,-93deg)  path_pt=(0.87,3.38)  cross_track=0.000 m  cs: s=23.91 m  offset=-0.0cm  heading=+16.0deg  src=DR  fits=236  rej=0  wait=0  hbad=6  gps_s=85  shift=1  gps_rej=73  sd_d=3.6cm  sd_s=3.9cm  v_target=0.23  t_epoch=1796076681.29
+GPS: (0.83,3.47,-94deg)  t_epoch=1796076681.35
+GPS: (0.83,3.40,-96deg)  t_epoch=1796076681.56
+GPS: (0.83,3.37,-99deg)  t_epoch=1796076681.76
+pose=(0.83,3.36,-99deg)  path_pt=(0.83,3.29)  cross_track=-0.011 m  cs: s=24.02 m  offset=+1.1cm  heading=+20.5deg  src=DR  fits=236  rej=0  wait=0  hbad=6  gps_s=88  shift=1  gps_rej=73  sd_d=3.5cm  sd_s=3.8cm  v_target=0.24  t_epoch=1796076681.78
+GPS: (0.79,3.34,-102deg)  t_epoch=1796076681.95
+GPS: (0.79,3.30,-107deg)  t_epoch=1796076682.15
+pose=(0.78,3.27,-109deg)  path_pt=(0.76,3.20)  cross_track=-0.010 m  cs: s=24.13 m  offset=+1.0cm  heading=+21.3deg  src=DR  fits=236  rej=0  wait=0  hbad=6  gps_s=90  shift=1  gps_rej=73  sd_d=3.5cm  sd_s=3.9cm  v_target=0.24  t_epoch=1796076682.29
+GPS: (0.75,3.27,-110deg)  t_epoch=1796076682.35
+GPS: (0.75,3.21,-114deg)  t_epoch=1796076682.55
+GPS: (0.72,3.18,-118deg)  t_epoch=1796076682.75
+pose=(0.71,3.17,-119deg)  path_pt=(0.67,3.11)  cross_track=-0.013 m  cs: s=24.26 m  offset=+1.3cm  heading=+17.8deg  src=DR  fits=236  rej=0  wait=0  hbad=6  gps_s=93  shift=1  gps_rej=73  sd_d=3.4cm  sd_s=3.9cm  v_target=0.25  t_epoch=1796076682.79
+GPS: (0.68,3.14,-122deg)  t_epoch=1796076682.96
+GPS: (0.65,3.11,-126deg)  t_epoch=1796076683.15
+pose=(0.62,3.08,-129deg)  path_pt=(0.57,3.02)  cross_track=-0.047 m  cs: s=24.39 m  offset=+4.7cm  heading=+8.2deg  src=DR  fits=240  rej=0  wait=0  hbad=6  gps_s=95  shift=1  gps_rej=73  sd_d=1.0cm  sd_s=4.0cm  v_target=0.28  t_epoch=1796076683.29
+GPS: (0.58,3.08,-130deg)  t_epoch=1796076683.35
+CAMSTEER: camera along-route measurement +12.0 cm -> s 24.46 -> 24.49 m  t_epoch=1796076683.49
+GPS: (0.54,3.05,-135deg)  t_epoch=1796076683.55
+GPS: (0.47,2.99,-138deg)  t_epoch=1796076683.75
+pose=(0.47,2.98,-138deg)  path_pt=(0.43,2.89)  cross_track=-0.019 m  cs: s=24.58 m  offset=+1.9cm  heading=+0.3deg  src=DR  fits=240  rej=0  wait=0  hbad=6  gps_s=98  shift=2  gps_rej=73  sd_d=1.1cm  sd_s=3.6cm  v_target=0.31  t_epoch=1796076683.78
+GPS: (0.44,2.95,-139deg)  t_epoch=1796076683.95
+GPS: (0.37,2.92,-140deg)  t_epoch=1796076684.15
+pose=(0.34,2.89,-141deg)  path_pt=(0.31,2.78)  cross_track=0.009 m  cs: s=24.74 m  offset=-0.9cm  heading=-2.8deg  src=YE  fits=244  rej=0  wait=0  hbad=6  gps_s=100  shift=2  gps_rej=73  sd_d=0.6cm  sd_s=3.9cm  v_target=0.31  t_epoch=1796076684.29
+GPS: (0.34,2.89,-141deg)  t_epoch=1796076684.35
+GPS: (0.31,2.82,-140deg)  t_epoch=1796076684.55
+GPS: (0.24,2.79,-139deg)  t_epoch=1796076684.75
+pose=(0.23,2.78,-138deg)  path_pt=(0.19,2.67)  cross_track=0.017 m  cs: s=24.90 m  offset=-1.7cm  heading=-7.1deg  src=E  fits=249  rej=0  wait=0  hbad=6  gps_s=103  shift=2  gps_rej=73  sd_d=0.6cm  sd_s=3.8cm  v_target=0.31  t_epoch=1796076684.78
+GPS: (0.21,2.75,-137deg)  t_epoch=1796076684.95
+GPS: (0.18,2.68,-134deg)  t_epoch=1796076685.15
+pose=(0.15,2.66,-132deg)  path_pt=(0.10,2.54)  cross_track=0.016 m  cs: s=25.07 m  offset=-1.6cm  heading=-12.2deg  src=E  fits=256  rej=0  wait=0  hbad=6  gps_s=105  shift=2  gps_rej=73  sd_d=0.7cm  sd_s=3.0cm  v_target=0.31  t_epoch=1796076685.28
+GPS: (0.15,2.65,-131deg)  t_epoch=1796076685.35
+GPS: (0.11,2.58,-127deg)  t_epoch=1796076685.55
+GPS: (0.08,2.51,-123deg)  t_epoch=1796076685.75
+pose=(0.08,2.51,-123deg)  path_pt=(0.04,2.41)  cross_track=0.007 m  cs: s=25.21 m  offset=-0.7cm  heading=-14.0deg  src=E  fits=263  rej=0  wait=0  hbad=6  gps_s=108  shift=2  gps_rej=73  sd_d=0.6cm  sd_s=2.6cm  v_target=0.31  t_epoch=1796076685.78
+GPS: (0.05,2.48,-119deg)  t_epoch=1796076685.95
+GPS: (0.05,2.41,-116deg)  t_epoch=1796076686.15
+pose=(0.03,2.37,-114deg)  path_pt=(0.01,2.29)  cross_track=-0.006 m  cs: s=25.34 m  offset=+0.6cm  heading=-14.4deg  src=E  fits=269  rej=0  wait=0  hbad=6  gps_s=110  shift=2  gps_rej=73  sd_d=0.6cm  sd_s=2.7cm  v_target=0.31  t_epoch=1796076686.29
+GPS: (0.02,2.34,-113deg)  t_epoch=1796076686.35
+GPS: (0.03,2.28,-110deg)  t_epoch=1796076686.55
+GPS: (-0.00,2.21,-107deg)  t_epoch=1796076686.75
+pose=(-0.01,2.20,-106deg)  path_pt=(0.00,2.13)  cross_track=-0.001 m  cs: s=25.50 m  offset=+0.1cm  heading=-15.1deg  src=DR  fits=269  rej=0  wait=0  hbad=6  gps_s=113  shift=2  gps_rej=73  sd_d=0.9cm  sd_s=2.9cm  v_target=0.31  t_epoch=1796076686.78
+GPS: (-0.00,2.14,-102deg)  t_epoch=1796076686.95
+GPS: (0.00,2.11,-99deg)  t_epoch=1796076687.15
+pose=(-0.01,2.06,-98deg)  path_pt=(0.00,1.97)  cross_track=-0.002 m  cs: s=25.66 m  offset=+0.2cm  heading=-7.6deg  src=DR  fits=270  rej=0  wait=0  hbad=6  gps_s=115  shift=2  gps_rej=73  sd_d=0.9cm  sd_s=3.2cm  v_target=0.31  t_epoch=1796076687.28
+GPS: (0.00,2.04,-97deg)  t_epoch=1796076687.35
+GPS: (0.01,1.97,-94deg)  t_epoch=1796076687.55
+GPS: (0.01,1.87,-94deg)  t_epoch=1796076687.75
+pose=(0.01,1.86,-93deg)  path_pt=(0.00,1.79)  cross_track=-0.004 m  cs: s=25.84 m  offset=+0.4cm  heading=-3.6deg  src=DR  fits=270  rej=0  wait=0  hbad=6  gps_s=118  shift=2  gps_rej=73  sd_d=1.1cm  sd_s=3.5cm  v_target=0.40  t_epoch=1796076687.78
+GPS: (0.01,1.80,-92deg)  t_epoch=1796076687.95
+GPS: (0.01,1.74,-92deg)  t_epoch=1796076688.15
+pose=(0.01,1.68,-91deg)  path_pt=(0.00,1.59)  cross_track=-0.004 m  cs: s=26.03 m  offset=+0.4cm  heading=-1.6deg  src=DR  fits=270  rej=0  wait=0  hbad=6  gps_s=120  shift=2  gps_rej=73  sd_d=1.3cm  sd_s=3.8cm  v_target=0.40  t_epoch=1796076688.28
+GPS: (0.01,1.67,-90deg)  t_epoch=1796076688.35
+GPS: (0.05,1.57,-90deg)  t_epoch=1796076688.55
+GPS: (0.05,1.50,-90deg)  t_epoch=1796076688.75
+pose=(0.05,1.49,-90deg)  path_pt=(0.00,1.39)  cross_track=-0.007 m  cs: s=26.23 m  offset=+0.7cm  heading=-0.7deg  src=DR  fits=270  rej=0  wait=0  hbad=6  gps_s=123  shift=2  gps_rej=73  sd_d=1.6cm  sd_s=4.0cm  v_target=0.40  t_epoch=1796076688.78
+GPS: (0.05,1.40,-90deg)  t_epoch=1796076688.95
+GPS: (0.05,1.34,-90deg)  t_epoch=1796076689.15
+pose=(0.05,1.29,-90deg)  path_pt=(0.00,1.20)  cross_track=-0.006 m  cs: s=26.43 m  offset=+0.6cm  heading=-0.8deg  src=DR  fits=270  rej=0  wait=0  hbad=6  gps_s=125  shift=2  gps_rej=73  sd_d=1.8cm  sd_s=4.2cm  v_target=0.38  t_epoch=1796076689.29
+GPS: (0.05,1.27,-90deg)  t_epoch=1796076689.35
+GPS: (0.05,1.17,-90deg)  t_epoch=1796076689.55
+GPS: (0.05,1.10,-90deg)  t_epoch=1796076689.75
+pose=(0.05,1.09,-90deg)  path_pt=(0.00,1.00)  cross_track=-0.004 m  cs: s=26.62 m  offset=+0.4cm  heading=-0.9deg  src=DR  fits=270  rej=0  wait=0  hbad=6  gps_s=128  shift=2  gps_rej=73  sd_d=2.0cm  sd_s=4.3cm  v_target=0.36  t_epoch=1796076689.78
+GPS: (0.05,1.00,-91deg)  t_epoch=1796076689.95
+GPS: (0.05,0.94,-90deg)  t_epoch=1796076690.15
+pose=(0.05,0.89,-90deg)  path_pt=(0.00,0.81)  cross_track=-0.002 m  cs: s=26.81 m  offset=+0.2cm  heading=-1.1deg  src=DR  fits=270  rej=0  wait=0  hbad=6  gps_s=130  shift=2  gps_rej=73  sd_d=2.1cm  sd_s=4.5cm  v_target=0.35  t_epoch=1796076690.28
+GPS: (0.06,0.87,-90deg)  t_epoch=1796076690.35
+GPS: (0.06,0.80,-90deg)  t_epoch=1796076690.55
+GPS: (0.06,0.74,-91deg)  t_epoch=1796076690.75
+pose=(0.06,0.73,-91deg)  path_pt=(0.00,0.64)  cross_track=-0.002 m  cs: s=26.98 m  offset=+0.2cm  heading=-0.9deg  src=DR  fits=270  rej=0  wait=0  hbad=6  gps_s=133  shift=2  gps_rej=73  sd_d=2.3cm  sd_s=4.5cm  v_target=0.34  t_epoch=1796076690.78
+GPS: (0.06,0.67,-90deg)  t_epoch=1796076690.95
+GPS: (0.06,0.57,-90deg)  t_epoch=1796076691.15
+pose=(0.06,0.52,-90deg)  path_pt=(0.00,0.45)  cross_track=-0.010 m  cs: s=27.18 m  offset=+1.0cm  heading=-0.7deg  src=E  fits=276  rej=0  wait=0  hbad=6  gps_s=135  shift=2  gps_rej=73  sd_d=0.7cm  sd_s=4.7cm  v_target=0.40  t_epoch=1796076691.29
+GPS: (0.09,0.50,-91deg)  t_epoch=1796076691.35
+GPS: (0.09,0.40,-91deg)  t_epoch=1796076691.55
+GPS: (0.09,0.34,-91deg)  t_epoch=1796076691.75
+pose=(0.09,0.32,-91deg)  path_pt=(0.00,0.25)  cross_track=-0.008 m  cs: s=27.38 m  offset=+0.8cm  heading=-1.0deg  src=E  fits=280  rej=0  wait=0  hbad=6  gps_s=138  shift=2  gps_rej=73  sd_d=0.6cm  sd_s=4.7cm  v_target=0.34  t_epoch=1796076691.78
+CAMSTEER: camera along-route measurement +8.1 cm -> s 27.40 -> 27.43 m  t_epoch=1796076691.85
+GPS: (0.09,0.27,-91deg)  t_epoch=1796076691.95
+GPS: (0.06,0.20,-91deg)  t_epoch=1796076692.15
+pose=(0.06,0.16,-91deg)  path_pt=(0.00,0.06)  cross_track=-0.003 m  cs: s=27.56 m  offset=+0.3cm  heading=-1.3deg  src=E  fits=284  rej=0  wait=0  hbad=6  gps_s=140  shift=3  gps_rej=73  sd_d=0.6cm  sd_s=4.1cm  v_target=0.34  t_epoch=1796076692.28
+GPS: (0.06,0.13,-91deg)  t_epoch=1796076692.35
+GPS: (0.06,0.07,-91deg)  t_epoch=1796076692.55
+GPS: (0.06,0.00,-91deg)  t_epoch=1796076692.75
+pose=(0.06,-0.01,-91deg)  path_pt=(0.00,-0.11)  cross_track=0.001 m  cs: s=27.73 m  offset=-0.1cm  heading=-1.2deg  src=E  fits=286  rej=0  wait=0  hbad=6  gps_s=143  shift=3  gps_rej=73  sd_d=0.6cm  sd_s=3.9cm  v_target=0.34  t_epoch=1796076692.78
+GPS: (0.06,-0.07,-92deg)  t_epoch=1796076692.95
+GPS: (0.06,-0.17,-92deg)  t_epoch=1796076693.15
+pose=(0.06,-0.21,-91deg)  path_pt=(0.01,-0.29)  cross_track=0.009 m  cs: s=27.91 m  offset=-0.9cm  heading=-6.7deg  src=E  fits=292  rej=0  wait=0  hbad=6  gps_s=145  shift=3  gps_rej=73  sd_d=0.6cm  sd_s=4.0cm  v_target=0.34  t_epoch=1796076693.29
+pose=(0.07,-0.38,-85deg)  path_pt=(0.04,-0.46)  cross_track=0.009 m  cs: s=28.08 m  offset=-0.9cm  heading=-11.3deg  src=DR  fits=296  rej=0  wait=0  hbad=6  gps_s=145  shift=3  gps_rej=73  sd_d=0.9cm  sd_s=3.9cm  v_target=0.34  t_epoch=1796076693.78
+pose=(0.09,-0.54,-78deg)  path_pt=(0.10,-0.60)  cross_track=0.006 m  cs: s=28.24 m  offset=-0.6cm  heading=-13.2deg  src=DR  fits=296  rej=0  wait=0  hbad=6  gps_s=145  shift=3  gps_rej=73  sd_d=1.6cm  sd_s=4.2cm  v_target=0.34  t_epoch=1796076694.28
+ODOMETRY: saved odometry_drive.csv
